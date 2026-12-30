@@ -1,0 +1,72 @@
+name: monitor
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # 2시간마다 수집
+    - cron: "0 23 * * *"     # KST 08:00 브리핑
+    - cron: "0 10 * * *"     # KST 19:00 브리핑
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 실행 방식
+        type: choice
+        options: [collect, digest]
+        default: collect
+  push:
+    paths: [docs/index.html, interests.json, monitor.py]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}   # 대기 중이던 실행도 최신 이력 사용
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python validate_config.py
+      - name: Run monitor
+        env:
+          DISCORD_WEBHOOK_DIGEST: ${{ secrets.DISCORD_WEBHOOK_DIGEST }}
+          DISCORD_WEBHOOK_REALTIME: ${{ secrets.DISCORD_WEBHOOK_REALTIME }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DIGEST: ${{ github.event.schedule == '0 23 * * *' || github.event.schedule == '0 10 * * *' || inputs.mode == 'digest' }}
+        run: |
+          if [ "$DIGEST" = "true" ]; then python monitor.py --digest; else python monitor.py; fi
+      - name: Commit data
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sent_history.json docs/feed.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update feed [skip ci]"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        if: ${{ !cancelled() }}
+        with:
+          path: docs
+
+  deploy:
+    needs: run
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
