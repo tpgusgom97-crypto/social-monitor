@@ -1,0 +1,136 @@
+{
+  "settings": {
+    "exclude_keywords": [
+      "부고",
+      "인사",
+      "포토",
+      "날씨",
+      "오늘 날씨",
+      "내일 날씨",
+      "광고",
+      "운세",
+      "[게시판]"
+    ],
+    "dedup_ttl_days": 14,
+    "cluster_threshold": 0.55,
+    "cluster_window_hours": 36,
+    "feed_hours": 48,
+    "realtime_alert_enabled": false,
+    "digest_top_n": 4
+  },
+  "categories": {
+    "사회_정책제도": {
+      "label": "정책·제도",
+      "keywords": [
+        "정책",
+        "제도",
+        "법안",
+        "국회",
+        "개정",
+        "시행",
+        "복지",
+        "연금",
+        "교육",
+        "노동",
+        "의료"
+      ],
+      "feeds": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/rss/society.xml"
+        },
+        {
+          "name": "정책브리핑",
+          "url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR:ko&q=site:korea.kr+when:1d"
+        },
+        {
+          "name": "Google뉴스",
+          "url": "https://news.google.com/rss/search?q=%EC%A0%95%EC%B1%85%20%EC%A0%9C%EB%8F%84%20%EA%B0%9C%ED%8E%B8%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    "사회_경제산업": {
+      "label": "경제·산업",
+      "keywords": [
+        "경제",
+        "물가",
+        "금리",
+        "고용",
+        "부동산",
+        "수출",
+        "산업",
+        "기업",
+        "임금",
+        "환율"
+      ],
+      "feeds": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/rss/economy.xml"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/rss/industry.xml"
+        },
+        {
+          "name": "동아일보",
+          "url": "https://rss.donga.com/economy.xml"
+        }
+      ]
+    },
+    "사회_기술미디어": {
+      "label": "기술·미디어",
+      "keywords": [
+        "AI",
+        "인공지능",
+        "플랫폼",
+        "개인정보",
+        "보안",
+        "반도체",
+        "통신",
+        "방송",
+        "미디어",
+        "로봇"
+      ],
+      "feeds": [
+        {
+          "name": "전자신문",
+          "url": "https://rss.etnews.com/Section901.xml"
+        },
+        {
+          "name": "Google뉴스",
+          "url": "https://news.google.com/rss/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20OR%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20OR%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko"
+        }
+      ]
+    },
+    "사회_생활문화": {
+      "label": "생활·문화",
+      "keywords": [
+        "소비",
+        "주거",
+        "건강",
+        "문화",
+        "여행",
+        "가족",
+        "청년",
+        "고령",
+        "안전",
+        "교통"
+      ],
+      "feeds": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/rss/culture.xml"
+        },
+        {
+          "name": "동아일보",
+          "url": "https://rss.donga.com/culture.xml"
+        },
+        {
+          "name": "Google뉴스",
+          "url": "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR:ko&q=청년+OR+주거+OR+건강+when:1d"
+        }
+      ]
+    }
+  }
+}
