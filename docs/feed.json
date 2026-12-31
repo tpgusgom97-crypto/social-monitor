@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:47:50.586021+00:00",
+ "generated_at": "2026-12-31T11:00:09.670938+00:00",
  "categories": [
   {
    "id": "사회_정책제도",
@@ -19,10 +19,10 @@
   }
  ],
  "stats": {
-  "total": 1282,
+  "total": 1285,
   "by_category": {
-   "사회_생활문화": 357,
-   "사회_정책제도": 382,
+   "사회_생활문화": 358,
+   "사회_정책제도": 384,
    "사회_경제산업": 268,
    "사회_기술미디어": 275
   },
@@ -33,7 +33,7 @@
    },
    {
     "word": "청년",
-    "count": 115
+    "count": 116
    },
    {
     "word": "인공지능",
@@ -77,13 +77,340 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4U2RUMWgtZlo5YmpvcGhrYkk1X0MyQmZCLS1Ed3RRSmZ5dVVtS09CRE5HWTV6OE9yUHlyckZhOVFnbkFJdW14UmkzRVdyaFZvZTFoVXVzVmREZVk?oc=5",
      "source": "경기일보",
      "published": "2026-12-31T10:37:10+00:00"
+    },
+    {
+     "title": "경기도 장애인기회소득 개인정보 유출…첫 보고 26시간 만에 참여자 통보",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwWjREWFk5WHZkeHdZV3lPYkF4cWhXQlJWdmp2OEVZeTdMZnBUaU5qNWo2RjRfdmllU01wWTVXeXpFRTBRN2phbVJCRmZmbWNvdXFGcDUzQ1czQQ?oc=5",
+     "source": "데일리엔뉴스",
+     "published": "2026-12-31T10:46:49+00:00"
+    },
+    {
+     "title": "경기도, 장애인기회소득 참여자 개인정보 유출…추미애, 지사 긴급 대응 지시",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BWkh1d1RzOWhlWmtCU1Q1NWVBVFNOcVdVc1JxeTE0R0RJdGFQWGZ1YzBXWEp4UXYzdU53N0prQnBTTkpGUmp5b2JZaUt6bTU0aVlnT2lDdUlFaFpGemhRN2lTSG9HRHdPQ0J0S1p6MGxMRktwOHllYkg4dnE?oc=5",
+     "source": "비욘드포스트",
+     "published": "2026-12-31T10:56:43+00:00"
+    }
+   ],
+   "source_count": 5,
+   "summary": "경기도 장애인 개인정보 유출 ‘비상’…추미애, 긴급 보안점검 지시",
+   "created_at": "2026-12-31T10:47:43.732484+00:00",
+   "updated_at": "2026-12-31T11:00:09.526496+00:00",
+   "score": 5
+  },
+  {
+   "id": "9892878670a00b8d",
+   "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "가족",
+    "주거",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
+     "source": "www.pinenews.co.kr",
+     "published": "2026-12-30T23:08:00+00:00"
+    },
+    {
+     "title": "강원 고성군, 청년 공공임대주택 공모 선정…국비 49억원 확보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVExtLUtfNmNIbnhwTVV4TFkxeUpWanRRSFdxem1rWHpsZGhOdXBJa0s3MlE0djVXU3JwQWY0ZmxOdWVGN19ZemVDSGVwS2JkOVJQVGlFOXNQcDTSAWBBVV95cUxQTTBVdFc4d0wyeGlBUXFIOWs4d3BpM3RXWVBCQnYyRWh5UmVzMW5YVFd3SDM4dTBGM1htMXNLNHRqM3FVVzgtTjVlLThpWGFlZDVkMVVFN3Y2RzJJbDNLZGw?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-31T00:21:19+00:00"
+    },
+    {
+     "title": "경남도, 청년특화주택 공모 선정…신진주역세권에 124가구 공급",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BVnlPM1ZDM2lnWVVRSlh5M1JmMG50UW5ncFFGRkNqcGFQUU9Sb3BfSHVoZ1ZZTTEtS3J0VWk0aHJUQjFEa2ZtNEdqbDJKbC1zZ3YxN0pQbGpRVWJ5TU5jbnZLLW1ZcWJKU1FN?oc=5",
+     "source": "CNB뉴스",
+     "published": "2026-12-31T00:32:33+00:00"
+    },
+    {
+     "title": "고창군 해리면, 지역제안형 특화주택 공모 선정…청년·농촌유학 가족 정착 기반 마련",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sYzhCcTNMYUtYT0VZSmxuemVkZU10elNRaFBCQkxBMUdybkItbVBNYVhQb2RRbjZxWnJhTVdMYVg4c3BYQVJfY0s2Qlg5ODJ6ZW95R1VLOF9WX1VLX21aRUFWdTFONjA?oc=5",
+     "source": "이로운넷",
+     "published": "2026-12-31T01:14:15+00:00"
+    },
+    {
+     "title": "하남교산에 청년특화주택 208세대 들어선다…국토부 공모 최종 선정",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yOUM1eGxVWXlIbHg5MExrYzFVMnBGZVRVUU1WVndKQURvU19aQVVxS2Z1Y0pqSnhBSnZNd0RMYTluMko1MjY3SFNTZDBzaEQ0UjV2V191YlplWC0wNmxqX2RuU3FPOXc?oc=5",
+     "source": "이로운넷",
+     "published": "2026-12-31T09:25:33+00:00"
+    },
+    {
+     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZmdZSkhiVVJuUG9qSWhXcVBjS3p2SmgwR2NkQ3RaeWd3LXZpZVozV0JNQ1ZpbmNwM0pCYWdOS3ZGdmVJN0pFaEpjbnVVcmlmVmpCcHgzTW1Icm5lMW9ORw?oc=5",
+     "source": "https://www.newsgb.co.kr/",
+     "published": "2026-12-31T09:50:10+00:00"
+    },
+    {
+     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44Sm5PM09oYWNBdmtwWGFPeGNRczUtRkJSbFl5WWxJZXNicFZIaEJsb1dBdDdKd3FiWUdpc0dSOExMR3BvSVRLRTlET0Rxb1lHS1Z1Ng?oc=5",
+     "source": "타임뉴스",
+     "published": "2026-12-31T10:02:00+00:00"
+    }
+   ],
+   "source_count": 7,
+   "summary": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
+   "created_at": "2026-12-30T23:56:22.601024+00:00",
+   "updated_at": "2026-12-31T11:00:09.493225+00:00",
+   "score": 5
+  },
+  {
+   "id": "04c0e8b268ce739e",
+   "title": "이재명 대통령, 청와대 직원 격려 오찬 관련 전예현 부대변인 서면 브리핑",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzFsRTlUWlY4aGhCMUZNb0o1UTVsZGdfSnp4RkVzYl9YbEpZemdNeVd2Vzd6X0VEc0tlajh0VGJYSzBHMDhvc0o0WWJfcWZKY2U0Y09IcGl2cmExOW02U1Aya3V2Ri04RmZNcVdUZ25JZXBmdkZmMjByZDBmMVVOUXhxREEzZ21va0xlZFBlRDg?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "복지"
+   ],
+   "articles": [
+    {
+     "title": "이재명 대통령, 청와대 직원 격려 오찬 관련 전예현 부대변인 서면 브리핑",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzFsRTlUWlY4aGhCMUZNb0o1UTVsZGdfSnp4RkVzYl9YbEpZemdNeVd2Vzd6X0VEc0tlajh0VGJYSzBHMDhvc0o0WWJfcWZKY2U0Y09IcGl2cmExOW02U1Aya3V2Ri04RmZNcVdUZ25JZXBmdkZmMjByZDBmMVVOUXhxREEzZ21va0xlZFBlRDg?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-30T06:04:24+00:00"
+    },
+    {
+     "title": "이재명 대통령 부부, 발달장애인복지관 현장 방문 관련 안귀령 부대변인 서면브리핑",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CWVdlLXg2djc5by11Q1FkVnZJMk1kYjYybkp4T1RXZFpRRFhLQjhJUWRmTTBQV0lDakNReGRTSDQ3d3NjaXQtR1ZCaVh5RXRWbmlBRU9OVFJ5SGZOSWQ5QTVYUUplcGp3N2JLTVdSRHM?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-30T09:19:19+00:00"
+    },
+    {
+     "title": "이재명 대통령 주재 제58차 대수보회의 관련 김성완 대변인 서면 브리핑",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWVnOHlHMUdFdGxwb2NqdFAxLWdwbzFPVVM3X21meXU1SGk3QjRBbU1ENFI5S0VXSlJTRUVxYkU3SHFmYXZoWU5Wb3AxbDE1cGpRMk8wWUgwdGw3bDZKNVpmVmNodlNaOUdPeWJScm9jSWY1UnRIRXVxTnFhVGtabHJvbUIzN3RFT2d5dA?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T09:49:15+00:00"
     }
    ],
    "source_count": 3,
-   "summary": "경기도 장애인 개인정보 유출 ‘비상’…추미애, 긴급 보안점검 지시",
-   "created_at": "2026-12-31T10:47:43.732484+00:00",
-   "updated_at": "2026-12-31T10:47:43.882827+00:00",
+   "summary": "이재명 대통령, 청와대 직원 격려 오찬 관련 전예현 부대변인 서면 브리핑",
+   "created_at": "2026-12-30T22:59:21.168233+00:00",
+   "updated_at": "2026-12-31T11:00:09.485026+00:00",
+   "score": 2
+  },
+  {
+   "id": "8399e2917cb2fedd",
+   "title": "[2027년 바뀌는 정책] ①소상공인엔 숨통, 청년엔 디딤돌",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRXlFWkVDWUprNTBYVURzdUtPT2dRdVJYdF9Wa1kxTkdNeS1IR2RiSHpDSWs3UlNkZHpGMWZUVTFUYVA2M0xBMDl5Qnk5VGJZU0JtdVdsS0NoX3lOZUw3R2hmekJrZlhjbmfSAW5BVV95cUxOY3B1RUZvODk3czY2bE9nVzhIb1VoaTJzSDRBMGo3MjR2UmlPY0lTTVIyS1FBQ0dRY3VseTk3RU01eXhXc0ZPWmFOWm5URFNUVl9lWWozLUlST21EcTZvVDI1TDJBM0VqMVNlWGdYdw?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[2027년 바뀌는 정책] ①소상공인엔 숨통, 청년엔 디딤돌",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRXlFWkVDWUprNTBYVURzdUtPT2dRdVJYdF9Wa1kxTkdNeS1IR2RiSHpDSWs3UlNkZHpGMWZUVTFUYVA2M0xBMDl5Qnk5VGJZU0JtdVdsS0NoX3lOZUw3R2hmekJrZlhjbmfSAW5BVV95cUxOY3B1RUZvODk3czY2bE9nVzhIb1VoaTJzSDRBMGo3MjR2UmlPY0lTTVIyS1FBQ0dRY3VseTk3RU01eXhXc0ZPWmFOWm5URFNUVl9lWWozLUlST21EcTZvVDI1TDJBM0VqMVNlWGdYdw?oc=5",
+     "source": "공공뉴스",
+     "published": "2026-12-31T09:14:28+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[2027년 바뀌는 정책] ①소상공인엔 숨통, 청년엔 디딤돌",
+   "created_at": "2026-12-31T11:00:09.461340+00:00",
+   "updated_at": "2026-12-31T11:00:09.461340+00:00",
+   "score": 1
+  },
+  {
+   "id": "f905c15e25c045f7",
+   "title": "서울 강서 등 18곳에 청년ㆍ고령자 위한 특화주택 3307가구 조성",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxcGFXaExUMVNKbkpoMUg4dHJBRlhVTXViNEpaZTRlVDVoM0pDaFR4Ym5CN2pvdzd0Nzl6TVFMc3NPdTBfTkNkWlRYbnVNWnpPWmVXMWpka01aSUlWWG0xTVVIandPMTdLMXc0LUVOUDgzajg?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "고령",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "서울 강서 등 18곳에 청년ㆍ고령자 위한 특화주택 3307가구 조성",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxcGFXaExUMVNKbkpoMUg4dHJBRlhVTXViNEpaZTRlVDVoM0pDaFR4Ym5CN2pvdzd0Nzl6TVFMc3NPdTBfTkNkWlRYbnVNWnpPWmVXMWpka01aSUlWWG0xTVVIandPMTdLMXc0LUVOUDgzajg?oc=5",
+     "source": "대한경제",
+     "published": "2026-12-30T06:15:58+00:00"
+    },
+    {
+     "title": "여주시, 고령자·청년 맞춤형 공공임대주택 300호 조성 추진",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE16dDN6SE8waVE5bWU3aVBVbDhxYXJvbmV5S296QnVnOTVkWll1T2t5YWxrbDhCTmhGWG4waFFtdzBsQkFNMVE?oc=5",
+     "source": "경인미래신문",
+     "published": "2026-12-31T01:55:00+00:00"
+    },
+    {
+     "title": "여주시-LH, 2028년 착공…고령자 100호·청년 200호 특화주택 조성",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wWl9NOG45dmczRDlZUGp4Rm96QlhhbkxqMjZlMk1TcThfcjZDXzJITlRjNzFtS3BzOTZQTXRyY0dJVEZOc1NiZWxRTUhQVjQtWTdtc2VfQ1I0V3NyODdUZFQwVkt1SEY3NWhaT0NfNTk?oc=5",
+     "source": "인천일보",
+     "published": "2026-12-31T02:28:00+00:00"
+    },
+    {
+     "title": "여주 세종대왕릉역 인근에 노인·청년 특화주택 300가구 조성",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZ0s0YVpPNW1fdmQ1Z09jUTdCNTN5SURRNEZrWXNzOXo1VTJIeTg1UUk3bE9DUk12aW5adi0wdnFwNzlQRjJHbVJLZjUxcHFqblRlaXc2cGpJc0xMYXE4Tm05NXpmQm9hSndV0gFuQVVfeXFMTXBZN0MxRlItc0Y3YWVGRXQ4dXk2TEVfdFRmby04MUFYSDhxVU0taThxTjJKM0xLMDgyeHF2Y0RNRTRmZURMVmpYcHhNMEppMXh0V2M2Xy03RngzQ3pSR3J4Yk15RXZzNnFXUHppVHc?oc=5",
+     "source": "미디어와이",
+     "published": "2026-12-31T08:59:00+00:00"
+    }
+   ],
+   "source_count": 4,
+   "summary": "서울 강서 등 18곳에 청년ㆍ고령자 위한 특화주택 3307가구 조성",
+   "created_at": "2026-12-30T22:26:15.682030+00:00",
+   "updated_at": "2026-12-31T11:00:09.459950+00:00",
+   "score": 5
+  },
+  {
+   "id": "1e7c5c87a1515c62",
+   "title": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03MnBjZVpKeHJBNm9UWGt0RFlXbjlncTZUS0lKa3IzaDd6ZzN2M1RHTThzM1hSakxYNTVyR3Vqd1FGc19iWnBlY0dURU1VNHIxeUEwNXIyOGxtS01mS3NyakRfTQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "개인정보",
+    "보안"
+   ],
+   "articles": [
+    {
+     "title": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03MnBjZVpKeHJBNm9UWGt0RFlXbjlncTZUS0lKa3IzaDd6ZzN2M1RHTThzM1hSakxYNTVyR3Vqd1FGc19iWnBlY0dURU1VNHIxeUEwNXIyOGxtS01mS3NyakRfTQ?oc=5",
+     "source": "쿠키뉴스",
+     "published": "2026-12-30T21:00:11+00:00"
+    },
+    {
+     "title": "소노인터내셔널, 고객 개인정보 유출에 사과...개보위 신고",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZXhqcFROb1hrRDU5SDZ2RlRNUUJlaVVqY1V5TWNkamN6U0RkZ3NvZ2w4SmpKTk5CcmJWM2xHQ0E5VktIYnB6aUFsc3VOY2hSQWZHZUZRVzhndk52?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T07:55:00+00:00"
+    },
+    {
+     "title": "개인정보 유출 신고 487건 급증…AI·다중인증·PQC 주목",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZU5PLWRxdGNESlNwa2VTd25wa2FfdTdRdFpGTzhnc0RnVVNnUDVNenRacHRqemNsWGNaRXZpSGwwQTBZQmZZNHpWOVNaYmN0UjhWRUF2alB1M1MwTllRbkRhTnl5cTRxNHFWZNIBbEFVX3lxTE5DZU5PLWRxdGNESlNwa2VTd25wa2FfdTdRdFpGTzhnc0RnVVNnUDVNenRacHRqemNsWGNaRXZpSGwwQTBZQmZZNHpWOVNaYmN0UjhWRUF2alB1M1MwTllRbkRhTnl5cTRxNHFWZA?oc=5",
+     "source": "하이테크정보",
+     "published": "2026-12-31T08:39:33+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
+   "created_at": "2026-12-30T22:26:16.448748+00:00",
+   "updated_at": "2026-12-31T11:00:09.453164+00:00",
    "score": 4
+  },
+  {
+   "id": "080f5661f953699e",
+   "title": "신속한 전월세 공급",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaXVYQTlfazlEdVNiLXU2SHNkUUItNjRZUTY4WW9jRnFvX2lVdDV6WE5YcklBVUc0bGc4U1hZek0yTnQwS1c2TjFpNXlGSzBlb1BQWjNIUVRNV2ZsYXVBX3FtM1FmWkxwOXRHQ1JqMVV1WHNrZTl3eTZjelVUUnNTX2RKbXJKcXFDWGc?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "신속한 전월세 공급",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaXVYQTlfazlEdVNiLXU2SHNkUUItNjRZUTY4WW9jRnFvX2lVdDV6WE5YcklBVUc0bGc4U1hZek0yTnQwS1c2TjFpNXlGSzBlb1BQWjNIUVRNV2ZsYXVBX3FtM1FmWkxwOXRHQ1JqMVV1WHNrZTl3eTZjelVUUnNTX2RKbXJKcXFDWGc?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T08:39:19+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "신속한 전월세 공급",
+   "created_at": "2026-12-31T11:00:09.429584+00:00",
+   "updated_at": "2026-12-31T11:00:09.429584+00:00",
+   "score": 1
+  },
+  {
+   "id": "a300a9eaf5582278",
+   "title": "청년이 머물고 만나고 성장하는 곳 관악구‘신림동쓰리룸’올해 누적 이용 4만명 돌파",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWczZQdnZNQzV2RXdoVlB1Vm9rOXhLZGRzTS1Kdlh6YzlOdk1hVUFrSG5uX1NVQjVVWjNzVzVKdjkybnk1czRzUEdDclBNaWhuaUlGa2xQNDlxejRXTmpoVDBHUGFnY3ByZHU3Y3hJWQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "청년이 머물고 만나고 성장하는 곳 관악구‘신림동쓰리룸’올해 누적 이용 4만명 돌파",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWczZQdnZNQzV2RXdoVlB1Vm9rOXhLZGRzTS1Kdlh6YzlOdk1hVUFrSG5uX1NVQjVVWjNzVzVKdjkybnk1czRzUEdDclBNaWhuaUlGa2xQNDlxejRXTmpoVDBHUGFnY3ByZHU3Y3hJWQ?oc=5",
+     "source": "뉴스파이어",
+     "published": "2026-12-30T21:23:09+00:00"
+    },
+    {
+     "title": "관악구, ‘신림동쓰리룸’ 올해 누적 이용 4만 명 돌파…“청년 일상·성장 지원 박차”",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ad0pqNXRKX0FDdWNub1ZyaVV3WVFhRGFDYW5YUVZ5dy04UUhlblE0Z0hsWnl2cWVSMi0wWWFuaWV2VlJvT1R0Zk1OSFI2VXhq?oc=5",
+     "source": "문화일보",
+     "published": "2026-12-30T22:54:10+00:00"
+    },
+    {
+     "title": "관악구 청년 사랑방 '신림동쓰리룸'…올해 이용객 4만명 돌파 [구청 브리프]",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qRDd5RmttenpwM0ludS1lY1JWMDY0bWZjaTlYYTg0Z25MbzFWWUptck9nSE50UmZ4bHZka2YyaG1TYUNiWUNnNzhwbmZYYmVORm9oV0xzSFhwdw?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-31T00:41:55+00:00"
+    },
+    {
+     "title": "관악구 청년활동 거점 ‘신림동쓰리룸’, 올해 이용 4만 1,767명 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MLWkyaHY5cFY2Smt1Y2VHa1lYVVl6RlQwR2paaVdCODZ6S0VYNENLZmtqZnFGa0czMHlXVkpjbTlDSW51UXdfUEpSVTFFVHV6U3F3YTAyeVFwOEp4bFY2ZGVUaFhFZHk3N2c?oc=5",
+     "source": "관악신문",
+     "published": "2026-12-31T03:47:15+00:00"
+    },
+    {
+     "title": "하남시, 청년이 머물고 성장하는 도시로… 교산에 청년특화주택 208세대 조성",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QN0VkVk1hWDBxWk5DNkJWUVJueGVaVGNicFc2SFFQOUFFb0Q3TGhTY2pCajl0VHQ0dFJxTDBvSjg3Y1h2ZVlYTFJn?oc=5",
+     "source": "경기평화신문",
+     "published": "2026-12-31T08:27:00+00:00"
+    },
+    {
+     "title": "하남시, 청년이 머물고 성장하는 도시로… 교산에 청년특화주택 208세대 조성",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91ZzBOV3QxRXR0UUl4QmhfdUNsTkgzMS1FUWRLS2VuS1lmRjlNRXd0RkJfSkE5Vnkyay1Lb1ZScjUwakx3RnBHMDln?oc=5",
+     "source": "미디어투데이",
+     "published": "2026-12-31T08:27:00+00:00"
+    }
+   ],
+   "source_count": 6,
+   "summary": "청년이 머물고 만나고 성장하는 곳 관악구‘신림동쓰리룸’올해 누적 이용 4만명 돌파",
+   "created_at": "2026-12-30T22:26:16.513842+00:00",
+   "updated_at": "2026-12-31T11:00:09.422507+00:00",
+   "score": 4
+  },
+  {
+   "id": "4ab79cd15bf18ce7",
+   "title": "출산지원 최대 2000만원…2027년 충남 생활정책 이렇게 달라진다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZE5TSlJzNGRDVmdNZ3RxcTllZS0tOVI2Y0RrSVpPQ2R6bm1Jeks5R3JNcl8wU0NtWWJ5Yi1FTGpnSF9uTVJVdTgwUjI4MExHLXRxcGFuSURRSkp4V0tPX0hYUjNadWxVQ2lUTA?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "출산지원 최대 2000만원…2027년 충남 생활정책 이렇게 달라진다",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZE5TSlJzNGRDVmdNZ3RxcTllZS0tOVI2Y0RrSVpPQ2R6bm1Jeks5R3JNcl8wU0NtWWJ5Yi1FTGpnSF9uTVJVdTgwUjI4MExHLXRxcGFuSURRSkp4V0tPX0hYUjNadWxVQ2lUTA?oc=5",
+     "source": "에이티엔뉴스",
+     "published": "2026-12-31T03:22:30+00:00"
+    },
+    {
+     "title": "임업직불금 최대 36% 인상…2027년 산림정책 달라진다",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMXg4Z2NtWFl4a2ZxWWJRSWRVTU00b0NYaHFZRXJ4YVdkdURGWEc1dEpVaEZ1NEgyeUloYmxobFZjZC0tYWJnaVFBUlhrem5rYWVreDItTnpTMWR5d21IdDZybGthTGJ5STEw?oc=5",
+     "source": "대구신문",
+     "published": "2026-12-31T05:05:37+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "출산지원 최대 2000만원…2027년 충남 생활정책 이렇게 달라진다",
+   "created_at": "2026-12-31T05:12:43.389785+00:00",
+   "updated_at": "2026-12-31T11:00:09.403272+00:00",
+   "score": 3
+  },
+  {
+   "id": "42ee3d6e2f94f2d3",
+   "title": "2026년 군수품 상용화 정책 성과 발표회 개최",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtWnhEMVNNOHp1eDA2d3F1MUQ0b3pjM1BEekdEQkRfUWpiUFNoN1ZwdHRHamJ2YW5ycG5OSGhCZmVEYzFHeHJKV3NWV0VNZS14M1A4YkdSNDNyTDJYSm1BM0s2dG5vc1VOWlJGYy1qRzdyVTda?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "2026년 군수품 상용화 정책 성과 발표회 개최",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtWnhEMVNNOHp1eDA2d3F1MUQ0b3pjM1BEekdEQkRfUWpiUFNoN1ZwdHRHamJ2YW5ycG5OSGhCZmVEYzFHeHJKV3NWV0VNZS14M1A4YkdSNDNyTDJYSm1BM0s2dG5vc1VOWlJGYy1qRzdyVTda?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T02:12:58+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "2026년 군수품 상용화 정책 성과 발표회 개최",
+   "created_at": "2026-12-31T11:00:09.377972+00:00",
+   "updated_at": "2026-12-31T11:00:09.377972+00:00",
+   "score": 1
   },
   {
    "id": "8d95912dc75f4af3",
@@ -503,60 +830,6 @@
    "created_at": "2026-12-31T10:47:43.619379+00:00",
    "updated_at": "2026-12-31T10:47:43.619379+00:00",
    "score": 1
-  },
-  {
-   "id": "9892878670a00b8d",
-   "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "가족",
-    "주거",
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
-     "source": "www.pinenews.co.kr",
-     "published": "2026-12-30T23:08:00+00:00"
-    },
-    {
-     "title": "강원 고성군, 청년 공공임대주택 공모 선정…국비 49억원 확보",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVExtLUtfNmNIbnhwTVV4TFkxeUpWanRRSFdxem1rWHpsZGhOdXBJa0s3MlE0djVXU3JwQWY0ZmxOdWVGN19ZemVDSGVwS2JkOVJQVGlFOXNQcDTSAWBBVV95cUxQTTBVdFc4d0wyeGlBUXFIOWs4d3BpM3RXWVBCQnYyRWh5UmVzMW5YVFd3SDM4dTBGM1htMXNLNHRqM3FVVzgtTjVlLThpWGFlZDVkMVVFN3Y2RzJJbDNLZGw?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-31T00:21:19+00:00"
-    },
-    {
-     "title": "경남도, 청년특화주택 공모 선정…신진주역세권에 124가구 공급",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BVnlPM1ZDM2lnWVVRSlh5M1JmMG50UW5ncFFGRkNqcGFQUU9Sb3BfSHVoZ1ZZTTEtS3J0VWk0aHJUQjFEa2ZtNEdqbDJKbC1zZ3YxN0pQbGpRVWJ5TU5jbnZLLW1ZcWJKU1FN?oc=5",
-     "source": "CNB뉴스",
-     "published": "2026-12-31T00:32:33+00:00"
-    },
-    {
-     "title": "고창군 해리면, 지역제안형 특화주택 공모 선정…청년·농촌유학 가족 정착 기반 마련",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sYzhCcTNMYUtYT0VZSmxuemVkZU10elNRaFBCQkxBMUdybkItbVBNYVhQb2RRbjZxWnJhTVdMYVg4c3BYQVJfY0s2Qlg5ODJ6ZW95R1VLOF9WX1VLX21aRUFWdTFONjA?oc=5",
-     "source": "이로운넷",
-     "published": "2026-12-31T01:14:15+00:00"
-    },
-    {
-     "title": "하남교산에 청년특화주택 208세대 들어선다…국토부 공모 최종 선정",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yOUM1eGxVWXlIbHg5MExrYzFVMnBGZVRVUU1WVndKQURvU19aQVVxS2Z1Y0pqSnhBSnZNd0RMYTluMko1MjY3SFNTZDBzaEQ0UjV2V191YlplWC0wNmxqX2RuU3FPOXc?oc=5",
-     "source": "이로운넷",
-     "published": "2026-12-31T09:25:33+00:00"
-    },
-    {
-     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZmdZSkhiVVJuUG9qSWhXcVBjS3p2SmgwR2NkQ3RaeWd3LXZpZVozV0JNQ1ZpbmNwM0pCYWdOS3ZGdmVJN0pFaEpjbnVVcmlmVmpCcHgzTW1Icm5lMW9ORw?oc=5",
-     "source": "https://www.newsgb.co.kr/",
-     "published": "2026-12-31T09:50:10+00:00"
-    }
-   ],
-   "source_count": 6,
-   "summary": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
-   "created_at": "2026-12-30T23:56:22.601024+00:00",
-   "updated_at": "2026-12-31T10:47:43.611758+00:00",
-   "score": 5
   },
   {
    "id": "b91c534a13de23ff",
@@ -1512,52 +1785,6 @@
    "summary": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
    "created_at": "2026-12-31T03:05:52.913325+00:00",
    "updated_at": "2026-12-31T10:47:42.952606+00:00",
-   "score": 4
-  },
-  {
-   "id": "a300a9eaf5582278",
-   "title": "청년이 머물고 만나고 성장하는 곳 관악구‘신림동쓰리룸’올해 누적 이용 4만명 돌파",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWczZQdnZNQzV2RXdoVlB1Vm9rOXhLZGRzTS1Kdlh6YzlOdk1hVUFrSG5uX1NVQjVVWjNzVzVKdjkybnk1czRzUEdDclBNaWhuaUlGa2xQNDlxejRXTmpoVDBHUGFnY3ByZHU3Y3hJWQ?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "청년이 머물고 만나고 성장하는 곳 관악구‘신림동쓰리룸’올해 누적 이용 4만명 돌파",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWczZQdnZNQzV2RXdoVlB1Vm9rOXhLZGRzTS1Kdlh6YzlOdk1hVUFrSG5uX1NVQjVVWjNzVzVKdjkybnk1czRzUEdDclBNaWhuaUlGa2xQNDlxejRXTmpoVDBHUGFnY3ByZHU3Y3hJWQ?oc=5",
-     "source": "뉴스파이어",
-     "published": "2026-12-30T21:23:09+00:00"
-    },
-    {
-     "title": "관악구, ‘신림동쓰리룸’ 올해 누적 이용 4만 명 돌파…“청년 일상·성장 지원 박차”",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ad0pqNXRKX0FDdWNub1ZyaVV3WVFhRGFDYW5YUVZ5dy04UUhlblE0Z0hsWnl2cWVSMi0wWWFuaWV2VlJvT1R0Zk1OSFI2VXhq?oc=5",
-     "source": "문화일보",
-     "published": "2026-12-30T22:54:10+00:00"
-    },
-    {
-     "title": "관악구 청년 사랑방 '신림동쓰리룸'…올해 이용객 4만명 돌파 [구청 브리프]",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qRDd5RmttenpwM0ludS1lY1JWMDY0bWZjaTlYYTg0Z25MbzFWWUptck9nSE50UmZ4bHZka2YyaG1TYUNiWUNnNzhwbmZYYmVORm9oV0xzSFhwdw?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-31T00:41:55+00:00"
-    },
-    {
-     "title": "관악구 청년활동 거점 ‘신림동쓰리룸’, 올해 이용 4만 1,767명 돌파",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MLWkyaHY5cFY2Smt1Y2VHa1lYVVl6RlQwR2paaVdCODZ6S0VYNENLZmtqZnFGa0czMHlXVkpjbTlDSW51UXdfUEpSVTFFVHV6U3F3YTAyeVFwOEp4bFY2ZGVUaFhFZHk3N2c?oc=5",
-     "source": "관악신문",
-     "published": "2026-12-31T03:47:15+00:00"
-    },
-    {
-     "title": "하남시, 청년이 머물고 성장하는 도시로… 교산에 청년특화주택 208세대 조성",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QN0VkVk1hWDBxWk5DNkJWUVJueGVaVGNicFc2SFFQOUFFb0Q3TGhTY2pCajl0VHQ0dFJxTDBvSjg3Y1h2ZVlYTFJn?oc=5",
-     "source": "경기평화신문",
-     "published": "2026-12-31T08:27:00+00:00"
-    }
-   ],
-   "source_count": 5,
-   "summary": "청년이 머물고 만나고 성장하는 곳 관악구‘신림동쓰리룸’올해 누적 이용 4만명 돌파",
-   "created_at": "2026-12-30T22:26:16.513842+00:00",
-   "updated_at": "2026-12-31T10:47:42.947195+00:00",
    "score": 4
   },
   {
@@ -3243,36 +3470,6 @@
    "created_at": "2026-12-31T09:02:58.467587+00:00",
    "updated_at": "2026-12-31T09:02:58.467587+00:00",
    "score": 2
-  },
-  {
-   "id": "1e7c5c87a1515c62",
-   "title": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03MnBjZVpKeHJBNm9UWGt0RFlXbjlncTZUS0lKa3IzaDd6ZzN2M1RHTThzM1hSakxYNTVyR3Vqd1FGc19iWnBlY0dURU1VNHIxeUEwNXIyOGxtS01mS3NyakRfTQ?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "개인정보",
-    "보안"
-   ],
-   "articles": [
-    {
-     "title": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03MnBjZVpKeHJBNm9UWGt0RFlXbjlncTZUS0lKa3IzaDd6ZzN2M1RHTThzM1hSakxYNTVyR3Vqd1FGc19iWnBlY0dURU1VNHIxeUEwNXIyOGxtS01mS3NyakRfTQ?oc=5",
-     "source": "쿠키뉴스",
-     "published": "2026-12-30T21:00:11+00:00"
-    },
-    {
-     "title": "소노인터내셔널, 고객 개인정보 유출에 사과...개보위 신고",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZXhqcFROb1hrRDU5SDZ2RlRNUUJlaVVqY1V5TWNkamN6U0RkZ3NvZ2w4SmpKTk5CcmJWM2xHQ0E5VktIYnB6aUFsc3VOY2hSQWZHZUZRVzhndk52?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T07:55:00+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
-   "created_at": "2026-12-30T22:26:16.448748+00:00",
-   "updated_at": "2026-12-31T09:02:58.462369+00:00",
-   "score": 4
   },
   {
    "id": "a920d803c5377d70",
@@ -10669,28 +10866,6 @@
    "score": 1
   },
   {
-   "id": "4ab79cd15bf18ce7",
-   "title": "출산지원 최대 2000만원…2027년 충남 생활정책 이렇게 달라진다",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZE5TSlJzNGRDVmdNZ3RxcTllZS0tOVI2Y0RrSVpPQ2R6bm1Jeks5R3JNcl8wU0NtWWJ5Yi1FTGpnSF9uTVJVdTgwUjI4MExHLXRxcGFuSURRSkp4V0tPX0hYUjNadWxVQ2lUTA?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "정책"
-   ],
-   "articles": [
-    {
-     "title": "출산지원 최대 2000만원…2027년 충남 생활정책 이렇게 달라진다",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZE5TSlJzNGRDVmdNZ3RxcTllZS0tOVI2Y0RrSVpPQ2R6bm1Jeks5R3JNcl8wU0NtWWJ5Yi1FTGpnSF9uTVJVdTgwUjI4MExHLXRxcGFuSURRSkp4V0tPX0hYUjNadWxVQ2lUTA?oc=5",
-     "source": "에이티엔뉴스",
-     "published": "2026-12-31T03:22:30+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "출산지원 최대 2000만원…2027년 충남 생활정책 이렇게 달라진다",
-   "created_at": "2026-12-31T05:12:43.389785+00:00",
-   "updated_at": "2026-12-31T05:12:43.389785+00:00",
-   "score": 1
-  },
-  {
    "id": "7ad2bb00ae65fde7",
    "title": "[신년사] 이용철 법무장관 \"새로운 형사사법체계에 믿음 드려야\"",
    "link": "https://www.yna.co.kr/view/AKR20261231083200004",
@@ -12409,41 +12584,6 @@
    "created_at": "2026-12-31T03:05:54.062896+00:00",
    "updated_at": "2026-12-31T03:05:54.062896+00:00",
    "score": 1
-  },
-  {
-   "id": "f905c15e25c045f7",
-   "title": "서울 강서 등 18곳에 청년ㆍ고령자 위한 특화주택 3307가구 조성",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxcGFXaExUMVNKbkpoMUg4dHJBRlhVTXViNEpaZTRlVDVoM0pDaFR4Ym5CN2pvdzd0Nzl6TVFMc3NPdTBfTkNkWlRYbnVNWnpPWmVXMWpka01aSUlWWG0xTVVIandPMTdLMXc0LUVOUDgzajg?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "고령",
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "서울 강서 등 18곳에 청년ㆍ고령자 위한 특화주택 3307가구 조성",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxcGFXaExUMVNKbkpoMUg4dHJBRlhVTXViNEpaZTRlVDVoM0pDaFR4Ym5CN2pvdzd0Nzl6TVFMc3NPdTBfTkNkWlRYbnVNWnpPWmVXMWpka01aSUlWWG0xTVVIandPMTdLMXc0LUVOUDgzajg?oc=5",
-     "source": "대한경제",
-     "published": "2026-12-30T06:15:58+00:00"
-    },
-    {
-     "title": "여주시, 고령자·청년 맞춤형 공공임대주택 300호 조성 추진",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE16dDN6SE8waVE5bWU3aVBVbDhxYXJvbmV5S296QnVnOTVkWll1T2t5YWxrbDhCTmhGWG4waFFtdzBsQkFNMVE?oc=5",
-     "source": "경인미래신문",
-     "published": "2026-12-31T01:55:00+00:00"
-    },
-    {
-     "title": "여주시-LH, 2028년 착공…고령자 100호·청년 200호 특화주택 조성",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wWl9NOG45dmczRDlZUGp4Rm96QlhhbkxqMjZlMk1TcThfcjZDXzJITlRjNzFtS3BzOTZQTXRyY0dJVEZOc1NiZWxRTUhQVjQtWTdtc2VfQ1I0V3NyODdUZFQwVkt1SEY3NWhaT0NfNTk?oc=5",
-     "source": "인천일보",
-     "published": "2026-12-31T02:28:00+00:00"
-    }
-   ],
-   "source_count": 3,
-   "summary": "서울 강서 등 18곳에 청년ㆍ고령자 위한 특화주택 3307가구 조성",
-   "created_at": "2026-12-30T22:26:15.682030+00:00",
-   "updated_at": "2026-12-31T03:05:54.051569+00:00",
-   "score": 4
   },
   {
    "id": "46bde56b675e0b09",
@@ -20814,34 +20954,6 @@
    "created_at": "2026-12-30T22:26:15.875163+00:00",
    "updated_at": "2026-12-30T22:59:21.253057+00:00",
    "score": 4
-  },
-  {
-   "id": "04c0e8b268ce739e",
-   "title": "이재명 대통령, 청와대 직원 격려 오찬 관련 전예현 부대변인 서면 브리핑",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzFsRTlUWlY4aGhCMUZNb0o1UTVsZGdfSnp4RkVzYl9YbEpZemdNeVd2Vzd6X0VEc0tlajh0VGJYSzBHMDhvc0o0WWJfcWZKY2U0Y09IcGl2cmExOW02U1Aya3V2Ri04RmZNcVdUZ25JZXBmdkZmMjByZDBmMVVOUXhxREEzZ21va0xlZFBlRDg?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "복지"
-   ],
-   "articles": [
-    {
-     "title": "이재명 대통령, 청와대 직원 격려 오찬 관련 전예현 부대변인 서면 브리핑",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRzFsRTlUWlY4aGhCMUZNb0o1UTVsZGdfSnp4RkVzYl9YbEpZemdNeVd2Vzd6X0VEc0tlajh0VGJYSzBHMDhvc0o0WWJfcWZKY2U0Y09IcGl2cmExOW02U1Aya3V2Ri04RmZNcVdUZ25JZXBmdkZmMjByZDBmMVVOUXhxREEzZ21va0xlZFBlRDg?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T06:04:24+00:00"
-    },
-    {
-     "title": "이재명 대통령 부부, 발달장애인복지관 현장 방문 관련 안귀령 부대변인 서면브리핑",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CWVdlLXg2djc5by11Q1FkVnZJMk1kYjYybkp4T1RXZFpRRFhLQjhJUWRmTTBQV0lDakNReGRTSDQ3d3NjaXQtR1ZCaVh5RXRWbmlBRU9OVFJ5SGZOSWQ5QTVYUUplcGp3N2JLTVdSRHM?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T09:19:19+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "이재명 대통령, 청와대 직원 격려 오찬 관련 전예현 부대변인 서면 브리핑",
-   "created_at": "2026-12-30T22:59:21.168233+00:00",
-   "updated_at": "2026-12-30T22:59:21.247768+00:00",
-   "score": 2
   },
   {
    "id": "3ed04dba2e6e933c",
