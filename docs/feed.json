@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:01:33.373097+00:00",
+ "generated_at": "2026-12-31T20:55:11.104201+00:00",
  "categories": [
   {
    "id": "사회_정책제도",
@@ -19,17 +19,17 @@
   }
  ],
  "stats": {
-  "total": 1434,
+  "total": 1451,
   "by_category": {
-   "사회_생활문화": 406,
-   "사회_정책제도": 435,
+   "사회_생활문화": 409,
+   "사회_정책제도": 442,
    "사회_경제산업": 282,
-   "사회_기술미디어": 311
+   "사회_기술미디어": 318
   },
   "top_keywords": [
    {
     "word": "ai",
-    "count": 207
+    "count": 213
    },
    {
     "word": "청년",
@@ -37,11 +37,11 @@
    },
    {
     "word": "인공지능",
-    "count": 102
+    "count": 104
    },
    {
     "word": "건강",
-    "count": 77
+    "count": 78
    },
    {
     "word": "지원",
@@ -50,6 +50,791 @@
   ]
  },
  "issues": [
+  {
+   "id": "a28421f7d5f19933",
+   "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
+   "link": "https://www.yna.co.kr/view/AKR20270101008900055",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
+     "link": "https://www.yna.co.kr/view/AKR20270101008900055",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:43:49+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(익산=연합뉴스) 김문경 기자 = 전북 익산에서 외국인 여성 2명이 둔기에 맞아 숨지거나 다쳐 경찰이 조사 중이다.",
+   "created_at": "2026-12-31T20:55:10.987013+00:00",
+   "updated_at": "2026-12-31T20:55:10.987013+00:00",
+   "score": 1
+  },
+  {
+   "id": "27b8646e5f1e19dc",
+   "title": "대구 남구 앞산빛마루채, 새해 첫 청년 미디어아트 전시",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9neHR3MXZWRlJQZ3puZ3ZkSTI4RDdQY1hZVmEzd0hBdVYtcjJtWnk5R0hpQmFTZWkydzZMQndJQmgwMnd4OEEyTTFoS2tDSFNLMXJNdGJWVlpodjJuLVBSMFp2YVY?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "대구 남구 앞산빛마루채, 새해 첫 청년 미디어아트 전시",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9neHR3MXZWRlJQZ3puZ3ZkSTI4RDdQY1hZVmEzd0hBdVYtcjJtWnk5R0hpQmFTZWkydzZMQndJQmgwMnd4OEEyTTFoS2tDSFNLMXJNdGJWVlpodjJuLVBSMFp2YVY?oc=5",
+     "source": "매일일보",
+     "published": "2026-12-31T05:21:06+00:00"
+    },
+    {
+     "title": "논산 청년 작가 11인, 새해 첫 전시…회화 30여 점 선보인다",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZzJxN2t1Q1FURElQaWZTcWs5dDB0emNoMmxteGYzQ1JPODlDOTBuT1ZLbHVUMS1EWk1LRjlIbnVJdDJvc0hTblU3TjYtTURFZ1JHZExn?oc=5",
+     "source": "뉴스21 통신",
+     "published": "2026-12-31T07:04:21+00:00"
+    },
+    {
+     "title": "논산 청년 작가 11인, 새해 첫 전시로 시민 만난다",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45UDVXV0E5Vmh2RTZPZlkyYWY4LWNmWEFrbnAwWGhoNldTcHktQVlyVS1yZHJIRzBuVlNyZWdDRHNfTFpCcUpXVzFkUkg4bVdqNDlqMVBJR0JWemlDOGlvNWhrd1VVZE5rWnpTQWZmbkt1SUU?oc=5",
+     "source": "충남일보",
+     "published": "2026-12-31T14:17:32+00:00"
+    },
+    {
+     "title": "대구 남구 앞산빛마루채, 청년들의 빛으로 새해 연다.",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51b0R1VmpfRHY1aVFyZzM4RUVBemJsdldUa0l2RkdWRUp2TVZTMm1ldzM5cmdZaVhHeFBJNmoySkFTdm1qbjZfQUw0UFBYRzVqTmZEWUxfbWdjclE5N0I0MFZQSU40TGc?oc=5",
+     "source": "씨원뉴스",
+     "published": "2026-12-31T20:41:14+00:00"
+    }
+   ],
+   "source_count": 4,
+   "summary": "대구 남구 앞산빛마루채, 새해 첫 청년 미디어아트 전시",
+   "created_at": "2026-12-31T07:30:31.488478+00:00",
+   "updated_at": "2026-12-31T20:55:10.975095+00:00",
+   "score": 4
+  },
+  {
+   "id": "2d90e91c528137f9",
+   "title": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+   "link": "https://www.yna.co.kr/view/AKR20261231088700004",
+   "category": "사회_정책제도",
+   "keywords": [
+    "안전"
+   ],
+   "articles": [
+    {
+     "title": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "link": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "source": "연합뉴스",
+     "published": "2026-12-31T04:34:33+00:00"
+    },
+    {
+     "title": "韓총리, 전국 한파·대설 예보에 \"취약계층 보호에 만전\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231105300001",
+     "source": "연합뉴스",
+     "published": "2026-12-31T05:43:44+00:00"
+    },
+    {
+     "title": "동해해경청, 새해 첫날 높은 파도 예보…해맞이객 안전 당부",
+     "link": "https://www.yna.co.kr/view/AKR20261231119200062",
+     "source": "연합뉴스",
+     "published": "2026-12-31T06:41:29+00:00"
+    },
+    {
+     "title": "새해 첫날 '영하 16도' 매서운 한파…해돋이 구름 사이로",
+     "link": "https://www.yna.co.kr/view/AKR20261231142300530",
+     "source": "연합뉴스",
+     "published": "2026-12-31T08:37:01+00:00"
+    },
+    {
+     "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+     "link": "https://www.yna.co.kr/view/AKR20270101008000034",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:33:53+00:00"
+    },
+    {
+     "title": "제주 새해 첫날 한파에 강풍…산지 30㎝ 이상 폭설",
+     "link": "https://www.yna.co.kr/view/AKR20270101008500056",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:35:35+00:00"
+    },
+    {
+     "title": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
+     "link": "https://www.yna.co.kr/view/AKR20270101008700054",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:37:35+00:00"
+    }
+   ],
+   "source_count": 7,
+   "summary": "(서울=연합뉴스) 김준태 기자 = 정미년(丁未年) 첫날인 1월 1일 서울의 기온이 영하 14도까지 떨어지는 등 주말 내내 극한 추위가 이어질 것...",
+   "created_at": "2026-12-31T05:12:43.991408+00:00",
+   "updated_at": "2026-12-31T20:55:10.963810+00:00",
+   "score": 3
+  },
+  {
+   "id": "9143b65ff5dcdf9c",
+   "title": "[美특징주]앤스로픽, 클로드 개인정보 수집 관련 소송 제기…주가 급락",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU01FR1RXRFUyS1JLMk10MzBmT0lrQ09BdEphREF6bDUzUjFxTzh1VFVqNjNyMzg5RkQ5c0JCaTBGbUV0Tm1ZeUtwWkRra01ueUhDMk55R1NmTjdMR1l2M2I1ajQtRF84dUpKaUsweG5FVFdscjJFTE05aGNhY2xOYw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "개인정보"
+   ],
+   "articles": [
+    {
+     "title": "[美특징주]앤스로픽, 클로드 개인정보 수집 관련 소송 제기…주가 급락",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU01FR1RXRFUyS1JLMk10MzBmT0lrQ09BdEphREF6bDUzUjFxTzh1VFVqNjNyMzg5RkQ5c0JCaTBGbUV0Tm1ZeUtwWkRra01ueUhDMk55R1NmTjdMR1l2M2I1ajQtRF84dUpKaUsweG5FVFdscjJFTE05aGNhY2xOYw?oc=5",
+     "source": "이데일리",
+     "published": "2026-12-31T20:36:43+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[美특징주]앤스로픽, 클로드 개인정보 수집 관련 소송 제기…주가 급락",
+   "created_at": "2026-12-31T20:55:10.947190+00:00",
+   "updated_at": "2026-12-31T20:55:10.947190+00:00",
+   "score": 1
+  },
+  {
+   "id": "17214459baf5286d",
+   "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+   "link": "https://www.yna.co.kr/view/AKR20261231145500002",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능",
+    "반도체"
+   ],
+   "articles": [
+    {
+     "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+     "link": "https://www.yna.co.kr/view/AKR20261231145500002",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:35:03+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(세종=연합뉴스) 이세원 안채원 이미령 기자 = 2027년 새해 한국 경제는 인공지능(AI) 투자 확대에 따른 반도체 호황과 수출 호조에 힘입어...",
+   "created_at": "2026-12-31T20:55:10.919163+00:00",
+   "updated_at": "2026-12-31T20:55:10.919163+00:00",
+   "score": 2
+  },
+  {
+   "id": "3306e0aca0dbc8cb",
+   "title": "전북 군산시(옥도면 제외)·김제에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270101002700527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "전북 군산시(옥도면 제외)·김제에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270101002700527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T16:24:24+00:00"
+    },
+    {
+     "title": "전북 군산옥도면(어청도 제외)에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270101007800527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:13:10+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(전주=연합뉴스) 기상청은 1일 오전 1시 20분을 기해 군산시(옥도면 제외)·김제에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2026-12-31T17:02:10.553382+00:00",
+   "updated_at": "2026-12-31T20:55:10.891292+00:00",
+   "score": 2
+  },
+  {
+   "id": "011f80188cadd4c8",
+   "title": "李대통령 '양극화 완화·통합' 키워드로 집권 3년차 밑그림",
+   "link": "https://www.yna.co.kr/view/AKR20261231143400001",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "李대통령 '양극화 완화·통합' 키워드로 집권 3년차 밑그림",
+     "link": "https://www.yna.co.kr/view/AKR20261231143400001",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:00:06+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 임형섭 기자 = 집권 3년차를 맞은 이재명 대통령이 정묘년 첫날인 1일 신년사를 통해 '양극화 완화'와 '국민 통합'에 대한 ...",
+   "created_at": "2026-12-31T20:55:10.874546+00:00",
+   "updated_at": "2026-12-31T20:55:10.874546+00:00",
+   "score": 1
+  },
+  {
+   "id": "fd48350bc2797410",
+   "title": "[신년사] 李, “민생 역전” 선언…“양극화 완화에 모든 역량 투입”",
+   "link": "https://www.etnews.com/20261231000135",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "[신년사] 李, “민생 역전” 선언…“양극화 완화에 모든 역량 투입”",
+     "link": "https://www.etnews.com/20261231000135",
+     "source": "전자신문",
+     "published": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "[신년사] 韓총리 \"민생 개선과 양극화 완화에 역량 집중\"",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WTG1EVkVpX3hJOEdyV21zQUlzR1Q3V3RYcXZnNURUcWNvMUVQdXdWWjZBeXMyZ3dVOXA5bVlwTHpnNTJGQ0ZyWkRWQ0VGdmVtTGNuUkI0VFFudE3SAWBBVV95cUxNalR0TGpjRHkyazRCTmYyX3hQR1BkVVlpV2JwbFF5R0JFaElmQ2puUlM5cWhCalFseHJuYUs4b0o5MGZJMGw4TW5UMjljWWo0NkxLbkV6S016SkpobjRqWWQ?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:00:04+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "이재명 대통령이 2027년 새해 국정 운영의 최우선 과제로 양극화 해소를 제시했다. 지난해 거시경제 지표 개선을 바탕으로 재도약의 기틀을 다진 만큼 올해는 경제적 성과를 국민 개개인의 살림살이 개선으로 연결하겠다는 구상이다.",
+   "created_at": "2026-12-31T20:55:10.758562+00:00",
+   "updated_at": "2026-12-31T20:55:10.858067+00:00",
+   "score": 4
+  },
+  {
+   "id": "06c18f6540f79d6b",
+   "title": "새해에도 12·3 비상계엄 재판 계속…이달 윤석열 내란 항소심 선고",
+   "link": "https://www.yna.co.kr/view/AKR20261231127300004",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "새해에도 12·3 비상계엄 재판 계속…이달 윤석열 내란 항소심 선고",
+     "link": "https://www.yna.co.kr/view/AKR20261231127300004",
+     "source": "연합뉴스",
+     "published": "2026-12-31T20:00:01+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 김빛나 기자 = 새해에도 12·3 비상계엄 관련자들의 형사 책임을 가리는 법원 판단이 잇따를 전망이다.",
+   "created_at": "2026-12-31T20:55:10.841546+00:00",
+   "updated_at": "2026-12-31T20:55:10.841546+00:00",
+   "score": 1
+  },
+  {
+   "id": "72df86b9fdd6227e",
+   "title": "李대통령, “주거·일자리·서민금융 국정 전면에...말 아닌 결과로 증명”",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucGdDVG56WkhIUWpDczdOZHJqb09qRUdFdkM1UW9GdFVmZGlxLTlQZ3g3WEl6MnFyZUExVkttY1NmSFF5RndiaktfdnYwZEktWnNtS1FmRzFVTlk?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "주거"
+   ],
+   "articles": [
+    {
+     "title": "李대통령, “주거·일자리·서민금융 국정 전면에...말 아닌 결과로 증명”",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucGdDVG56WkhIUWpDczdOZHJqb09qRUdFdkM1UW9GdFVmZGlxLTlQZ3g3WEl6MnFyZUExVkttY1NmSFF5RndiaktfdnYwZEktWnNtS1FmRzFVTlk?oc=5",
+     "source": "경기일보",
+     "published": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "李대통령 \"주거·일자리·서민금융 프로젝트 국정 전면에 배치\"",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tTlZKS25iSFE5MWU2THJONTdiZEo0UUd1dmNkVHlFUldaZE9veEV1eWN5WUs2UXZVWTBTRUI4cVI0aG43MlZCdFB5MkdjcTdXOVNFbjZOZTY0WXVpMFNuWG1jQlFjMHU1OVlYS2xmUQ?oc=5",
+     "source": "대전일보",
+     "published": "2026-12-31T20:00:00+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "李대통령, “주거·일자리·서민금융 국정 전면에...말 아닌 결과로 증명”",
+   "created_at": "2026-12-31T20:55:10.808488+00:00",
+   "updated_at": "2026-12-31T20:55:10.825005+00:00",
+   "score": 3
+  },
+  {
+   "id": "0448aeb0f7d6724b",
+   "title": "[2027 신년사] 국무총리 “주거안정-일자리-서민금융에 50兆 투입”",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTnBPOEpJcU16ak9KRHhmVWU5eFA1WnJKTEpzVmxGTlhBc3lBcGMtUkRib2hZek9EdVhGV2hRc1BzWTg2OHY5TkdiVHQ3YV83eU92RkdXRVBHamdKblNPZFZ2NGxMcklOMDljWU5IZVNCXzRKSF9xZXdCMVhYOEszUmM5N0EzQdIBmgFBVV95cUxPTHdxVjAtMDBmaEk1cFNaWG13d1FQMTFnV0M3QkxBVVhoWW5mYkJIQWtqZFBfZmVNTUc0TEE2Tk96WnJZaTNJa1BnRWJ0UGdCVldWMDJDREJRTTFnaW9QV0xXdXJYWjVMT1FKWS1oRE5jUGlJVGxMMkVzbDZ2ZEUtNVJPTlJsbG9sMXQzZndoZmhDVEUyajhkNndn?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "주거"
+   ],
+   "articles": [
+    {
+     "title": "[2027 신년사] 국무총리 “주거안정-일자리-서민금융에 50兆 투입”",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTnBPOEpJcU16ak9KRHhmVWU5eFA1WnJKTEpzVmxGTlhBc3lBcGMtUkRib2hZek9EdVhGV2hRc1BzWTg2OHY5TkdiVHQ3YV83eU92RkdXRVBHamdKblNPZFZ2NGxMcklOMDljWU5IZVNCXzRKSF9xZXdCMVhYOEszUmM5N0EzQdIBmgFBVV95cUxPTHdxVjAtMDBmaEk1cFNaWG13d1FQMTFnV0M3QkxBVVhoWW5mYkJIQWtqZFBfZmVNTUc0TEE2Tk96WnJZaTNJa1BnRWJ0UGdCVldWMDJDREJRTTFnaW9QV0xXdXJYWjVMT1FKWS1oRE5jUGlJVGxMMkVzbDZ2ZEUtNVJPTlJsbG9sMXQzZndoZmhDVEUyajhkNndn?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-12-31T20:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[2027 신년사] 국무총리 “주거안정-일자리-서민금융에 50兆 투입”",
+   "created_at": "2026-12-31T20:55:10.791936+00:00",
+   "updated_at": "2026-12-31T20:55:10.791936+00:00",
+   "score": 1
+  },
+  {
+   "id": "39338c56bbf225cc",
+   "title": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환…AI해킹 선제 대응\"",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wOTJ0SjA4OTRrU05tRk9BMERrTXlyS2xKS3pDTmQ1TzVmMUx0WjJLbXJhWTJIUzBjMzllaVhicDFmNFI4cmxqdXhZNngtX2c4TEJTc2w1cjBRQmlpQTYzNWNR?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환…AI해킹 선제 대응\"",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wOTJ0SjA4OTRrU05tRk9BMERrTXlyS2xKS3pDTmQ1TzVmMUx0WjJLbXJhWTJIUzBjMzllaVhicDFmNFI4cmxqdXhZNngtX2c4TEJTc2w1cjBRQmlpQTYzNWNR?oc=5",
+     "source": "뉴스1",
+     "published": "2026-12-31T20:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환…AI해킹 선제 대응\"",
+   "created_at": "2026-12-31T20:55:10.775425+00:00",
+   "updated_at": "2026-12-31T20:55:10.775425+00:00",
+   "score": 2
+  },
+  {
+   "id": "edf9676bd9ef1407",
+   "title": "[2027 신년사] 노연홍 한국제약바이오협회장 “어떤 상황에서도 혁신 멈춰선 안 돼”",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmd3VvZWdwZ1Q5R3JzRGhEM0lXbzhEQ0JPRVpUZjVFZHlrbmdkYVdKNHZ0cVF1WTRudk9nQVBCZUMya2Flck9YUXZYYWNiYzhlTmdEZA?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[2027 신년사] 노연홍 한국제약바이오협회장 “어떤 상황에서도 혁신 멈춰선 안 돼”",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmd3VvZWdwZ1Q5R3JzRGhEM0lXbzhEQ0JPRVpUZjVFZHlrbmdkYVdKNHZ0cVF1WTRudk9nQVBCZUMya2Flck9YUXZYYWNiYzhlTmdEZA?oc=5",
+     "source": "더글로벌기빙뉴스",
+     "published": "2026-12-31T20:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[2027 신년사] 노연홍 한국제약바이오협회장 “어떤 상황에서도 혁신 멈춰선 안 돼”",
+   "created_at": "2026-12-31T20:55:10.742148+00:00",
+   "updated_at": "2026-12-31T20:55:10.742148+00:00",
+   "score": 1
+  },
+  {
+   "id": "e3b6e61a0c155fd2",
+   "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "개인정보",
+    "건강",
+    "보안",
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-30T18:50:22+00:00"
+    },
+    {
+     "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uV2F3NGZlTFlmUEsySzJjZ1Q3MlhDcnhRa2FtQVdleVU5UzY3TTd3eXZvV2ktSGtnQTNOc3dWRXg0X2VKMUIzdG9QQ1dDNlNwd2pGaXNRVG5MTGxmU1RXVHo1dWplS2dkeWM3cw?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-30T21:21:13+00:00"
+    },
+    {
+     "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOOGZNOW05ZTBPS0E1SHFicU9CVFNqTWlvWkE5eDFpaWprUWFUbGNYcVk5Z2s2Si1IOXplQkVLUzh1WThPUlItRVR0Q1RMMEszZlE4cndFYWhsM29Fd2w1UXZTSHA3NW9WY09hdA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-31T00:05:50+00:00"
+    },
+    {
+     "title": "삼진제약, 사이버 공격에 개인정보 유출 정황…피해 범위 조사",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbmt1cW42NUtuWkc3d0o3MWZRZjhQM1NFZFd4MHpsVjlTSFo2NFNhaVdFOUgwMnYwMFMxSDl0LVdjcHVhbGpxYl9IelpMRkl2VXRacWlkZ0YwSXRk?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T00:12:00+00:00"
+    },
+    {
+     "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSUkxd3U4a0Z0UFVMMlFGUE5NUzJPWVotNGR1ZkRGNDFmd1ZhQi1BZUEtMTViR0gtcmZiaWdWQVIxdlY2N2R4ZWhBRUp0Sm55RmpyajI5b29iNWFoMkcxY1JKX0RVeVQ3U3ZR?oc=5",
+     "source": "보안뉴스",
+     "published": "2026-12-31T03:22:01+00:00"
+    },
+    {
+     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFd3TXpPQ3NVTV9YUHBGNVNiTEFJbEF2dHBKWE9nVUI4Z2tjQkRkSGRzanVTQVlfek5BWFVESnZFUTRlM0FqVlZPT1hmR2wyWFlVUHlMMXJRWjJvRlAzd0psZHI1LXNaRGl2cA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-31T07:18:11+00:00"
+    },
+    {
+     "title": "KFC코리아, 외부 해킹에 개인정보 유출.. 전·현직 임직원 정보 털려",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERG5Cem1DREJvYVdjamNzUS1tY1VsRzBXRU4wMEo3UE9oTHhLRGZ1ODlJZV9SQ0RTcG9uM01YdVEySzluMkFtZVoxWFFYVFhRYUlEd0N0RUN1Zw?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": "2026-12-31T08:05:34+00:00"
+    },
+    {
+     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231146551030",
+     "source": "연합뉴스",
+     "published": "2026-12-31T09:27:34+00:00"
+    },
+    {
+     "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
+     "source": "보안뉴스",
+     "published": "2026-12-31T09:37:30+00:00"
+    },
+    {
+     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xcjFabXJQUlZ6QjdaT1RsVTdYRmRrREVtYlo2QWptOXVRc0F1X3ltWmNLZkVPeC02UHEwb3VWVmNGbENMYjVndzJuUGc1QTdjamVhbHhNVlJxRkVhbkpvOHcxRE5zQTdXbmc?oc=5",
+     "source": "SBS 뉴스",
+     "published": "2026-12-31T09:47:49+00:00"
+    },
+    {
+     "title": "경기도 장애인기회소득 참여자 개인정보 유출…추미애 지사, 추가 피해 차단·위탁기관 긴급 점검 지시",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFpSd3pGRnQ0V091R0QtdktpclEybjQ3Wktmbjh5ellMX1pQckZ4aWhMemZ5eVZTdk1GVWVSLU0xTUZyNUJsYms2eXhhOFRmeW1aRG9NMjdVWmswTFFhclpMTGpKQmF1SHY5eTZ0LTNmVzJrME1oTlZDck83RmNDWnB3eDVWOWEwNU1mSWhPazJXY3c?oc=5",
+     "source": "성남포커스",
+     "published": "2026-12-31T10:30:00+00:00"
+    },
+    {
+     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "source": "동아일보",
+     "published": "2026-12-31T11:52:00+00:00"
+    },
+    {
+     "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KY0x2REpiOEdZek0zX1YtdUFGLUowYUNsZmJBWUphRjktc25aUUdRRF9pR2pMYUZKUFhnUDFYXzZLbTNlR3kwaGdqZ3NoakJJb1ctbk16Q3ZfbVJsTmhhTHNOSHlUVDl0bzV2ay1SNnY0S2FUYXfSAWZBVV95cUxPVFMydGstUm1FSjhuUTcxZE41Y1gwU0xiMVJuV3lvNFc0by16c3B0Z2V1NTZVRVRYbWY5UTFHRlBaZHFkTEMtYjIzM1dlR3FmUXYtcUFBMklDU3c2WWlGUUdpa3lQcVE?oc=5",
+     "source": "동아일보",
+     "published": "2026-12-31T11:52:00+00:00"
+    },
+    {
+     "title": "프랑스 정부 신분증 발급 시스템 해킹…개인정보 유출 정황",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rZndVOGxRS3o2LTZRbWV0MkFNNk9UUWstVVhoV1lLWG1hMVpQbzgwMXRsM2w0NS1QQ0k0dHVSb1VEQnBwdGI2T1htMlEzTHhFLVNneHNIeDF4enIzN3labtIBeEFVX3lxTE5YZGpockUtdUw3M0l2enJyRHljS3R2U1BrQ2pPWUgtTFVUM2tLcGhGSmtVRndhUHVTMXhKYVI4RWg3aHFtOXRGX19EaGVydlJ0eUNsNWdnQWltQnRsRy1OY1V1Yjh2Q0p6dnlrRXZDTG90SEJPSXBhaA?oc=5",
+     "source": "뉴시스",
+     "published": "2026-12-31T19:54:32+00:00"
+    }
+   ],
+   "source_count": 14,
+   "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+   "created_at": "2026-12-30T22:26:16.078790+00:00",
+   "updated_at": "2026-12-31T20:55:10.739024+00:00",
+   "score": 5
+  },
+  {
+   "id": "335184db006082ab",
+   "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
+   "link": "https://www.yna.co.kr/view/AKR20270101004100527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
+     "link": "https://www.yna.co.kr/view/AKR20270101004100527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T17:43:41+00:00"
+    },
+    {
+     "title": "세종북부에 대설주의보 해제…한파주의보 유지",
+     "link": "https://www.yna.co.kr/view/AKR20270101006900527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T19:33:51+00:00"
+    },
+    {
+     "title": "충남 천안에 대설주의보 해제…천안·계룡에 한파주의보 유지",
+     "link": "https://www.yna.co.kr/view/AKR20270101007000527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T19:34:10+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "(대전=연합뉴스) 기상청은 1일 오전 2시 40분을 기해 천안에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2026-12-31T19:01:32.998302+00:00",
+   "updated_at": "2026-12-31T20:55:10.722359+00:00",
+   "score": 2
+  },
+  {
+   "id": "85858c7c3af0dbfc",
+   "title": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\"",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYnFlTTBuN3R2UXR4Q1h1UU9sTlFuUEhGazFsM25scW5tb2NIbXEwMllXemZEUmZyTnJJY3o5bTJMamxuaFd1SGxhUm1teTVxdmNxTnNsWHJpblVDTzZpNnRjSXh0Ympxb0JSVEx30gFzQVVfeXFMTklpY1FGSTFmWjBRZXR3THBKMFRnQU1PRUxMQm5fSjBzV3hmX2JKTzZtbll6OHY2aHVCSDZkY3lJM1N3a2hyUEtFVkR4RHFQbU50NWFuX3g0TVF2ZDVoYXVrOHJlV1lyU3NiVFlBTFhHRHlZaw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "반도체"
+   ],
+   "articles": [
+    {
+     "title": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\"",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYnFlTTBuN3R2UXR4Q1h1UU9sTlFuUEhGazFsM25scW5tb2NIbXEwMllXemZEUmZyTnJJY3o5bTJMamxuaFd1SGxhUm1teTVxdmNxTnNsWHJpblVDTzZpNnRjSXh0Ympxb0JSVEx30gFzQVVfeXFMTklpY1FGSTFmWjBRZXR3THBKMFRnQU1PRUxMQm5fSjBzV3hmX2JKTzZtbll6OHY2aHVCSDZkY3lJM1N3a2hyUEtFVkR4RHFQbU50NWFuX3g0TVF2ZDVoYXVrOHJlV1lyU3NiVFlBTFhHRHlZaw?oc=5",
+     "source": "한국일보",
+     "published": "2026-12-31T19:30:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\"",
+   "created_at": "2026-12-31T20:55:10.689144+00:00",
+   "updated_at": "2026-12-31T20:55:10.689144+00:00",
+   "score": 2
+  },
+  {
+   "id": "76093ab1cf8fd97c",
+   "title": "30년 전 이건희 회장의 통찰과 AI 혁명 [AI가 바꾸는 세상]",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UHlMeUtFQmhEQldBZWFyaWt5Y1BJcHVMOGFWaUVEc09kSnRiY2N1YzhtS2JOUHdZWTZLdjdzU2R0RTZYNHNhVzFtQWVUSFJQWC1GZ0ZZOVBrSGVaMlJBaVB5WW5HR2s0R1p5MEJ30gFzQVVfeXFMT0JqRGQ2azZnR1FYYjVGVDMtdzZVZXRQazFjcERtRWR3b2NzWDdlUTd6Sllrc2VOMUZ3dXUtNENEYXBjNHJOQ0o5MDZuQzl4ZWR6RlEzNFVLX1l0VDg2V0VDSEpQUlhGVTJSeU9kMEtXOTU2SQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "30년 전 이건희 회장의 통찰과 AI 혁명 [AI가 바꾸는 세상]",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UHlMeUtFQmhEQldBZWFyaWt5Y1BJcHVMOGFWaUVEc09kSnRiY2N1YzhtS2JOUHdZWTZLdjdzU2R0RTZYNHNhVzFtQWVUSFJQWC1GZ0ZZOVBrSGVaMlJBaVB5WW5HR2s0R1p5MEJ30gFzQVVfeXFMT0JqRGQ2azZnR1FYYjVGVDMtdzZVZXRQazFjcERtRWR3b2NzWDdlUTd6Sllrc2VOMUZ3dXUtNENEYXBjNHJOQ0o5MDZuQzl4ZWR6RlEzNFVLX1l0VDg2V0VDSEpQUlhGVTJSeU9kMEtXOTU2SQ?oc=5",
+     "source": "한국일보",
+     "published": "2026-12-31T19:30:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "30년 전 이건희 회장의 통찰과 AI 혁명 [AI가 바꾸는 세상]",
+   "created_at": "2026-12-31T20:55:10.672537+00:00",
+   "updated_at": "2026-12-31T20:55:10.672537+00:00",
+   "score": 1
+  },
+  {
+   "id": "90b1d466ba5d8c71",
+   "title": "[신년사] 이승돈 농진청장 “AI로 농업 경쟁력 높일 것”",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3WUtqMWZOT1VTekxfbG93ZHRvTnBnekx1SU5fRlJfSWNhQ0hhZERYZ29NMUZlb0dldWJqbS1WTjlfY0Y3MU5JUnZSbVBadw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "[신년사] 이승돈 농진청장 “AI로 농업 경쟁력 높일 것”",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3WUtqMWZOT1VTekxfbG93ZHRvTnBnekx1SU5fRlJfSWNhQ0hhZERYZ29NMUZlb0dldWJqbS1WTjlfY0Y3MU5JUnZSbVBadw?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-31T03:47:47+00:00"
+    },
+    {
+     "title": "[신년사] 이승돈 농진청장 “AI 농업 대전환…기술개발 실적보다 농가소득 향상으로 평가받겠다”",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0dDY5TGNxN2taNm5namJQVzNlaDZaQ2pLWG55am02SHBTSTNVaUdnb1doZW15TUtXQ19fN2IyRWVHUmlVM0g4a0VlTVR0dDhfcTFCb0Nuc2NhOFVrN0toSW4zTUNHQ0lweFFiSw?oc=5",
+     "source": "푸드아이콘",
+     "published": "2026-12-31T19:26:00+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "[신년사] 이승돈 농진청장 “AI로 농업 경쟁력 높일 것”",
+   "created_at": "2026-12-31T05:12:43.529289+00:00",
+   "updated_at": "2026-12-31T20:55:10.661463+00:00",
+   "score": 3
+  },
+  {
+   "id": "f5bdc1f59fdcacfc",
+   "title": "양양 현남면 야산서 산불…진화 중",
+   "link": "https://www.yna.co.kr/view/AKR20270101004200062",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "양양 현남면 야산서 산불…진화 중",
+     "link": "https://www.yna.co.kr/view/AKR20270101004200062",
+     "source": "연합뉴스",
+     "published": "2026-12-31T17:48:18+00:00"
+    },
+    {
+     "title": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20270101004251062",
+     "source": "연합뉴스",
+     "published": "2026-12-31T19:14:43+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(양양=연합뉴스) 류호준 기자 = 1일 오전 1시 52분께 강원 양양군 현남면 한 야산에서 불이 났다.",
+   "created_at": "2026-12-31T19:01:33.024623+00:00",
+   "updated_at": "2026-12-31T20:55:10.645015+00:00",
+   "score": 2
+  },
+  {
+   "id": "f8919fa803ccc48d",
+   "title": "내년부터 부동산 세제 ‘거주 중심’ 개편…금융·재정 정책 350건 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TeV91NGNIUjk1elNMaHh4aDlSdHBnWlRUejVXdmNZRjJtSlQxWmhMeEt4SUQ2RFRGM3djWkRkb2RiZ1hNTkM2ZTA4R051VjJIRzV4ODhOVTZIbGtGOGVzb19vOTQ2NkJl0gFrQVVfeXFMUGVLUlJIWlEwZXhDeXBYRkI2cnV4cFFXZ0g4alFqUzJkYzl3d2JLby0wZzMtRUtzSFVZSUt1dUxJUG8xclZQbHhIaUtVTk9vbzdfR0FfRXFWalZGQlItWjFFa0ZnUGNHMXdGbVE?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "부동산",
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "내년부터 부동산 세제 ‘거주 중심’ 개편…금융·재정 정책 350건 바뀐다",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TeV91NGNIUjk1elNMaHh4aDlSdHBnWlRUejVXdmNZRjJtSlQxWmhMeEt4SUQ2RFRGM3djWkRkb2RiZ1hNTkM2ZTA4R051VjJIRzV4ODhOVTZIbGtGOGVzb19vOTQ2NkJl0gFrQVVfeXFMUGVLUlJIWlEwZXhDeXBYRkI2cnV4cFFXZ0g4alFqUzJkYzl3d2JLby0wZzMtRUtzSFVZSUt1dUxJUG8xclZQbHhIaUtVTk9vbzdfR0FfRXFWalZGQlItWjFFa0ZnUGNHMXdGbVE?oc=5",
+     "source": "SR타임스",
+     "published": "2026-12-31T00:43:55+00:00"
+    },
+    {
+     "title": "[2027 신년특집②] 달라지는 대한민국…혼인지원금 신설에서 부동산 세제 개편까지",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVTBva3EzRUlHZUhvQ3Y1VVA4WWxmVFdxQ211dG5xRUMyYTlmMENyV3BxaXV6Mkh3MjYtajROSEMxakdpelYtMDNFdU9YR2tfVXJyamg5VEEzYk4td3ZzTzZjWGtORV93dDVuZQ?oc=5",
+     "source": "폴리타임즈",
+     "published": "2026-12-31T19:11:21+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "내년부터 부동산 세제 ‘거주 중심’ 개편…금융·재정 정책 350건 바뀐다",
+   "created_at": "2026-12-31T13:13:46.239947+00:00",
+   "updated_at": "2026-12-31T20:55:10.630266+00:00",
+   "score": 4
+  },
+  {
+   "id": "88bd32bcf9c5017d",
+   "title": "LG생활건강 더후, ‘붉은 양의 해’ 맞아 새해 선물 제안…한정판 3종 공개",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmNXMzbWNYRVI3Vi1hWTkwc3M4bDRLZ2phcW5WVkFVWUxLUUVLYUJ1UW9CU2lyOV8wMF9hT185N3R6SGxEQU55WGhSbHpGVWZ5U0VYTmRITUNkRmMwZlRmclQwcWVHalFxcU1n?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강"
+   ],
+   "articles": [
+    {
+     "title": "LG생활건강 더후, ‘붉은 양의 해’ 맞아 새해 선물 제안…한정판 3종 공개",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmNXMzbWNYRVI3Vi1hWTkwc3M4bDRLZ2phcW5WVkFVWUxLUUVLYUJ1UW9CU2lyOV8wMF9hT185N3R6SGxEQU55WGhSbHpGVWZ5U0VYTmRITUNkRmMwZlRmclQwcWVHalFxcU1n?oc=5",
+     "source": "비즈월드",
+     "published": "2026-12-31T17:27:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "LG생활건강 더후, ‘붉은 양의 해’ 맞아 새해 선물 제안…한정판 3종 공개",
+   "created_at": "2026-12-31T20:55:10.613455+00:00",
+   "updated_at": "2026-12-31T20:55:10.613455+00:00",
+   "score": 1
+  },
+  {
+   "id": "a0c4f4d85710b2e5",
+   "title": "김선동 GIST 교수 ‘아마존 연구상’ 수상…자기개선 에이전트 제안",
+   "link": "https://www.donga.com/news/Economy/article/all/20261231/135298135/1",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "김선동 GIST 교수 ‘아마존 연구상’ 수상…자기개선 에이전트 제안",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135298135/1",
+     "source": "동아일보",
+     "published": "2026-12-31T06:58:00+00:00"
+    },
+    {
+     "title": "GIST 김선동 교수, ‘에이전트 AI’ 아마존 연구상",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kY0RWbk1uWmxBU1V4VE96UnlBdVdQb3B0UmpMNWVfalZPOXBtV1I4R3M1VDByVDBxWnhzejV0TUtEdzBPek5KN1dvOEFfSGdPUXd1RDZMMWJNSjFvejZ3UEpTYkpHZktwYmM5Nnc1dTdCY2hCQ2l2ZlJDWHlOZ9IBZkFVX3lxTE16T040dmVvTGlpTjNrNEQybjB4TVBOWFZST1pDTHVpY1Y2SXR1a2FieHlYUi1PTnNxcU5iNzFEZWNkZGNhd3UyT1gwTUN5bGtNNFJSb0RSRTVNRzdNTzIzVE9OcmQwdw?oc=5",
+     "source": "동아일보",
+     "published": "2026-12-31T16:40:00+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "광주과학기술원(GIST)은 김선동 인공지능(AI)학과 교수(사진)가 미국 정보기술(IT) 기업 아마존이 수여하는 ‘2026년 아마존 연구상’ 에이전트 AI 분야 수상자로 선정됐다고 31일 밝혔다.아마존 연구상은 아마존이 학술적 가치와 사회적 파급력이 큰 연구 과제를 선정해 연구비와 클…",
+   "created_at": "2026-12-31T07:30:33.536015+00:00",
+   "updated_at": "2026-12-31T20:55:10.600549+00:00",
+   "score": 3
+  },
+  {
+   "id": "63f5dd82579e723d",
+   "title": "경기, 초등학교 생성형 AI 금지 추진…엇갈린 해법",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80MXN1aU9nbEdiZkkzUVlZcG9tSE03RktwNTFMeUJNS3g5Sjg3eE5EQTV2REFuTWdydU4tWmYxVmctZDM0TktBbUNXWU1xSUhJRjhHalNGSVN6SGlpMHkyTVJTYW1mNHl1LXJnQ3JDdlhlVEE5M0hWZWNVRQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "경기, 초등학교 생성형 AI 금지 추진…엇갈린 해법",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80MXN1aU9nbEdiZkkzUVlZcG9tSE03RktwNTFMeUJNS3g5Sjg3eE5EQTV2REFuTWdydU4tWmYxVmctZDM0TktBbUNXWU1xSUhJRjhHalNGSVN6SGlpMHkyTVJTYW1mNHl1LXJnQ3JDdlhlVEE5M0hWZWNVRQ?oc=5",
+     "source": "EBS",
+     "published": "2026-12-31T14:53:35+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "경기, 초등학교 생성형 AI 금지 추진…엇갈린 해법",
+   "created_at": "2026-12-31T20:55:10.583613+00:00",
+   "updated_at": "2026-12-31T20:55:10.583613+00:00",
+   "score": 1
+  },
+  {
+   "id": "70e74d57319fd2e1",
+   "title": "바다 위 헌신, 당신을 기억하겠습니다! 2026 바다의인상･우수해재대 시상식 개최",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzRtZ3VObUFiazcwbnNoajF0T0xaYlZBeEpjeWx3R2hmRDFLZnhuMG1xZEJvakd6STRUclBoZ2hCaEl5R3dseUhuWTl4MlMzMzN1VXk5dTZWZWthNkN2R185T0g5MnRXcWY1X2R3dEo4czh6UmhvbGF2OVlxNXJzcGpPb21DU1hicnEw?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "바다 위 헌신, 당신을 기억하겠습니다! 2026 바다의인상･우수해재대 시상식 개최",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzRtZ3VObUFiazcwbnNoajF0T0xaYlZBeEpjeWx3R2hmRDFLZnhuMG1xZEJvakd6STRUclBoZ2hCaEl5R3dseUhuWTl4MlMzMzN1VXk5dTZWZWthNkN2R185T0g5MnRXcWY1X2R3dEo4czh6UmhvbGF2OVlxNXJzcGpPb21DU1hicnEw?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T14:23:42+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "바다 위 헌신, 당신을 기억하겠습니다! 2026 바다의인상･우수해재대 시상식 개최",
+   "created_at": "2026-12-31T20:55:10.566962+00:00",
+   "updated_at": "2026-12-31T20:55:10.566962+00:00",
+   "score": 1
+  },
+  {
+   "id": "c87218b55604a0bb",
+   "title": "여주시, 능서역세권에 고령자·청년 주택 300호 짓는다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOGpZdWZYbDhoQmtNUjBsOFZEbEF3T0gyZGwwMHF4SFR0TmhQM2hPQUdKYlRrSEtYQkFvN0QxY3NWNnVXWVd6MWtERUt1dUhvSFF2WmFqRy0xdw?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "고령",
+    "주거",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "여주시, 능서역세권에 고령자·청년 주택 300호 짓는다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOGpZdWZYbDhoQmtNUjBsOFZEbEF3T0gyZGwwMHF4SFR0TmhQM2hPQUdKYlRrSEtYQkFvN0QxY3NWNnVXWVd6MWtERUt1dUhvSFF2WmFqRy0xdw?oc=5",
+     "source": "브릿지경제",
+     "published": "2026-12-31T04:08:00+00:00"
+    },
+    {
+     "title": "여주 세종대왕릉역 인근에 청년·고령자 공공임대주택 300호 들어선다",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xSjl0MkJiYjFLWG9mbTZiWkRuTzlzR1ZGYzVOZjRCSk50MVdtVnhmclhYVTJVRGVaRUNmczhpLUVhdzNwOHFheHNmUzB2cDhUUjZReVJvVndTOG9hbC1pSXIxMHdNdF81eS1r?oc=5",
+     "source": "팔당유역신문",
+     "published": "2026-12-31T06:22:34+00:00"
+    },
+    {
+     "title": "여주 능서역세권에 공공임대주택 300호 들어선다… 노인·청년 주거난 해소",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTWnFfbDZOUVVkN1dyUDlCLUpENjZrbFBLNnJtbEVNbW9UVVd1ajJJOVFrdnU1WnNPZEgxM1gxVDJlM0RRSGx5NHFpUXB3MllJaVZ4YzlwMFFhSmVXWDBMempBd0taUW1yckIzbA?oc=5",
+     "source": "서희신문",
+     "published": "2026-12-31T13:01:31+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "여주시, 능서역세권에 고령자·청년 주택 300호 짓는다",
+   "created_at": "2026-12-31T05:12:43.630292+00:00",
+   "updated_at": "2026-12-31T20:55:10.555808+00:00",
+   "score": 4
+  },
+  {
+   "id": "3b0d872e928ba4ee",
+   "title": "'27년 농어촌 기본소득 시범사업, 신규 참여지역 10.8일부터 공모 개시",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdS1qZUxNUEt5bkdmRXREYVZRSXA4R3dCRHN3dGNySjRFSnVLdzdqaUVmYW9KaEh1bGtSZXRtOUFLc0ZnemFMZGlWSi03SVdadTBMT2piSC1ZR21qNDEtcG9fQ2duSk5mUUhyYWwtOVUzak1OVFBKRTF3MVZIQTRCM0hxSmhveGlZMGhlZlRZOA?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "'27년 농어촌 기본소득 시범사업, 신규 참여지역 10.8일부터 공모 개시",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdS1qZUxNUEt5bkdmRXREYVZRSXA4R3dCRHN3dGNySjRFSnVLdzdqaUVmYW9KaEh1bGtSZXRtOUFLc0ZnemFMZGlWSi03SVdadTBMT2piSC1ZR21qNDEtcG9fQ2duSk5mUUhyYWwtOVUzak1OVFBKRTF3MVZIQTRCM0hxSmhveGlZMGhlZlRZOA?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T12:18:56+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "'27년 농어촌 기본소득 시범사업, 신규 참여지역 10.8일부터 공모 개시",
+   "created_at": "2026-12-31T20:55:10.539206+00:00",
+   "updated_at": "2026-12-31T20:55:10.539206+00:00",
+   "score": 1
+  },
+  {
+   "id": "11a2d47b1684e33e",
+   "title": "자력방위 달성, 장보고 N사업 차질 없이 추진",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNGU5MzFtLTYwWC1xMkg4UTItcG0tOXNrcWhpZWtIQnRWMUN0T0ZwVWtfc2lCcGZjTDdsdGZKN0RFZk5iVGpsV1h3cXZ5ZWdfNWw3c2drWm1XWjdLbGFCRXpKVlZ5VjhiQndxNTFR?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "자력방위 달성, 장보고 N사업 차질 없이 추진",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNGU5MzFtLTYwWC1xMkg4UTItcG0tOXNrcWhpZWtIQnRWMUN0T0ZwVWtfc2lCcGZjTDdsdGZKN0RFZk5iVGpsV1h3cXZ5ZWdfNWw3c2drWm1XWjdLbGFCRXpKVlZ5VjhiQndxNTFR?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T11:19:20+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "자력방위 달성, 장보고 N사업 차질 없이 추진",
+   "created_at": "2026-12-31T20:55:10.521902+00:00",
+   "updated_at": "2026-12-31T20:55:10.521902+00:00",
+   "score": 1
+  },
   {
    "id": "0b4a9803394b710c",
    "title": "[2027 신년사] 김문수 국회의원 “민생 회복·청년 지역 정착에 힘쓸 것”",
@@ -207,46 +992,6 @@
    "summary": "특수전 요원 몸에 입는 'AI 전술망', 美 AFSOC 개발 착수",
    "created_at": "2026-12-31T19:01:33.050916+00:00",
    "updated_at": "2026-12-31T19:01:33.050916+00:00",
-   "score": 1
-  },
-  {
-   "id": "f5bdc1f59fdcacfc",
-   "title": "양양 현남면 야산서 산불…진화 중",
-   "link": "https://www.yna.co.kr/view/AKR20270101004200062",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "양양 현남면 야산서 산불…진화 중",
-     "link": "https://www.yna.co.kr/view/AKR20270101004200062",
-     "source": "연합뉴스",
-     "published": "2026-12-31T17:48:18+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(양양=연합뉴스) 류호준 기자 = 1일 오전 1시 52분께 강원 양양군 현남면 한 야산에서 불이 났다.",
-   "created_at": "2026-12-31T19:01:33.024623+00:00",
-   "updated_at": "2026-12-31T19:01:33.024623+00:00",
-   "score": 1
-  },
-  {
-   "id": "335184db006082ab",
-   "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20270101004100527",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
-     "link": "https://www.yna.co.kr/view/AKR20270101004100527",
-     "source": "연합뉴스",
-     "published": "2026-12-31T17:43:41+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(대전=연합뉴스) 기상청은 1일 오전 2시 40분을 기해 천안에 대설주의보를 발효한다고 밝혔다.",
-   "created_at": "2026-12-31T19:01:32.998302+00:00",
-   "updated_at": "2026-12-31T19:01:32.998302+00:00",
    "score": 1
   },
   {
@@ -1313,26 +2058,6 @@
    "created_at": "2026-12-31T13:13:47.016994+00:00",
    "updated_at": "2026-12-31T17:02:10.573259+00:00",
    "score": 4
-  },
-  {
-   "id": "3306e0aca0dbc8cb",
-   "title": "전북 군산시(옥도면 제외)·김제에 대설주의보",
-   "link": "https://www.yna.co.kr/view/AKR20270101002700527",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "전북 군산시(옥도면 제외)·김제에 대설주의보",
-     "link": "https://www.yna.co.kr/view/AKR20270101002700527",
-     "source": "연합뉴스",
-     "published": "2026-12-31T16:24:24+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(전주=연합뉴스) 기상청은 1일 오전 1시 20분을 기해 군산시(옥도면 제외)·김제에 대설주의보를 발효한다고 밝혔다.",
-   "created_at": "2026-12-31T17:02:10.553382+00:00",
-   "updated_at": "2026-12-31T17:02:10.553382+00:00",
-   "score": 1
   },
   {
    "id": "c3c2f383f217a61c",
@@ -3512,40 +4237,6 @@
    "score": 1
   },
   {
-   "id": "27b8646e5f1e19dc",
-   "title": "대구 남구 앞산빛마루채, 새해 첫 청년 미디어아트 전시",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9neHR3MXZWRlJQZ3puZ3ZkSTI4RDdQY1hZVmEzd0hBdVYtcjJtWnk5R0hpQmFTZWkydzZMQndJQmgwMnd4OEEyTTFoS2tDSFNLMXJNdGJWVlpodjJuLVBSMFp2YVY?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "대구 남구 앞산빛마루채, 새해 첫 청년 미디어아트 전시",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9neHR3MXZWRlJQZ3puZ3ZkSTI4RDdQY1hZVmEzd0hBdVYtcjJtWnk5R0hpQmFTZWkydzZMQndJQmgwMnd4OEEyTTFoS2tDSFNLMXJNdGJWVlpodjJuLVBSMFp2YVY?oc=5",
-     "source": "매일일보",
-     "published": "2026-12-31T05:21:06+00:00"
-    },
-    {
-     "title": "논산 청년 작가 11인, 새해 첫 전시…회화 30여 점 선보인다",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZzJxN2t1Q1FURElQaWZTcWs5dDB0emNoMmxteGYzQ1JPODlDOTBuT1ZLbHVUMS1EWk1LRjlIbnVJdDJvc0hTblU3TjYtTURFZ1JHZExn?oc=5",
-     "source": "뉴스21 통신",
-     "published": "2026-12-31T07:04:21+00:00"
-    },
-    {
-     "title": "논산 청년 작가 11인, 새해 첫 전시로 시민 만난다",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45UDVXV0E5Vmh2RTZPZlkyYWY4LWNmWEFrbnAwWGhoNldTcHktQVlyVS1yZHJIRzBuVlNyZWdDRHNfTFpCcUpXVzFkUkg4bVdqNDlqMVBJR0JWemlDOGlvNWhrd1VVZE5rWnpTQWZmbkt1SUU?oc=5",
-     "source": "충남일보",
-     "published": "2026-12-31T14:17:32+00:00"
-    }
-   ],
-   "source_count": 3,
-   "summary": "대구 남구 앞산빛마루채, 새해 첫 청년 미디어아트 전시",
-   "created_at": "2026-12-31T07:30:31.488478+00:00",
-   "updated_at": "2026-12-31T15:04:49.031232+00:00",
-   "score": 3
-  },
-  {
    "id": "a732fcfa67b96f5e",
    "title": "계룡고, 학생 저자 9명의 건강 그림책 출판 기념회 개최",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YdU1fNzFyR2ZZY016VDVCNGRucXBDb0E1a0ZpUU1tQlVOVGVYajJnaXVZamI0czBySDhqUlVUZG5GbWd5blZCMW9nZXRvLTVrYjR6clJKMlRBbXZnMFNJZFQzWWpQaEU?oc=5",
@@ -4861,104 +5552,6 @@
    "score": 1
   },
   {
-   "id": "e3b6e61a0c155fd2",
-   "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "개인정보",
-    "건강",
-    "보안",
-    "플랫폼"
-   ],
-   "articles": [
-    {
-     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-30T18:50:22+00:00"
-    },
-    {
-     "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uV2F3NGZlTFlmUEsySzJjZ1Q3MlhDcnhRa2FtQVdleVU5UzY3TTd3eXZvV2ktSGtnQTNOc3dWRXg0X2VKMUIzdG9QQ1dDNlNwd2pGaXNRVG5MTGxmU1RXVHo1dWplS2dkeWM3cw?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-30T21:21:13+00:00"
-    },
-    {
-     "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOOGZNOW05ZTBPS0E1SHFicU9CVFNqTWlvWkE5eDFpaWprUWFUbGNYcVk5Z2s2Si1IOXplQkVLUzh1WThPUlItRVR0Q1RMMEszZlE4cndFYWhsM29Fd2w1UXZTSHA3NW9WY09hdA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-31T00:05:50+00:00"
-    },
-    {
-     "title": "삼진제약, 사이버 공격에 개인정보 유출 정황…피해 범위 조사",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbmt1cW42NUtuWkc3d0o3MWZRZjhQM1NFZFd4MHpsVjlTSFo2NFNhaVdFOUgwMnYwMFMxSDl0LVdjcHVhbGpxYl9IelpMRkl2VXRacWlkZ0YwSXRk?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T00:12:00+00:00"
-    },
-    {
-     "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSUkxd3U4a0Z0UFVMMlFGUE5NUzJPWVotNGR1ZkRGNDFmd1ZhQi1BZUEtMTViR0gtcmZiaWdWQVIxdlY2N2R4ZWhBRUp0Sm55RmpyajI5b29iNWFoMkcxY1JKX0RVeVQ3U3ZR?oc=5",
-     "source": "보안뉴스",
-     "published": "2026-12-31T03:22:01+00:00"
-    },
-    {
-     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFd3TXpPQ3NVTV9YUHBGNVNiTEFJbEF2dHBKWE9nVUI4Z2tjQkRkSGRzanVTQVlfek5BWFVESnZFUTRlM0FqVlZPT1hmR2wyWFlVUHlMMXJRWjJvRlAzd0psZHI1LXNaRGl2cA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-31T07:18:11+00:00"
-    },
-    {
-     "title": "KFC코리아, 외부 해킹에 개인정보 유출.. 전·현직 임직원 정보 털려",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERG5Cem1DREJvYVdjamNzUS1tY1VsRzBXRU4wMEo3UE9oTHhLRGZ1ODlJZV9SQ0RTcG9uM01YdVEySzluMkFtZVoxWFFYVFhRYUlEd0N0RUN1Zw?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": "2026-12-31T08:05:34+00:00"
-    },
-    {
-     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231146551030",
-     "source": "연합뉴스",
-     "published": "2026-12-31T09:27:34+00:00"
-    },
-    {
-     "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
-     "source": "보안뉴스",
-     "published": "2026-12-31T09:37:30+00:00"
-    },
-    {
-     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xcjFabXJQUlZ6QjdaT1RsVTdYRmRrREVtYlo2QWptOXVRc0F1X3ltWmNLZkVPeC02UHEwb3VWVmNGbENMYjVndzJuUGc1QTdjamVhbHhNVlJxRkVhbkpvOHcxRE5zQTdXbmc?oc=5",
-     "source": "SBS 뉴스",
-     "published": "2026-12-31T09:47:49+00:00"
-    },
-    {
-     "title": "경기도 장애인기회소득 참여자 개인정보 유출…추미애 지사, 추가 피해 차단·위탁기관 긴급 점검 지시",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFpSd3pGRnQ0V091R0QtdktpclEybjQ3Wktmbjh5ellMX1pQckZ4aWhMemZ5eVZTdk1GVWVSLU0xTUZyNUJsYms2eXhhOFRmeW1aRG9NMjdVWmswTFFhclpMTGpKQmF1SHY5eTZ0LTNmVzJrME1oTlZDck83RmNDWnB3eDVWOWEwNU1mSWhPazJXY3c?oc=5",
-     "source": "성남포커스",
-     "published": "2026-12-31T10:30:00+00:00"
-    },
-    {
-     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
-     "source": "동아일보",
-     "published": "2026-12-31T11:52:00+00:00"
-    },
-    {
-     "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KY0x2REpiOEdZek0zX1YtdUFGLUowYUNsZmJBWUphRjktc25aUUdRRF9pR2pMYUZKUFhnUDFYXzZLbTNlR3kwaGdqZ3NoakJJb1ctbk16Q3ZfbVJsTmhhTHNOSHlUVDl0bzV2ay1SNnY0S2FUYXfSAWZBVV95cUxPVFMydGstUm1FSjhuUTcxZE41Y1gwU0xiMVJuV3lvNFc0by16c3B0Z2V1NTZVRVRYbWY5UTFHRlBaZHFkTEMtYjIzM1dlR3FmUXYtcUFBMklDU3c2WWlGUUdpa3lQcVE?oc=5",
-     "source": "동아일보",
-     "published": "2026-12-31T11:52:00+00:00"
-    }
-   ],
-   "source_count": 13,
-   "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-   "created_at": "2026-12-30T22:26:16.078790+00:00",
-   "updated_at": "2026-12-31T13:13:47.012013+00:00",
-   "score": 5
-  },
-  {
    "id": "ea069bc6ec5e6a31",
    "title": "'2800만뷰' 알바생 '이순채' 첫 광고는…본사 이삭토스트 감사 편지",
    "link": "https://www.etnews.com/20261231000164",
@@ -5719,28 +6312,6 @@
    "summary": "[2027년 달라지는 것] 최저임금·혼인지원금·실거주 종부세 공제 등",
    "created_at": "2026-12-31T13:13:46.264291+00:00",
    "updated_at": "2026-12-31T13:13:46.264291+00:00",
-   "score": 1
-  },
-  {
-   "id": "f8919fa803ccc48d",
-   "title": "내년부터 부동산 세제 ‘거주 중심’ 개편…금융·재정 정책 350건 바뀐다",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TeV91NGNIUjk1elNMaHh4aDlSdHBnWlRUejVXdmNZRjJtSlQxWmhMeEt4SUQ2RFRGM3djWkRkb2RiZ1hNTkM2ZTA4R051VjJIRzV4ODhOVTZIbGtGOGVzb19vOTQ2NkJl0gFrQVVfeXFMUGVLUlJIWlEwZXhDeXBYRkI2cnV4cFFXZ0g4alFqUzJkYzl3d2JLby0wZzMtRUtzSFVZSUt1dUxJUG8xclZQbHhIaUtVTk9vbzdfR0FfRXFWalZGQlItWjFFa0ZnUGNHMXdGbVE?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "정책"
-   ],
-   "articles": [
-    {
-     "title": "내년부터 부동산 세제 ‘거주 중심’ 개편…금융·재정 정책 350건 바뀐다",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TeV91NGNIUjk1elNMaHh4aDlSdHBnWlRUejVXdmNZRjJtSlQxWmhMeEt4SUQ2RFRGM3djWkRkb2RiZ1hNTkM2ZTA4R051VjJIRzV4ODhOVTZIbGtGOGVzb19vOTQ2NkJl0gFrQVVfeXFMUGVLUlJIWlEwZXhDeXBYRkI2cnV4cFFXZ0g4alFqUzJkYzl3d2JLby0wZzMtRUtzSFVZSUt1dUxJUG8xclZQbHhIaUtVTk9vbzdfR0FfRXFWalZGQlItWjFFa0ZnUGNHMXdGbVE?oc=5",
-     "source": "SR타임스",
-     "published": "2026-12-31T00:43:55+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "내년부터 부동산 세제 ‘거주 중심’ 개편…금융·재정 정책 350건 바뀐다",
-   "created_at": "2026-12-31T13:13:46.239947+00:00",
-   "updated_at": "2026-12-31T13:13:46.239947+00:00",
    "score": 1
   },
   {
@@ -7827,46 +8398,6 @@
    "created_at": "2026-12-31T05:12:44.097148+00:00",
    "updated_at": "2026-12-31T09:02:59.030003+00:00",
    "score": 2
-  },
-  {
-   "id": "2d90e91c528137f9",
-   "title": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
-   "link": "https://www.yna.co.kr/view/AKR20261231088700004",
-   "category": "사회_정책제도",
-   "keywords": [
-    "안전"
-   ],
-   "articles": [
-    {
-     "title": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
-     "link": "https://www.yna.co.kr/view/AKR20261231088700004",
-     "source": "연합뉴스",
-     "published": "2026-12-31T04:34:33+00:00"
-    },
-    {
-     "title": "韓총리, 전국 한파·대설 예보에 \"취약계층 보호에 만전\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231105300001",
-     "source": "연합뉴스",
-     "published": "2026-12-31T05:43:44+00:00"
-    },
-    {
-     "title": "동해해경청, 새해 첫날 높은 파도 예보…해맞이객 안전 당부",
-     "link": "https://www.yna.co.kr/view/AKR20261231119200062",
-     "source": "연합뉴스",
-     "published": "2026-12-31T06:41:29+00:00"
-    },
-    {
-     "title": "새해 첫날 '영하 16도' 매서운 한파…해돋이 구름 사이로",
-     "link": "https://www.yna.co.kr/view/AKR20261231142300530",
-     "source": "연합뉴스",
-     "published": "2026-12-31T08:37:01+00:00"
-    }
-   ],
-   "source_count": 4,
-   "summary": "(서울=연합뉴스) 김준태 기자 = 정미년(丁未年) 첫날인 1월 1일 서울의 기온이 영하 14도까지 떨어지는 등 주말 내내 극한 추위가 이어질 것...",
-   "created_at": "2026-12-31T05:12:43.991408+00:00",
-   "updated_at": "2026-12-31T09:02:59.015069+00:00",
-   "score": 3
   },
   {
    "id": "1a79df8ea5ed05c3",
@@ -10738,29 +11269,6 @@
    "score": 3
   },
   {
-   "id": "a0c4f4d85710b2e5",
-   "title": "김선동 GIST 교수 ‘아마존 연구상’ 수상…자기개선 에이전트 제안",
-   "link": "https://www.donga.com/news/Economy/article/all/20261231/135298135/1",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "김선동 GIST 교수 ‘아마존 연구상’ 수상…자기개선 에이전트 제안",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135298135/1",
-     "source": "동아일보",
-     "published": "2026-12-31T06:58:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "광주과학기술원(GIST)은 김선동 인공지능(AI)학과 교수(사진)가 미국 정보기술(IT) 기업 아마존이 수여하는 ‘2026년 아마존 연구상’ 에이전트 AI 분야 수상자로 선정됐다고 31일 밝혔다.아마존 연구상은 아마존이 학술적 가치와 사회적 파급력이 큰 연구 과제를 선정해 연구비와 클…",
-   "created_at": "2026-12-31T07:30:33.536015+00:00",
-   "updated_at": "2026-12-31T07:30:33.536015+00:00",
-   "score": 2
-  },
-  {
    "id": "d25919c9b2f376e5",
    "title": "[AI와 미래] 초등학생도 생성형 AI를 써도 될까…정부의 AI 활용 안내서 살펴보니",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3Rkl1UXF3MnI2U0RqbkwyWHBkelJ3cGZoQVk3c2lWSnQ4MEp2d29xOVM0UndBdW93alJnUF9LdkNnZy1OSEo2dVVjSENvbXVDSzgtUHkyQWhKSTVyNXV3QjJpeXYybUZaeng5NWxpRQ?oc=5",
@@ -11578,35 +12086,6 @@
    "created_at": "2026-12-31T07:30:32.722455+00:00",
    "updated_at": "2026-12-31T07:30:32.722455+00:00",
    "score": 1
-  },
-  {
-   "id": "c87218b55604a0bb",
-   "title": "여주시, 능서역세권에 고령자·청년 주택 300호 짓는다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOGpZdWZYbDhoQmtNUjBsOFZEbEF3T0gyZGwwMHF4SFR0TmhQM2hPQUdKYlRrSEtYQkFvN0QxY3NWNnVXWVd6MWtERUt1dUhvSFF2WmFqRy0xdw?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "고령",
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "여주시, 능서역세권에 고령자·청년 주택 300호 짓는다",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOGpZdWZYbDhoQmtNUjBsOFZEbEF3T0gyZGwwMHF4SFR0TmhQM2hPQUdKYlRrSEtYQkFvN0QxY3NWNnVXWVd6MWtERUt1dUhvSFF2WmFqRy0xdw?oc=5",
-     "source": "브릿지경제",
-     "published": "2026-12-31T04:08:00+00:00"
-    },
-    {
-     "title": "여주 세종대왕릉역 인근에 청년·고령자 공공임대주택 300호 들어선다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xSjl0MkJiYjFLWG9mbTZiWkRuTzlzR1ZGYzVOZjRCSk50MVdtVnhmclhYVTJVRGVaRUNmczhpLUVhdzNwOHFheHNmUzB2cDhUUjZReVJvVndTOG9hbC1pSXIxMHdNdF81eS1r?oc=5",
-     "source": "팔당유역신문",
-     "published": "2026-12-31T06:22:34+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "여주시, 능서역세권에 고령자·청년 주택 300호 짓는다",
-   "created_at": "2026-12-31T05:12:43.630292+00:00",
-   "updated_at": "2026-12-31T07:30:32.705151+00:00",
-   "score": 4
   },
   {
    "id": "fede2287cd6a41ef",
@@ -14933,28 +15412,6 @@
    "created_at": "2026-12-31T01:19:17.047205+00:00",
    "updated_at": "2026-12-31T05:12:43.546332+00:00",
    "score": 3
-  },
-  {
-   "id": "90b1d466ba5d8c71",
-   "title": "[신년사] 이승돈 농진청장 “AI로 농업 경쟁력 높일 것”",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3WUtqMWZOT1VTekxfbG93ZHRvTnBnekx1SU5fRlJfSWNhQ0hhZERYZ29NMUZlb0dldWJqbS1WTjlfY0Y3MU5JUnZSbVBadw?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI"
-   ],
-   "articles": [
-    {
-     "title": "[신년사] 이승돈 농진청장 “AI로 농업 경쟁력 높일 것”",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3WUtqMWZOT1VTekxfbG93ZHRvTnBnekx1SU5fRlJfSWNhQ0hhZERYZ29NMUZlb0dldWJqbS1WTjlfY0Y3MU5JUnZSbVBadw?oc=5",
-     "source": "전자신문",
-     "published": "2026-12-31T03:47:47+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[신년사] 이승돈 농진청장 “AI로 농업 경쟁력 높일 것”",
-   "created_at": "2026-12-31T05:12:43.529289+00:00",
-   "updated_at": "2026-12-31T05:12:43.529289+00:00",
-   "score": 1
   },
   {
    "id": "e1f840d29dfbc7a7",
