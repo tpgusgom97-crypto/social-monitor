@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:02:11.198370+00:00",
+ "generated_at": "2026-12-31T19:01:33.373097+00:00",
  "categories": [
   {
    "id": "사회_정책제도",
@@ -19,21 +19,21 @@
   }
  ],
  "stats": {
-  "total": 1418,
+  "total": 1434,
   "by_category": {
-   "사회_생활문화": 402,
-   "사회_정책제도": 427,
+   "사회_생활문화": 406,
+   "사회_정책제도": 435,
    "사회_경제산업": 282,
-   "사회_기술미디어": 307
+   "사회_기술미디어": 311
   },
   "top_keywords": [
    {
     "word": "ai",
-    "count": 203
+    "count": 207
    },
    {
     "word": "청년",
-    "count": 132
+    "count": 135
    },
    {
     "word": "인공지능",
@@ -41,7 +41,7 @@
    },
    {
     "word": "건강",
-    "count": 76
+    "count": 77
    },
    {
     "word": "지원",
@@ -50,6 +50,555 @@
   ]
  },
  "issues": [
+  {
+   "id": "0b4a9803394b710c",
+   "title": "[2027 신년사] 김문수 국회의원 “민생 회복·청년 지역 정착에 힘쓸 것”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJTEFHYzNCT2d1bVZGLWVkNFd6cWdpVER1WHZZQXpRZm1IMWhnaDJEUzVPRldhU1VTTnBHcWZnXzYxaXdMTWtsV3VMNUFvc2swWXZoT1d5SVI3bEdNTGZjYlR4MlFuMk1CQmc?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[2027 신년사] 김문수 국회의원 “민생 회복·청년 지역 정착에 힘쓸 것”",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJTEFHYzNCT2d1bVZGLWVkNFd6cWdpVER1WHZZQXpRZm1IMWhnaDJEUzVPRldhU1VTTnBHcWZnXzYxaXdMTWtsV3VMNUFvc2swWXZoT1d5SVI3bEdNTGZjYlR4MlFuMk1CQmc?oc=5",
+     "source": "천지일보",
+     "published": "2026-12-31T18:42:05+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[2027 신년사] 김문수 국회의원 “민생 회복·청년 지역 정착에 힘쓸 것”",
+   "created_at": "2026-12-31T19:01:33.198640+00:00",
+   "updated_at": "2026-12-31T19:01:33.198640+00:00",
+   "score": 1
+  },
+  {
+   "id": "ae53279dc7db5849",
+   "title": "서귀포시중산간·제주시중산간에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270101005400527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "서귀포시중산간·제주시중산간에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270101005400527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T18:35:38+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(제주=연합뉴스) 기상청은 1일 오전 3시 30분을 기해 서귀포시중산간·제주시중산간에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2026-12-31T19:01:33.172268+00:00",
+   "updated_at": "2026-12-31T19:01:33.172268+00:00",
+   "score": 1
+  },
+  {
+   "id": "07bce15568e1420e",
+   "title": "세상을 바꾸겠다던 AI 천재들마저…인류에 닥칠 '재앙' 경고",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0djNlV0hGNV9PSlJXamlKbU9HSzNsRG5iNjNLQ2RTN1RvSFlLMmhLajlJSGN5R2FFM29yRnB3Q0FiNGJCaUhBV0J6QlY1eFJKbDBVbmtxMmpmdw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "세상을 바꾸겠다던 AI 천재들마저…인류에 닥칠 '재앙' 경고",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0djNlV0hGNV9PSlJXamlKbU9HSzNsRG5iNjNLQ2RTN1RvSFlLMmhLajlJSGN5R2FFM29yRnB3Q0FiNGJCaUhBV0J6QlY1eFJKbDBVbmtxMmpmdw?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-31T18:26:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "세상을 바꾸겠다던 AI 천재들마저…인류에 닥칠 '재앙' 경고",
+   "created_at": "2026-12-31T19:01:33.145476+00:00",
+   "updated_at": "2026-12-31T19:01:33.145476+00:00",
+   "score": 1
+  },
+  {
+   "id": "43249a656dbb1891",
+   "title": "AI 거품·국가부채·패권 전쟁…세계경제 흔들 '회색 코뿔소' 온다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93MENWOUZjQXhVbU9oWDA0aDluc3pEUk1pM1BWQnRnb1Nyclh1cUxYRlFjRVU5UXBsVGVfQi12X19sMlNhM1FUR1hONVBTSlpUbDZFTTlpMEtuQQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "AI 거품·국가부채·패권 전쟁…세계경제 흔들 '회색 코뿔소' 온다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93MENWOUZjQXhVbU9oWDA0aDluc3pEUk1pM1BWQnRnb1Nyclh1cUxYRlFjRVU5UXBsVGVfQi12X19sMlNhM1FUR1hONVBTSlpUbDZFTTlpMEtuQQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-31T18:20:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "AI 거품·국가부채·패권 전쟁…세계경제 흔들 '회색 코뿔소' 온다",
+   "created_at": "2026-12-31T19:01:33.118619+00:00",
+   "updated_at": "2026-12-31T19:01:33.118619+00:00",
+   "score": 1
+  },
+  {
+   "id": "ba708a51a56c0d6a",
+   "title": "우리 반려견 '진짜 나이' 보는 법, 건강 관리법 안내",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pbFBYWGNFQnd5RV9uX1lwcVlNd3BFbzNnRGs3eDZ3Q3oxRWdoSWRtYUlaMHhtUWpCNElXNE1aWHhrTWR5LXpZMDRXbWdORlg5UXNHWXFoeWM0YUdfcDAxWDVUajBtd1JhRlE?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강"
+   ],
+   "articles": [
+    {
+     "title": "우리 반려견 '진짜 나이' 보는 법, 건강 관리법 안내",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pbFBYWGNFQnd5RV9uX1lwcVlNd3BFbzNnRGs3eDZ3Q3oxRWdoSWRtYUlaMHhtUWpCNElXNE1aWHhrTWR5LXpZMDRXbWdORlg5UXNHWXFoeWM0YUdfcDAxWDVUajBtd1JhRlE?oc=5",
+     "source": "2we.co.kr",
+     "published": "2026-12-31T18:10:26+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "우리 반려견 '진짜 나이' 보는 법, 건강 관리법 안내",
+   "created_at": "2026-12-31T19:01:33.091825+00:00",
+   "updated_at": "2026-12-31T19:01:33.091825+00:00",
+   "score": 1
+  },
+  {
+   "id": "d692f9c526041077",
+   "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
+   "link": "https://www.yna.co.kr/view/AKR20261231050700017",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
+     "link": "https://www.yna.co.kr/view/AKR20261231050700017",
+     "source": "연합뉴스",
+     "published": "2026-12-31T01:00:55+00:00"
+    },
+    {
+     "title": "\"옆 백화점이 더 쌉니다\"… 이런 AI 비서를 네이버가 만들 수 있을까",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1c2NUsxM1hFc2JMU0NwY2tNUFpIWnZsbjBsM1AtdGthRWJJOUYxUWpPUFBFalA3akE5TDlqTmRaQkV2WXkxUVM4SnNQVlY4TnFTWGFMOTFkUjBTaWI0OEhxM0xZeURJVzV6MkRqenEwdmxvMWkyRVJvbWRFRHhVMEZkSQ?oc=5",
+     "source": "조선일보",
+     "published": "2026-12-31T18:00:00+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(서울=연합뉴스) 김미정 기자 = 네이버가 개인용 인공지능(AI) 에이전트 '버드' 활용 범위를 쿠폰 발급과 고객 리뷰 관리, 매출 분석 등 매...",
+   "created_at": "2026-12-31T01:19:18.759318+00:00",
+   "updated_at": "2026-12-31T19:01:33.077983+00:00",
+   "score": 4
+  },
+  {
+   "id": "ce3a243747ec10f1",
+   "title": "특수전 요원 몸에 입는 'AI 전술망', 美 AFSOC 개발 착수",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MUXN0dUxQZGRtazJuV1FndE9EUm5vNUFVY2JTejVHcTgxOWNUMUJad3FxdlB4NlRDUmpJOXBFcXd4N2FlOGUzbGJpZUhoYTljcUgyYUVFR1ZaWm5LN21OWDFyYVlEdjNFdERRdnJBNUg?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "특수전 요원 몸에 입는 'AI 전술망', 美 AFSOC 개발 착수",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MUXN0dUxQZGRtazJuV1FndE9EUm5vNUFVY2JTejVHcTgxOWNUMUJad3FxdlB4NlRDUmpJOXBFcXd4N2FlOGUzbGJpZUhoYTljcUgyYUVFR1ZaWm5LN21OWDFyYVlEdjNFdERRdnJBNUg?oc=5",
+     "source": "데일리방산",
+     "published": "2026-12-31T18:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "특수전 요원 몸에 입는 'AI 전술망', 美 AFSOC 개발 착수",
+   "created_at": "2026-12-31T19:01:33.050916+00:00",
+   "updated_at": "2026-12-31T19:01:33.050916+00:00",
+   "score": 1
+  },
+  {
+   "id": "f5bdc1f59fdcacfc",
+   "title": "양양 현남면 야산서 산불…진화 중",
+   "link": "https://www.yna.co.kr/view/AKR20270101004200062",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "양양 현남면 야산서 산불…진화 중",
+     "link": "https://www.yna.co.kr/view/AKR20270101004200062",
+     "source": "연합뉴스",
+     "published": "2026-12-31T17:48:18+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(양양=연합뉴스) 류호준 기자 = 1일 오전 1시 52분께 강원 양양군 현남면 한 야산에서 불이 났다.",
+   "created_at": "2026-12-31T19:01:33.024623+00:00",
+   "updated_at": "2026-12-31T19:01:33.024623+00:00",
+   "score": 1
+  },
+  {
+   "id": "335184db006082ab",
+   "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
+   "link": "https://www.yna.co.kr/view/AKR20270101004100527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
+     "link": "https://www.yna.co.kr/view/AKR20270101004100527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T17:43:41+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(대전=연합뉴스) 기상청은 1일 오전 2시 40분을 기해 천안에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2026-12-31T19:01:32.998302+00:00",
+   "updated_at": "2026-12-31T19:01:32.998302+00:00",
+   "score": 1
+  },
+  {
+   "id": "c9ada40af7748ed8",
+   "title": "세종북부에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270101004000527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "세종북부에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270101004000527",
+     "source": "연합뉴스",
+     "published": "2026-12-31T17:43:17+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(대전=연합뉴스) 기상청은 1일 오전 2시 40분을 기해 세종북부에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2026-12-31T19:01:32.972203+00:00",
+   "updated_at": "2026-12-31T19:01:32.972203+00:00",
+   "score": 1
+  },
+  {
+   "id": "c055aea05e1b5a29",
+   "title": "[2027 신년기획] 추미애 경기도지사, 2027년 철도·주거·반도체 중심 도정 추진",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zWTNDa0liTmpRR2VGcXBiZ2IyeXFabl9NOG9vc2tfczVHbW1rYzVPMzI4Tm1lSkMtaWE5eEs4X0trVjB3TEJ4bnJRZ2pmbjdlSkhJbDBDMlppTG8?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "주거"
+   ],
+   "articles": [
+    {
+     "title": "[2027 신년기획] 추미애 경기도지사, 2027년 철도·주거·반도체 중심 도정 추진",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zWTNDa0liTmpRR2VGcXBiZ2IyeXFabl9NOG9vc2tfczVHbW1rYzVPMzI4Tm1lSkMtaWE5eEs4X0trVjB3TEJ4bnJRZ2pmbjdlSkhJbDBDMlppTG8?oc=5",
+     "source": "에너지경제신문",
+     "published": "2026-12-31T17:17:17+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[2027 신년기획] 추미애 경기도지사, 2027년 철도·주거·반도체 중심 도정 추진",
+   "created_at": "2026-12-31T19:01:32.945909+00:00",
+   "updated_at": "2026-12-31T19:01:32.945909+00:00",
+   "score": 1
+  },
+  {
+   "id": "8365bf9a18d56af5",
+   "title": "연결, AI 시대 인간의 정체성을 묻다…가상 아티스트 8인 중심 ‘스타씨드’ 공개",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcUptMUVaYXFHd1JUVlp2WTVXZDBRbERpZ0J5RVF0MWhGQ2NXYVVmT0tzRWRGVnk0NnpPMUV1NXBjUUV2OTl3RktPM1Z2eEtmT0d3ZUhsTzRPNWRjb3VaemNRbDFTRmc?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "연결, AI 시대 인간의 정체성을 묻다…가상 아티스트 8인 중심 ‘스타씨드’ 공개",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcUptMUVaYXFHd1JUVlp2WTVXZDBRbERpZ0J5RVF0MWhGQ2NXYVVmT0tzRWRGVnk0NnpPMUV1NXBjUUV2OTl3RktPM1Z2eEtmT0d3ZUhsTzRPNWRjb3VaemNRbDFTRmc?oc=5",
+     "source": "인공지능신문",
+     "published": "2026-12-31T00:02:25+00:00"
+    },
+    {
+     "title": "[2027 신년기획] 도성훈 인천시교육감, 인간 중심 AI 교육으로 학생성공시대 연다",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43YlNkekdSa1pCRHdLTk5XanRlbTRoLXhQVkxETDQ4WUI0c00xbzdDckxJOVpUZzFZdDhleExBcXVyRmJqTlMxaEVmN1ByMHJpQ2JFWk8yRy1vODQ?oc=5",
+     "source": "에너지경제신문",
+     "published": "2026-12-31T17:14:46+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "연결, AI 시대 인간의 정체성을 묻다…가상 아티스트 8인 중심 ‘스타씨드’ 공개",
+   "created_at": "2026-12-31T01:19:16.848260+00:00",
+   "updated_at": "2026-12-31T19:01:32.934876+00:00",
+   "score": 3
+  },
+  {
+   "id": "5da90d8a556c368e",
+   "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101003400005",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101003400005",
+     "source": "연합뉴스",
+     "published": "2026-12-31T17:05:11+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 고가혜 기자 = 배우 소지섭이 드라마 '김부장'으로 첫 SBS 연기대상 트로피를 품었다.",
+   "created_at": "2026-12-31T19:01:32.908480+00:00",
+   "updated_at": "2026-12-31T19:01:32.908480+00:00",
+   "score": 1
+  },
+  {
+   "id": "6d161a9d2f44a802",
+   "title": "[정책] 신혼부부 100만원·농어촌 주민 180만원⋯새해 가계부 바꾸는 350가지 제도",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54N0hMRUpQM0x4bHl3Z3I3eC1YaEJpX1RTV2hXZE1lSXFWYWlhaXBGa1NyTm9LeFd6b3F2ZGw2UWo4QWxSampLX0FxWkFqWHBueExjWlY3M0dlbEJlWXJz?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책",
+    "제도",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[정책] 신혼부부 100만원·농어촌 주민 180만원⋯새해 가계부 바꾸는 350가지 제도",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54N0hMRUpQM0x4bHl3Z3I3eC1YaEJpX1RTV2hXZE1lSXFWYWlhaXBGa1NyTm9LeFd6b3F2ZGw2UWo4QWxSampLX0FxWkFqWHBueExjWlY3M0dlbEJlWXJz?oc=5",
+     "source": "포커스온경제",
+     "published": "2026-12-31T01:25:08+00:00"
+    },
+    {
+     "title": "전북, 새해 달라지는 제도…농어촌 기본소득 확대·청년농 보증 신설",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OU2dDczFzVk5OZG5iYTFkY2ZjOUFlMWNCZ3JTTFBVSWxYTXM2TEFfXzFseUppNEJ0eENpOElSLW1VZjZMY3NCaWwwWXdWTVJ0NWM0dGp3Zlk4dw?oc=5",
+     "source": "농민신문",
+     "published": "2026-12-31T16:11:08+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "[정책] 신혼부부 100만원·농어촌 주민 180만원⋯새해 가계부 바꾸는 350가지 제도",
+   "created_at": "2026-12-31T03:05:52.957176+00:00",
+   "updated_at": "2026-12-31T19:01:32.893696+00:00",
+   "score": 4
+  },
+  {
+   "id": "0ae94c969770be84",
+   "title": "한국을 거쳤다고, 메이드 인 코리아!?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNDZfUnRuWGJQTkFBWjRnRlBVbkU0TVNvcU9peE1PNk1LbmpkZms1TmJSbXhobTUxVVhtczRzSHFJRG5SS3VIYWJoMXBYeWJNRjBMSzNPUTJ1OU5mMlBZWEM2Z2NGM3dnZjMzTmF3?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "한국을 거쳤다고, 메이드 인 코리아!?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LNDZfUnRuWGJQTkFBWjRnRlBVbkU0TVNvcU9peE1PNk1LbmpkZms1TmJSbXhobTUxVVhtczRzSHFJRG5SS3VIYWJoMXBYeWJNRjBMSzNPUTJ1OU5mMlBZWEM2Z2NGM3dnZjMzTmF3?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T15:45:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "한국을 거쳤다고, 메이드 인 코리아!?",
+   "created_at": "2026-12-31T19:01:32.867603+00:00",
+   "updated_at": "2026-12-31T19:01:32.867603+00:00",
+   "score": 1
+  },
+  {
+   "id": "ab31b11d7358807b",
+   "title": "미지의 천체 찾고, 난치병 치료제 설계… AI가 ‘과학 시계’ 앞당긴다",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObUpsRHZXQVBXR3RwUlRVdExfSC1OX2p3aXJ6ZlFKd3dDckJWUjQydjRqUk1oQ2NYS0JPMVQwS0pIc09WSURseU5xVDdsQkt3UnQ5ZU1nTXMwUHFteVpvMnIwMjNFdEJmWkI3QlVfeXRaU0RZb3dxYy1IZDE0ZExmaVNETQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "미지의 천체 찾고, 난치병 치료제 설계… AI가 ‘과학 시계’ 앞당긴다",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObUpsRHZXQVBXR3RwUlRVdExfSC1OX2p3aXJ6ZlFKd3dDckJWUjQydjRqUk1oQ2NYS0JPMVQwS0pIc09WSURseU5xVDdsQkt3UnQ5ZU1nTXMwUHFteVpvMnIwMjNFdEJmWkI3QlVfeXRaU0RZb3dxYy1IZDE0ZExmaVNETQ?oc=5",
+     "source": "조선일보",
+     "published": "2026-12-31T15:37:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "미지의 천체 찾고, 난치병 치료제 설계… AI가 ‘과학 시계’ 앞당긴다",
+   "created_at": "2026-12-31T19:01:32.841021+00:00",
+   "updated_at": "2026-12-31T19:01:32.841021+00:00",
+   "score": 1
+  },
+  {
+   "id": "85bed4958f4151f7",
+   "title": "농식품부는 동물복지진흥원의 신속한 설립을 위해 관련 절차를 차질없이 이행중입니다.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbUFBbWJ2bFVvM3hzMWwwRWlnY3NQWnZab0JKV09wNmZjY3RIOGdiUlFlMjFBUUJxT0J2c1pHQWZNRnVYMTJyYUdxUE53Snd5Ulp5NnYzRUpjUjVvVnJhNm9WQmRqcGR4WE1fUVdNQmlaY1pqNXhhMThVT3FvQ2JGMjRwaTJkNWdMSjRMclJSdw?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "복지"
+   ],
+   "articles": [
+    {
+     "title": "농식품부는 동물복지진흥원의 신속한 설립을 위해 관련 절차를 차질없이 이행중입니다.",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbUFBbWJ2bFVvM3hzMWwwRWlnY3NQWnZab0JKV09wNmZjY3RIOGdiUlFlMjFBUUJxT0J2c1pHQWZNRnVYMTJyYUdxUE53Snd5Ulp5NnYzRUpjUjVvVnJhNm9WQmRqcGR4WE1fUVdNQmlaY1pqNXhhMThVT3FvQ2JGMjRwaTJkNWdMSjRMclJSdw?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T14:43:30+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "농식품부는 동물복지진흥원의 신속한 설립을 위해 관련 절차를 차질없이 이행중입니다.",
+   "created_at": "2026-12-31T19:01:32.813989+00:00",
+   "updated_at": "2026-12-31T19:01:32.813989+00:00",
+   "score": 1
+  },
+  {
+   "id": "87effd64b8c4357d",
+   "title": "정부, 심야 임시국무회의 열고 일몰법 5건 의결",
+   "link": "https://www.etnews.com/20261231000196",
+   "category": "사회_정책제도",
+   "keywords": [
+    "개정",
+    "교육",
+    "국회",
+    "법안",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "정부, 심야 임시국무회의 열고 일몰법 5건 의결",
+     "link": "https://www.etnews.com/20261231000196",
+     "source": "전자신문",
+     "published": "2026-12-31T13:34:29+00:00"
+    },
+    {
+     "title": "청년고용촉진특별법 등 일몰법 5건 의결…한총리 “3건 처리 무산 유감”",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ESzhLYnAyTjQ3WWdMYW1jZlpNLTA3bkJMTEJWS1c0cWRyVlUyNWlwOTM3TTJFUzVueU96S1lYX0hYQ3FMdlF1a3p6S2hGZjNINVZDeEVqRDNBdzJXVVVRV1VSZ3RoMlhMUlpQczVn?oc=5",
+     "source": "아시아투데이",
+     "published": "2026-12-31T13:56:53+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "정부가 올해 마지막 날인 오늘 밤 일몰 예정이던 법안 5건의 공포안을 의결했다. 정부는 31일 밤 9시 한성숙 국무총리 주재로 임시 국무회의를 열고 청년고용촉진특별법, 예금자보호법, 지방세특례제한법, 지방세기본법, 지방세법 개정안의 공포안을 의결했다.",
+   "created_at": "2026-12-31T15:04:48.775287+00:00",
+   "updated_at": "2026-12-31T19:01:32.788959+00:00",
+   "score": 4
+  },
+  {
+   "id": "ef782ea661f07503",
+   "title": "영양군, 새해부터 군민건강검진비 지원 대상 40세 이상으로 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QXp1SDRKSXo1VXpmVVlrQUlwYnEyX3kwYVR2cXJBd0dHbHI3SnNrd0lHNkJ3ZjRpY2NNMGVlNlNSMnlaYmJJVFBTRGRhckRKdURLWHFTY1d0VVhKWDZDTzRFN0NoUQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강"
+   ],
+   "articles": [
+    {
+     "title": "영양군, 새해부터 군민건강검진비 지원 대상 40세 이상으로 확대",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QXp1SDRKSXo1VXpmVVlrQUlwYnEyX3kwYVR2cXJBd0dHbHI3SnNrd0lHNkJ3ZjRpY2NNMGVlNlNSMnlaYmJJVFBTRGRhckRKdURLWHFTY1d0VVhKWDZDTzRFN0NoUQ?oc=5",
+     "source": "데일리대구경북뉴스",
+     "published": "2026-12-31T04:41:54+00:00"
+    },
+    {
+     "title": "영양군, 2027년부터 군민 건강검진비 지원 40세 이상으로 확대",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeHdtcUJIUWp5TW9TcFlyUWlKSXZQRUZuQkt3WmM2bGxUUnBGay0tcFU3MFlrQndXUVlQM3RhTXNMdHprMi1ONzVqOGVfWk5abXQtUTJUSEE4UVV0bHVOc09OdmdybDhuN2tOY2IxV0N0NEXSAXdBVV95cUxNZEhwazM1TjZDSUR0a1QxUEMxcGltRF9NT1Z4RGxheHJfQjN3UVNyd3hzWEtkbjRyY29MWU5MUDg2MjZldmx3SGJneHIwS1czSXVPYWxEc0M5ZFRVWDlEV3hQQ0ZjeDA4eWQ5MG43bTdnVHloY0ZHZw?oc=5",
+     "source": "스트레이트뉴스",
+     "published": "2026-12-31T07:23:31+00:00"
+    },
+    {
+     "title": "영양군, 건강검진비 지원 대상 40세 이상으로 확대",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45aWVGUEhVZ214U21LSUZYVDBzOXBqRjFoMjNfLXNVYlFzRTVBTER6c2ZoSWdoSngzNEpUQUpvSUdLVDNXT05JTEdCLUluZ0xhVWFVNkxGWGo?oc=5",
+     "source": "경북신문",
+     "published": "2026-12-31T13:31:56+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "영양군, 새해부터 군민건강검진비 지원 대상 40세 이상으로 확대",
+   "created_at": "2026-12-31T05:12:44.062005+00:00",
+   "updated_at": "2026-12-31T19:01:32.770809+00:00",
+   "score": 3
+  },
+  {
+   "id": "22a208b422296d8d",
+   "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZk41UWR5bmEzWS1UZ1F3MGY5U0x4QlJOTTdUZWxKZmtlU0x5N2N4aFR4M2hFWUVxeXc3cmc4NDd2T1pkZHlsczlFNDhJRlVJYU50ZnBvV0ZLWjBhN2doQ1A0WnFvZldQbTQwNWJPbDlMSWNo?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "미디어",
+    "방송",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZk41UWR5bmEzWS1UZ1F3MGY5U0x4QlJOTTdUZWxKZmtlU0x5N2N4aFR4M2hFWUVxeXc3cmc4NDd2T1pkZHlsczlFNDhJRlVJYU50ZnBvV0ZLWjBhN2doQ1A0WnFvZldQbTQwNWJPbDlMSWNo?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-30T08:58:01+00:00"
+    },
+    {
+     "title": "방송미디어 인공지능 전환 촉진을 위한 학술토론회 개최",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMlZyc1NZOXl3enFZbnpESF9oOW1rcE5BYWxSajFyZkZGd21lVzdXcUY5cUdxUmItdU5ZSVNzOFFSblFScjI5QjZkNFFkVTdjNjkwREZjNWVYSVhqalJMem1EQm5nbHFpVE1uVklaUGhWU3JmaEExeVc3Mzh2R0tOalZVU0R3bjE0VU5RcHZKaHNNc2kxU1BvQ0V5RVR2b2tKQnpoV3hCSUduYnVGbVRxNGpvb042NWJXMFlYSHFfTlU0cjVoakhYQXZoQ0hjeWNibDRib0JBSEw?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T13:12:58+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+   "created_at": "2026-12-31T05:12:42.791480+00:00",
+   "updated_at": "2026-12-31T19:01:32.753691+00:00",
+   "score": 3
+  },
+  {
+   "id": "9f65376257a448b8",
+   "title": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVRFVTRHSDBfbThRVVdITDlHZTY3d2RFMVQ3UUNsc2piVVZlUzVFakdnak13Wm52eW5QaUtRYXVYRmw5cTFlMkpra0ZNejBuMS1IcWVsazdjQlBfTWF4cnBudE91c1FnaW10UFJzVlJVNHpYS1ZndnZYWHNzTHpFaWxXM2RTX3ZjNUxLdGE0dw?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVRFVTRHSDBfbThRVVdITDlHZTY3d2RFMVQ3UUNsc2piVVZlUzVFakdnak13Wm52eW5QaUtRYXVYRmw5cTFlMkpra0ZNejBuMS1IcWVsazdjQlBfTWF4cnBudE91c1FnaW10UFJzVlJVNHpYS1ZndnZYWHNzTHpFaWxXM2RTX3ZjNUxLdGE0dw?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T12:00:56+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+   "created_at": "2026-12-31T19:01:32.727384+00:00",
+   "updated_at": "2026-12-31T19:01:32.727384+00:00",
+   "score": 1
+  },
+  {
+   "id": "b17c5d4f9d66d78a",
+   "title": "2027년 보건복지부 장관 신년사",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBJZ2xRUmhOT2xvR2xxZUhSV3J2cVhoVkNiYTBONUNSZGpzS0JQdTNXVTlxUlhrUTFIZXJFZjBVdUxvUWVQNjJjbnVLTWI0SS02OHhaeEdiUDVqc0ZuMXBxMTFNYWptWXo1WnFmeDRlczZOaEhPWHpMY1NNUHVhcDROdWtMQXlCcW1HOFk5LXRrT18tTlNha0tQZEVuRlRkNjJIbHlRVQ?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "복지"
+   ],
+   "articles": [
+    {
+     "title": "2027년 보건복지부 장관 신년사",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlBJZ2xRUmhOT2xvR2xxZUhSV3J2cVhoVkNiYTBONUNSZGpzS0JQdTNXVTlxUlhrUTFIZXJFZjBVdUxvUWVQNjJjbnVLTWI0SS02OHhaeEdiUDVqc0ZuMXBxMTFNYWptWXo1WnFmeDRlczZOaEhPWHpMY1NNUHVhcDROdWtMQXlCcW1HOFk5LXRrT18tTlNha0tQZEVuRlRkNjJIbHlRVQ?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T04:32:58+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "2027년 보건복지부 장관 신년사",
+   "created_at": "2026-12-31T19:01:32.699288+00:00",
+   "updated_at": "2026-12-31T19:01:32.699288+00:00",
+   "score": 1
+  },
+  {
+   "id": "e3cb4837b7832981",
+   "title": "대한민국 경제의 글로벌 경쟁력을 높이기 위한 주요 정책",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVpJWV9mM0hZeWtRTllRX1daM0xOZGozT0FwdEdOYzk1WnJ3LUpQZ0ZkTDJMLU1Vb1BSTk9Yc2hpc3hWSFB6Rlg0c1VwODBYRUhpeUZuSDcySWlqS1FlU3hLUi0xb1RhRVJ6N1hUWHM1TjdTVDQyU3Y3aExxT0FLS2FLdlFTbGJGTTdF?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "대한민국 경제의 글로벌 경쟁력을 높이기 위한 주요 정책",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVpJWV9mM0hZeWtRTllRX1daM0xOZGozT0FwdEdOYzk1WnJ3LUpQZ0ZkTDJMLU1Vb1BSTk9Yc2hpc3hWSFB6Rlg0c1VwODBYRUhpeUZuSDcySWlqS1FlU3hLUi0xb1RhRVJ6N1hUWHM1TjdTVDQyU3Y3aExxT0FLS2FLdlFTbGJGTTdF?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T00:12:15+00:00"
+    },
+    {
+     "title": "대한민국의 미래 성장동력을 키우기 위한 주요 정책",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeng1SWt1Zjk1OVlXQ0ZQSExOSUhkblE1ZHNkQXFJQ0I3a19OT1FjVzRzQ050ak5UX1dyVHhOQmpWaTl0ZEZxdlFlNklZT2FPRFVNWGZKS2loY0REMEZTeGJsd0Q5eF9TNk1hN2RyNUNMVnBHR3RFNEVjYm1ReUVZSlQ2TFlfU3NBZXBr?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-30T23:41:06+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "대한민국 경제의 글로벌 경쟁력을 높이기 위한 주요 정책",
+   "created_at": "2026-12-31T01:19:17.084894+00:00",
+   "updated_at": "2026-12-31T19:01:32.686786+00:00",
+   "score": 2
+  },
   {
    "id": "61c65c7c762ff43c",
    "title": "'공기관 3% 청년 의무고용' 법안, 일몰 3시간전 국무회의 통과(종합)",
@@ -3322,31 +3871,6 @@
    "created_at": "2026-12-30T22:26:15.909737+00:00",
    "updated_at": "2026-12-31T15:04:48.794701+00:00",
    "score": 5
-  },
-  {
-   "id": "87effd64b8c4357d",
-   "title": "정부, 심야 임시국무회의 열고 일몰법 5건 의결",
-   "link": "https://www.etnews.com/20261231000196",
-   "category": "사회_정책제도",
-   "keywords": [
-    "법안",
-    "국회",
-    "개정",
-    "교육"
-   ],
-   "articles": [
-    {
-     "title": "정부, 심야 임시국무회의 열고 일몰법 5건 의결",
-     "link": "https://www.etnews.com/20261231000196",
-     "source": "전자신문",
-     "published": "2026-12-31T13:34:29+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "정부가 올해 마지막 날인 오늘 밤 일몰 예정이던 법안 5건의 공포안을 의결했다. 정부는 31일 밤 9시 한성숙 국무총리 주재로 임시 국무회의를 열고 청년고용촉진특별법, 예금자보호법, 지방세특례제한법, 지방세기본법, 지방세법 개정안의 공포안을 의결했다.",
-   "created_at": "2026-12-31T15:04:48.775287+00:00",
-   "updated_at": "2026-12-31T15:04:48.775287+00:00",
-   "score": 2
   },
   {
    "id": "32d3332ef9b28bc6",
@@ -9365,34 +9889,6 @@
    "score": 4
   },
   {
-   "id": "ef782ea661f07503",
-   "title": "영양군, 새해부터 군민건강검진비 지원 대상 40세 이상으로 확대",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QXp1SDRKSXo1VXpmVVlrQUlwYnEyX3kwYVR2cXJBd0dHbHI3SnNrd0lHNkJ3ZjRpY2NNMGVlNlNSMnlaYmJJVFBTRGRhckRKdURLWHFTY1d0VVhKWDZDTzRFN0NoUQ?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "건강"
-   ],
-   "articles": [
-    {
-     "title": "영양군, 새해부터 군민건강검진비 지원 대상 40세 이상으로 확대",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QXp1SDRKSXo1VXpmVVlrQUlwYnEyX3kwYVR2cXJBd0dHbHI3SnNrd0lHNkJ3ZjRpY2NNMGVlNlNSMnlaYmJJVFBTRGRhckRKdURLWHFTY1d0VVhKWDZDTzRFN0NoUQ?oc=5",
-     "source": "데일리대구경북뉴스",
-     "published": "2026-12-31T04:41:54+00:00"
-    },
-    {
-     "title": "영양군, 2027년부터 군민 건강검진비 지원 40세 이상으로 확대",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeHdtcUJIUWp5TW9TcFlyUWlKSXZQRUZuQkt3WmM2bGxUUnBGay0tcFU3MFlrQndXUVlQM3RhTXNMdHprMi1ONzVqOGVfWk5abXQtUTJUSEE4UVV0bHVOc09OdmdybDhuN2tOY2IxV0N0NEXSAXdBVV95cUxNZEhwazM1TjZDSUR0a1QxUEMxcGltRF9NT1Z4RGxheHJfQjN3UVNyd3hzWEtkbjRyY29MWU5MUDg2MjZldmx3SGJneHIwS1czSXVPYWxEc0M5ZFRVWDlEV3hQQ0ZjeDA4eWQ5MG43bTdnVHloY0ZHZw?oc=5",
-     "source": "스트레이트뉴스",
-     "published": "2026-12-31T07:23:31+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "영양군, 새해부터 군민건강검진비 지원 대상 40세 이상으로 확대",
-   "created_at": "2026-12-31T05:12:44.062005+00:00",
-   "updated_at": "2026-12-31T07:30:34.423717+00:00",
-   "score": 3
-  },
-  {
    "id": "d0e27b340a3c54d9",
    "title": "[신년사] 황종우 해수장관 \"북극항로 시범운항 다양화…해양수도권 육성\"",
    "link": "https://www.yna.co.kr/view/AKR20261231127900051",
@@ -15300,28 +15796,6 @@
    "score": 1
   },
   {
-   "id": "22a208b422296d8d",
-   "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZk41UWR5bmEzWS1UZ1F3MGY5U0x4QlJOTTdUZWxKZmtlU0x5N2N4aFR4M2hFWUVxeXc3cmc4NDd2T1pkZHlsczlFNDhJRlVJYU50ZnBvV0ZLWjBhN2doQ1A0WnFvZldQbTQwNWJPbDlMSWNo?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZk41UWR5bmEzWS1UZ1F3MGY5U0x4QlJOTTdUZWxKZmtlU0x5N2N4aFR4M2hFWUVxeXc3cmc4NDd2T1pkZHlsczlFNDhJRlVJYU50ZnBvV0ZLWjBhN2doQ1A0WnFvZldQbTQwNWJPbDlMSWNo?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T08:58:01+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
-   "created_at": "2026-12-31T05:12:42.791480+00:00",
-   "updated_at": "2026-12-31T05:12:42.791480+00:00",
-   "score": 1
-  },
-  {
    "id": "e5b1fa37416a76ae",
    "title": "중기부, 범부처 中企 기술혁신 지원제도 개편방안 발표",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTUE3SVprdTRnakpCT01hOFdMZjdveHNsaGNNXy1rT1VPMWFYMU5SWUs4dTRGcEdLRjQxUEVxTVFod1pncXhaNm9iUWwwcWdjVVpkUlFIbEg2bUlBc3FoUUUwT3lBUEHSAWtBVV95cUxOM2laYWpMU1hiWnNJSE5WQWk4UENRTkNydXE0WlRHQW1qblI3RWFOUE0yV29PWEwxSjFfTnF0TlFQOWhISXZpd2xiVEZWLVNfVXFobjk1LWhCSTR2MWtINV84amNhVGRscDBIUQ?oc=5",
@@ -17872,29 +18346,6 @@
    "score": 1
   },
   {
-   "id": "6d161a9d2f44a802",
-   "title": "[정책] 신혼부부 100만원·농어촌 주민 180만원⋯새해 가계부 바꾸는 350가지 제도",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54N0hMRUpQM0x4bHl3Z3I3eC1YaEJpX1RTV2hXZE1lSXFWYWlhaXBGa1NyTm9LeFd6b3F2ZGw2UWo4QWxSampLX0FxWkFqWHBueExjWlY3M0dlbEJlWXJz?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "정책",
-    "제도"
-   ],
-   "articles": [
-    {
-     "title": "[정책] 신혼부부 100만원·농어촌 주민 180만원⋯새해 가계부 바꾸는 350가지 제도",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54N0hMRUpQM0x4bHl3Z3I3eC1YaEJpX1RTV2hXZE1lSXFWYWlhaXBGa1NyTm9LeFd6b3F2ZGw2UWo4QWxSampLX0FxWkFqWHBueExjWlY3M0dlbEJlWXJz?oc=5",
-     "source": "포커스온경제",
-     "published": "2026-12-31T01:25:08+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[정책] 신혼부부 100만원·농어촌 주민 180만원⋯새해 가계부 바꾸는 350가지 제도",
-   "created_at": "2026-12-31T03:05:52.957176+00:00",
-   "updated_at": "2026-12-31T03:05:52.957176+00:00",
-   "score": 2
-  },
-  {
    "id": "9e6f684496dba936",
    "title": "정관장, 소방공무원 2만명에 홍삼 등 건강제품 기부",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaYmROZWpzeDYtVU1HSkRUbDNEQzJ1M1ZOcHhSMFBnbEJyaVZBS2ZZWHhTTndVd01XU0p1U2tZRDA5azNNM0QxbFNhQ2JkWEZZR2hFdmo4SHBqaU1t?oc=5",
@@ -18972,29 +19423,6 @@
    "created_at": "2026-12-30T22:26:15.887944+00:00",
    "updated_at": "2026-12-31T01:19:18.772614+00:00",
    "score": 3
-  },
-  {
-   "id": "d692f9c526041077",
-   "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
-   "link": "https://www.yna.co.kr/view/AKR20261231050700017",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
-     "link": "https://www.yna.co.kr/view/AKR20261231050700017",
-     "source": "연합뉴스",
-     "published": "2026-12-31T01:00:55+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(서울=연합뉴스) 김미정 기자 = 네이버가 개인용 인공지능(AI) 에이전트 '버드' 활용 범위를 쿠폰 발급과 고객 리뷰 관리, 매출 분석 등 매...",
-   "created_at": "2026-12-31T01:19:18.759318+00:00",
-   "updated_at": "2026-12-31T01:19:18.759318+00:00",
-   "score": 2
   },
   {
    "id": "cb02f5fb1f2c4c61",
@@ -21534,28 +21962,6 @@
    "score": 1
   },
   {
-   "id": "e3cb4837b7832981",
-   "title": "대한민국 경제의 글로벌 경쟁력을 높이기 위한 주요 정책",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVpJWV9mM0hZeWtRTllRX1daM0xOZGozT0FwdEdOYzk1WnJ3LUpQZ0ZkTDJMLU1Vb1BSTk9Yc2hpc3hWSFB6Rlg0c1VwODBYRUhpeUZuSDcySWlqS1FlU3hLUi0xb1RhRVJ6N1hUWHM1TjdTVDQyU3Y3aExxT0FLS2FLdlFTbGJGTTdF?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "정책"
-   ],
-   "articles": [
-    {
-     "title": "대한민국 경제의 글로벌 경쟁력을 높이기 위한 주요 정책",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVpJWV9mM0hZeWtRTllRX1daM0xOZGozT0FwdEdOYzk1WnJ3LUpQZ0ZkTDJMLU1Vb1BSTk9Yc2hpc3hWSFB6Rlg0c1VwODBYRUhpeUZuSDcySWlqS1FlU3hLUi0xb1RhRVJ6N1hUWHM1TjdTVDQyU3Y3aExxT0FLS2FLdlFTbGJGTTdF?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-31T00:12:15+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "대한민국 경제의 글로벌 경쟁력을 높이기 위한 주요 정책",
-   "created_at": "2026-12-31T01:19:17.084894+00:00",
-   "updated_at": "2026-12-31T01:19:17.084894+00:00",
-   "score": 1
-  },
-  {
    "id": "83fd250d9b3d0ffb",
    "title": "'충남투어패스' 판매량 8만매 넘어…관광소비 32억원 창출",
    "link": "https://www.yna.co.kr/view/AKR20261231033000063",
@@ -21911,28 +22317,6 @@
    "created_at": "2026-12-30T22:59:21.434344+00:00",
    "updated_at": "2026-12-31T01:19:16.869356+00:00",
    "score": 4
-  },
-  {
-   "id": "8365bf9a18d56af5",
-   "title": "연결, AI 시대 인간의 정체성을 묻다…가상 아티스트 8인 중심 ‘스타씨드’ 공개",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcUptMUVaYXFHd1JUVlp2WTVXZDBRbERpZ0J5RVF0MWhGQ2NXYVVmT0tzRWRGVnk0NnpPMUV1NXBjUUV2OTl3RktPM1Z2eEtmT0d3ZUhsTzRPNWRjb3VaemNRbDFTRmc?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI"
-   ],
-   "articles": [
-    {
-     "title": "연결, AI 시대 인간의 정체성을 묻다…가상 아티스트 8인 중심 ‘스타씨드’ 공개",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcUptMUVaYXFHd1JUVlp2WTVXZDBRbERpZ0J5RVF0MWhGQ2NXYVVmT0tzRWRGVnk0NnpPMUV1NXBjUUV2OTl3RktPM1Z2eEtmT0d3ZUhsTzRPNWRjb3VaemNRbDFTRmc?oc=5",
-     "source": "인공지능신문",
-     "published": "2026-12-31T00:02:25+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "연결, AI 시대 인간의 정체성을 묻다…가상 아티스트 8인 중심 ‘스타씨드’ 공개",
-   "created_at": "2026-12-31T01:19:16.848260+00:00",
-   "updated_at": "2026-12-31T01:19:16.848260+00:00",
-   "score": 1
   },
   {
    "id": "48416663d0c6b1d5",
