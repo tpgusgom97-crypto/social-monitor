@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:51:17.735681+00:00",
+ "generated_at": "2027-01-01T23:30:31.120149+00:00",
  "categories": [
   {
    "id": "사회_정책제도",
@@ -19,80 +19,770 @@
   }
  ],
  "stats": {
-  "total": 794,
+  "total": 724,
   "by_category": {
-   "사회_생활문화": 224,
-   "사회_정책제도": 270,
-   "사회_기술미디어": 202,
-   "사회_경제산업": 98
+   "사회_생활문화": 209,
+   "사회_정책제도": 248,
+   "사회_기술미디어": 182,
+   "사회_경제산업": 85
   },
   "top_keywords": [
    {
     "word": "ai",
-    "count": 168
+    "count": 147
    },
    {
     "word": "청년",
-    "count": 99
+    "count": 97
    },
    {
     "word": "새해",
-    "count": 71
+    "count": 65
    },
    {
     "word": "건강",
-    "count": 63
+    "count": 55
    },
    {
     "word": "인공지능",
-    "count": 59
+    "count": 51
    }
   ]
  },
  "issues": [
   {
-   "id": "b939ae40ab76e548",
-   "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
-   "link": "https://www.yna.co.kr/view/AKR20270102011800065",
-   "category": "사회_생활문화",
+   "id": "fe3434bdd9c68076",
+   "title": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rNTBRRDhRTDVlNXRoTjRiZm1naEVOaEpDeFJSZTFNeVFVc3BHWk9oYkhxTW1SQmdEd1MydkJJUHc5dGhtOVJ1M0JlWGZDNF81Qzh3TE5hRkoyUGJ4Z3o3TXBvMGFLd0JJY0E?oc=5",
+   "category": "사회_기술미디어",
    "keywords": [
-    "문화"
+    "AI"
    ],
    "articles": [
     {
-     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
-     "link": "https://www.yna.co.kr/view/AKR20270102011800065",
+     "title": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rNTBRRDhRTDVlNXRoTjRiZm1naEVOaEpDeFJSZTFNeVFVc3BHWk9oYkhxTW1SQmdEd1MydkJJUHc5dGhtOVJ1M0JlWGZDNF81Qzh3TE5hRkoyUGJ4Z3o3TXBvMGFLd0JJY0E?oc=5",
+     "source": "AI타임스",
+     "published": "2027-01-01T01:41:51+00:00"
+    },
+    {
+     "title": "미국 차기 하원의장, 첨단 AI 개발 일시 중단 요구…빅테크 규제 강화 예고",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZHROUTJ4Y0RfTWF3Rjl6REVyUXpacWZmZ25sMW55WTVxYzFOZGQwTEhVLXcyZkdQU1RDR1JxVzQxWmlGRjU0NTIxSWdOTWdYTERXa1lOdzZoRHowQnVSSDU3eG5RTFk?oc=5",
+     "source": "제민일보",
+     "published": "2027-01-01T23:01:47+00:00"
+    },
+    {
+     "title": "美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TalU5bFk0UTVSLUh1YW82SGRSRG9wTFdHU2syS3JDWmdVVXU3MWJYaWxlVE02UTBDV2xDV3I3VWt6MVY4dGZWNWd1ZU9CQQ?oc=5",
+     "source": "전자신문",
+     "published": "2027-01-01T23:24:48+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
+   "created_at": "2027-01-01T03:03:39.971481+00:00",
+   "updated_at": "2027-01-01T23:30:24.234186+00:00",
+   "score": 3
+  },
+  {
+   "id": "b8414f13e5bd600b",
+   "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
+   "link": "https://www.yna.co.kr/view/AKR20270102016000065",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
+     "link": "https://www.yna.co.kr/view/AKR20270102016000065",
      "source": "연합뉴스",
-     "published": "2027-01-01T22:43:48+00:00"
+     "published": "2027-01-01T23:15:04+00:00"
     }
    ],
    "source_count": 1,
-   "summary": "(인천=연합뉴스) 김상연 기자 = 2일 오전 1시 58분께 인천시 영종구 운서동 한 복합리조트 내 전시문화시설 1층에서 불이 났다.",
-   "created_at": "2027-01-01T22:51:17.526988+00:00",
-   "updated_at": "2027-01-01T22:51:17.526988+00:00",
+   "summary": "(인천=연합뉴스) 김상연 기자 = 술을 마신 채로 차량을 몰다가 시내버스를 추돌해 동승자를 숨지게 한 20대 남성이 경찰에 붙잡혔다.",
+   "created_at": "2027-01-01T23:30:24.215558+00:00",
+   "updated_at": "2027-01-01T23:30:24.215558+00:00",
    "score": 1
   },
   {
-   "id": "19855660a7b0f43a",
-   "title": "여수시, 청년 면접정장 무료대여 ‘인기’… 올해 540명 이용 > 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9samprT2c3ZEZ1UFFhUXFwRmRkTElNRjNXb0hBckhsc1pkWXNBN3c4UXlKQ0ZaMFpZOWF3bHRQX2NScERs?oc=5",
+   "id": "3de39303db9922b2",
+   "title": "'2027 함양 방문의 해' 첫 포문…고종시 곶감축제 8일 개막",
+   "link": "https://www.yna.co.kr/view/AKR20261231117300052",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "'2027 함양 방문의 해' 첫 포문…고종시 곶감축제 8일 개막",
+     "link": "https://www.yna.co.kr/view/AKR20261231117300052",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:15:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(함양=연합뉴스) 박정헌 기자 = 경남 함양군이 오는 8일부터 10일까지 사흘간 상림공원 고운광장 일원에서 '제11회 지리산 함양고종시 곶감축제...",
+   "created_at": "2027-01-01T23:30:24.196825+00:00",
+   "updated_at": "2027-01-01T23:30:24.196825+00:00",
+   "score": 1
+  },
+  {
+   "id": "72fdf95704be0987",
+   "title": "부산 금정구에 눈…\"범어사 순환로 입구 통제\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102015900051",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "부산 금정구에 눈…\"범어사 순환로 입구 통제\"",
+     "link": "https://www.yna.co.kr/view/AKR20270102015900051",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:14:14+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(부산=연합뉴스) 김선호 기자 = 2일 오전 부산 금정구 일대에 많은 눈이 내려 범어사 순환도로가 통제됐다.",
+   "created_at": "2027-01-01T23:30:24.178229+00:00",
+   "updated_at": "2027-01-01T23:30:24.178229+00:00",
+   "score": 1
+  },
+  {
+   "id": "bf50540b29faf3d1",
+   "title": "의령군, 월 10만원 '튼튼수당' 한 자녀 가정까지 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261231109600052",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "의령군, 월 10만원 '튼튼수당' 한 자녀 가정까지 확대",
+     "link": "https://www.yna.co.kr/view/AKR20261231109600052",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:11:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(의령=연합뉴스) 박영민 기자 = 경남 의령군은 올해부터 월 10만원의 '튼튼수당' 지급 대상을 한 자녀 가정까지 확대한다고 2일 밝혔다.",
+   "created_at": "2027-01-01T23:30:24.159796+00:00",
+   "updated_at": "2027-01-01T23:30:24.159796+00:00",
+   "score": 1
+  },
+  {
+   "id": "f0dd35bfb70ee63f",
+   "title": "[2027 달라지는 것] 지방 취업·청년 혜택 늘린다…달라지는 제도 350건",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12QXpScVZ0RDVTbHlSTXpyV1BFcVpPMHFITUV1cnVweFNNTmoxMUlwVlBSaDVFSjdITlUxUDNTZjdNQkN6ajBxS3o0ZTNPeWRHMzN4SHZtd3haQXJj?oc=5",
    "category": "사회_생활문화",
    "keywords": [
     "청년"
    ],
    "articles": [
     {
-     "title": "여수시, 청년 면접정장 무료대여 ‘인기’… 올해 540명 이용 > 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9samprT2c3ZEZ1UFFhUXFwRmRkTElNRjNXb0hBckhsc1pkWXNBN3c4UXlKQ0ZaMFpZOWF3bHRQX2NScERs?oc=5",
-     "source": "더코리아",
-     "published": "2027-01-01T22:43:29+00:00"
+     "title": "[2027 달라지는 것] 지방 취업·청년 혜택 늘린다…달라지는 제도 350건",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12QXpScVZ0RDVTbHlSTXpyV1BFcVpPMHFITUV1cnVweFNNTmoxMUlwVlBSaDVFSjdITlUxUDNTZjdNQkN6ajBxS3o0ZTNPeWRHMzN4SHZtd3haQXJj?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T01:00:00+00:00"
+    },
+    {
+     "title": "[2027 달라지는 것] 지방 中企 취업 청년, 최대 10년 '소득세 90% 감면'",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4taU5qZngwb3Z3TElfVkNHT2F0UG1seU5RU0VsTWlGNDktb3NNLUdkSC1pSWFwaU93QkxHak5Tejd6V2lpY19mVkg1VTJqUS1xWWxGejNpekVrYV9w?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T01:00:00+00:00"
+    },
+    {
+     "title": "지방 취업 청년에 장려금 최대 1800만 원 지원 [새해부터 달라지는 제도]",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NS2Q2RnFMSnpXaEliOWhOdW8taGVwblRrNEV4VF9Ec19ZNGpRMlB1X1FGV2lpcFNwZnJQWS1Oc3lOMW83UWV6ZDFxMC1xUHI0dnJyUGhFMV9Pb1lXMV9BYktCVktOZThLOVdSclZPQmlJVEJJ?oc=5",
+     "source": "부산일보",
+     "published": "2026-12-31T08:00:01+00:00"
+    },
+    {
+     "title": "청년 50만명 AI 이용권, 결혼하면 100만원…새해 달라지는 혜택은 [서울 청년살이②]",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02WHAyeUp0TlhpajFIZkttRkppdTZKekZaN1RrWjk4NWlnNDFoMUxVRFNDUTJXbHF2WkJRcXF5NnpPbVZjSG4yRWl2aFlER3RjelVOVGVMMjV4TkxsT3VId0tJcw?oc=5",
+     "source": "쿠키뉴스",
+     "published": "2026-12-31T21:00:07+00:00"
+    },
+    {
+     "title": "청년 취업부터 결혼·노후까지…2027년 달라지는 민생제도",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40YnVfVGVyNEI1RUgyTGVOM3pXVU0xWXlhWkxDSlpJUkNZMWdPVTN1SWtOUHc5RExzYVJWazItTW9JSnFkV2JYcjhsS2xwVzYyV240SWtiZzFxM3pCZ2Q5Z1FmWEJTcWpOSUpScw?oc=5",
+     "source": "프리진경제",
+     "published": "2027-01-01T04:39:51+00:00"
+    },
+    {
+     "title": "제천시, 올해 달라지는 제도·시책…청년·돌봄 확대",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YdjhpT0xiMy0wRWpIdUN5NUNZb21wbXp4UzU1cU5rcGFIUmE4Mm92SF9JVGhFWGc3eWRVU09GeXgyWm5fdTFIM2tfcEZqOWx6dDVnSXRRRVJ2VnNiOEVEVlZrTjRsUQ?oc=5",
+     "source": "충북뉴스",
+     "published": "2027-01-01T23:09:39+00:00"
+    }
+   ],
+   "source_count": 6,
+   "summary": "[2027 달라지는 것] 지방 취업·청년 혜택 늘린다…달라지는 제도 350건",
+   "created_at": "2026-12-31T01:19:18.335055+00:00",
+   "updated_at": "2027-01-01T23:30:24.158065+00:00",
+   "score": 4
+  },
+  {
+   "id": "287cc3968fa7f2be",
+   "title": "새해 경남 18개 시군 전역에 생리대 무료 지급기 설치한다",
+   "link": "https://www.yna.co.kr/view/AKR20261230084500052",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "새해 경남 18개 시군 전역에 생리대 무료 지급기 설치한다",
+     "link": "https://www.yna.co.kr/view/AKR20261230084500052",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:05:00+00:00"
     }
    ],
    "source_count": 1,
-   "summary": "여수시, 청년 면접정장 무료대여 ‘인기’… 올해 540명 이용 > 뉴스",
-   "created_at": "2027-01-01T22:51:17.508107+00:00",
-   "updated_at": "2027-01-01T22:51:17.508107+00:00",
+   "summary": "(창원=연합뉴스) 김선경 기자 = 올해 경남 18개 시군 전역에 생리대를 무료로 꺼내 쓸 수 있는 지급기가 설치된다.",
+   "created_at": "2027-01-01T23:30:24.139348+00:00",
+   "updated_at": "2027-01-01T23:30:24.139348+00:00",
    "score": 1
+  },
+  {
+   "id": "4b25ec5c30cdf2b8",
+   "title": "법원 \"30년 현장 소방관 골육종 발병, 보훈보상대상 인정\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231116600052",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "법원 \"30년 현장 소방관 골육종 발병, 보훈보상대상 인정\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231116600052",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:03:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(창원=연합뉴스) 정종호 기자 = 약 30년간 현장 대원으로 활동하다 희소암인 골육종을 앓게 된 전직 소방관에게 보훈보상대상자 요건을 인정한 법...",
+   "created_at": "2027-01-01T23:30:24.120758+00:00",
+   "updated_at": "2027-01-01T23:30:24.120758+00:00",
+   "score": 1
+  },
+  {
+   "id": "4c7b16b35d90267a",
+   "title": "이 달의 AI BOOK",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qcHRXZUNVMVdTSG1kTW4zSHBuX1lJOThQTXozYXBJTDdmQjNfakRuWUIxRnc4YjU3OHJEd2pSOWpleFNsdWdERHRxdjhPa3VoZGhxRFhYMHZteDFEVVVRS25oYjVma1k?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "이 달의 AI BOOK",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qcHRXZUNVMVdTSG1kTW4zSHBuX1lJOThQTXozYXBJTDdmQjNfakRuWUIxRnc4YjU3OHJEd2pSOWpleFNsdWdERHRxdjhPa3VoZGhxRFhYMHZteDFEVVVRS25oYjVma1k?oc=5",
+     "source": "K-Classic News",
+     "published": "2027-01-01T23:02:53+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "이 달의 AI BOOK",
+   "created_at": "2027-01-01T23:30:24.102437+00:00",
+   "updated_at": "2027-01-01T23:30:24.102437+00:00",
+   "score": 1
+  },
+  {
+   "id": "a388057e481253b4",
+   "title": "대한민국여성과학기술인대회, 7월로 일정 앞당긴다",
+   "link": "https://www.etnews.com/20261231000050",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "대한민국여성과학기술인대회, 7월로 일정 앞당긴다",
+     "link": "https://www.etnews.com/20261231000050",
+     "source": "전자신문",
+     "published": "2027-01-01T23:01:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "연말에 열리던 '대한민국여성과학기술인대회'가 올해는 7월로 개최 일정을 앞당긴다. 한국여성과학기술인육성재단(위셋)은 오는 7월 말 여성과학기술인대회를 개최하기로 결정했다고 2일 밝혔다.",
+   "created_at": "2027-01-01T23:30:24.073033+00:00",
+   "updated_at": "2027-01-01T23:30:24.073033+00:00",
+   "score": 1
+  },
+  {
+   "id": "3b46b739d35604fc",
+   "title": "[아프리카인물열전](53) 아파르트헤이트에 '비폭력 저항' 앨버트 루툴리",
+   "link": "https://www.yna.co.kr/view/AKR20261222002100898",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[아프리카인물열전](53) 아파르트헤이트에 '비폭력 저항' 앨버트 루툴리",
+     "link": "https://www.yna.co.kr/view/AKR20261222002100898",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:07+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 김화영 기자= 아프리카 최남단 남아프리카공화국은 역대 5명의 노벨평화상 수상자를 배출했다. 그들은 인종 차별에 맞선 사람들이었...",
+   "created_at": "2027-01-01T23:30:24.054425+00:00",
+   "updated_at": "2027-01-01T23:30:24.054425+00:00",
+   "score": 1
+  },
+  {
+   "id": "75909e79675391fc",
+   "title": "디지털 성범죄 피의자 절반 가까이 10대…'장난'아닌 '중범죄'",
+   "link": "https://www.yna.co.kr/view/AKR20261231105800061",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "디지털 성범죄 피의자 절반 가까이 10대…'장난'아닌 '중범죄'",
+     "link": "https://www.yna.co.kr/view/AKR20261231105800061",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:06+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(수원=연합뉴스) 권준우 기자 = 지난해 7월 경기 남부 지역의 한 중학교에서 남학생 8명이 같은 학교 여학생 10여 명의 사회관계망서비스(SN...",
+   "created_at": "2027-01-01T23:30:24.036019+00:00",
+   "updated_at": "2027-01-01T23:30:24.036019+00:00",
+   "score": 1
+  },
+  {
+   "id": "a475b93e5fc6f802",
+   "title": "[人터뷰+] “AI 시대, ‘T자형’ 인재가 되라”",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZYnBLRVQ4dC11WkZ3T0tjT055aTVpTjZweXc3SWJidHVyVFJldm9oVFI0YlNTUHhydmpsaHl5ZVdWNVNIckVPeVA0NWhKeEZfTHfSAVNBVV95cUxPWVNCVTBMazdFUlNybGNVQjQySjhJUHlRcGR2YXBVM3Y5WXBjLTV3X2llTlJDcHYtUFBJY0d2ZmViMWoyUW82ZExGdmpHbEhTTGx1NA?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "[人터뷰+] “AI 시대, ‘T자형’ 인재가 되라”",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZYnBLRVQ4dC11WkZ3T0tjT055aTVpTjZweXc3SWJidHVyVFJldm9oVFI0YlNTUHhydmpsaHl5ZVdWNVNIckVPeVA0NWhKeEZfTHfSAVNBVV95cUxPWVNCVTBMazdFUlNybGNVQjQySjhJUHlRcGR2YXBVM3Y5WXBjLTV3X2llTlJDcHYtUFBJY0d2ZmViMWoyUW82ZExGdmpHbEhTTGx1NA?oc=5",
+     "source": "서울경제",
+     "published": "2027-01-01T23:00:05+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[人터뷰+] “AI 시대, ‘T자형’ 인재가 되라”",
+   "created_at": "2027-01-01T23:30:24.017628+00:00",
+   "updated_at": "2027-01-01T23:30:24.017628+00:00",
+   "score": 1
+  },
+  {
+   "id": "b39c67cfe0444db8",
+   "title": "[신간] 일상의 언어로 쓴 경제 에세이…'경제가 이렇게 쉬웠어요?'",
+   "link": "https://www.yna.co.kr/view/AKR20261231112200005",
+   "category": "사회_경제산업",
+   "keywords": [
+    "경제"
+   ],
+   "articles": [
+    {
+     "title": "[신간] 일상의 언어로 쓴 경제 에세이…'경제가 이렇게 쉬웠어요?'",
+     "link": "https://www.yna.co.kr/view/AKR20261231112200005",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:05+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 박상현 기자 = ▲ 경제가 이렇게 쉬웠어요? = 이윤희 지음.",
+   "created_at": "2027-01-01T23:30:23.999325+00:00",
+   "updated_at": "2027-01-01T23:30:23.999325+00:00",
+   "score": 1
+  },
+  {
+   "id": "08380eda8f9f181d",
+   "title": "지역화폐 '양평통보' 인센티브 8→11% 인상",
+   "link": "https://www.yna.co.kr/view/AKR20261231116400061",
+   "category": "사회_경제산업",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "지역화폐 '양평통보' 인센티브 8→11% 인상",
+     "link": "https://www.yna.co.kr/view/AKR20261231116400061",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:05+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(양평=연합뉴스) 이우성 기자 = 경기 양평군은 지역상권 활성화를 위해 올해부터 카드형 지역화폐 '양평통보'의 충전 인센티브 지원율을 연중 기존...",
+   "created_at": "2027-01-01T23:30:23.981040+00:00",
+   "updated_at": "2027-01-01T23:30:23.981040+00:00",
+   "score": 1
+  },
+  {
+   "id": "07ad076a5466dfa8",
+   "title": "[해수분해] 물고기 잡을까, 전기 생산할까…바다에도 질서가 있다",
+   "link": "https://www.yna.co.kr/view/AKR20261231135600051",
+   "category": "사회_생활문화",
+   "keywords": [
+    "안전"
+   ],
+   "articles": [
+    {
+     "title": "[해수분해] 물고기 잡을까, 전기 생산할까…바다에도 질서가 있다",
+     "link": "https://www.yna.co.kr/view/AKR20261231135600051",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[※ 편집자 주 = 부산으로 이전한 해양수산부가 올해 출범 30주년을 맞았습니다. 바다 안전부터 해양 연구까지 다양한 분야에 걸쳐 해양수산 행정...",
+   "created_at": "2027-01-01T23:30:23.962738+00:00",
+   "updated_at": "2027-01-01T23:30:23.962738+00:00",
+   "score": 1
+  },
+  {
+   "id": "aafe726d86b38228",
+   "title": "청주시, 마쓰야마 새 하늘길로 '관광길' 넓힌다",
+   "link": "https://www.yna.co.kr/view/AKR20261231141000064",
+   "category": "사회_경제산업",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "청주시, 마쓰야마 새 하늘길로 '관광길' 넓힌다",
+     "link": "https://www.yna.co.kr/view/AKR20261231141000064",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:03+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(청주=연합뉴스) 김형우 기자 = 청주시는 청주국제공항과 일본 에히메현 마쓰야마시를 연결하는 정기노선 취항을 계기로 일본인 관광객 유치에 나선다...",
+   "created_at": "2027-01-01T23:30:23.944589+00:00",
+   "updated_at": "2027-01-01T23:30:23.944589+00:00",
+   "score": 1
+  },
+  {
+   "id": "6ade31e8c1bb8fae",
+   "title": "[청년이 궁금한 공군] (44) 2027 공군의 시간표…전투기 세대교체·처우개선 '가속'",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YdkVUY3lsbXk0RHdhMlU0SVhyZU1PS1otZ01TZjkzdV9pU3NlQXI5ekVRZEhlNnJqWHd4Z1FaSGkzQlc1N3hvaG4tWkp2enZXZlVsREE2OVpobVNvLUM2ekExbWlpaEk?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[청년이 궁금한 공군] (44) 2027 공군의 시간표…전투기 세대교체·처우개선 '가속'",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YdkVUY3lsbXk0RHdhMlU0SVhyZU1PS1otZ01TZjkzdV9pU3NlQXI5ekVRZEhlNnJqWHd4Z1FaSGkzQlc1N3hvaG4tWkp2enZXZlVsREE2OVpobVNvLUM2ekExbWlpaEk?oc=5",
+     "source": "청년일보",
+     "published": "2027-01-01T23:00:01+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[청년이 궁금한 공군] (44) 2027 공군의 시간표…전투기 세대교체·처우개선 '가속'",
+   "created_at": "2027-01-01T23:30:23.926459+00:00",
+   "updated_at": "2027-01-01T23:30:23.926459+00:00",
+   "score": 1
+  },
+  {
+   "id": "603f9643fa50aaa1",
+   "title": "이효리·임영웅·김고은·변우석…정미년 빛낼 양띠 스타들",
+   "link": "https://www.yna.co.kr/view/AKR20270101043300005",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "방송"
+   ],
+   "articles": [
+    {
+     "title": "이효리·임영웅·김고은·변우석…정미년 빛낼 양띠 스타들",
+     "link": "https://www.yna.co.kr/view/AKR20270101043300005",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:01+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 장진리 김선우 기자 = '붉은 양의 해'인 2027년 정미년(丁未年)을 맞아 가요계와 방송계에서 세대를 아우르는 양띠 스타들이...",
+   "created_at": "2027-01-01T23:30:23.908277+00:00",
+   "updated_at": "2027-01-01T23:30:23.908277+00:00",
+   "score": 1
+  },
+  {
+   "id": "1029aa0fc5ed7332",
+   "title": "[금주의 관심인물] '예능도 제패' 김연경·'검찰총장 후보' 이정현",
+   "link": "https://www.yna.co.kr/view/AKR20270101046100505",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "방송"
+   ],
+   "articles": [
+    {
+     "title": "[금주의 관심인물] '예능도 제패' 김연경·'검찰총장 후보' 이정현",
+     "link": "https://www.yna.co.kr/view/AKR20270101046100505",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:01+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 고미혜 기자 = 여자 운동선수 출신으로는 최초로 지상파 방송사 연예대상을 거머쥔 '배구 황제' 김연경이 연말 시상식 시즌 독자...",
+   "created_at": "2027-01-01T23:30:23.890168+00:00",
+   "updated_at": "2027-01-01T23:30:23.890168+00:00",
+   "score": 1
+  },
+  {
+   "id": "db8622655bfab75a",
+   "title": "[청년발언대] 독일 교환학생, 합격 후에 할 일",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43aDlhR0tPQnVPM1g1dFR3U1ZFa0tHSUJoekNWekVCajFHUU5ia0o2bFkxVWlwZUNwdmZEUlFqdS0taXFqNVE1R1ptVHd3clU5NmVHWkg2WVVralNtUXFITkI5ZlAzYkU?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[청년발언대] 독일 교환학생, 합격 후에 할 일",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43aDlhR0tPQnVPM1g1dFR3U1ZFa0tHSUJoekNWekVCajFHUU5ia0o2bFkxVWlwZUNwdmZEUlFqdS0taXFqNVE1R1ptVHd3clU5NmVHWkg2WVVralNtUXFITkI5ZlAzYkU?oc=5",
+     "source": "청년일보",
+     "published": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[청년발언대] 독일 교환학생, 합격 후에 할 일",
+   "created_at": "2027-01-01T23:30:23.872153+00:00",
+   "updated_at": "2027-01-01T23:30:23.872153+00:00",
+   "score": 1
+  },
+  {
+   "id": "ee3a0483f914610e",
+   "title": "밈코인 발행 넘어 무기한선물 거래 플랫폼으로…28% 뛴 펌프닷펀[코인현미경]",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fMFY4X0U0NF9PWlpFVFhBOXJyazJEQzJZcEQtRDhXVUF3Um9Nak9kc3ZmOUZBVFJGWklnS0JqWDBUZ09iZ0RENnI4QmdxN0t1ZzJmS0hvLWtCdi1OQVpreTlXNHNxQQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "밈코인 발행 넘어 무기한선물 거래 플랫폼으로…28% 뛴 펌프닷펀[코인현미경]",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fMFY4X0U0NF9PWlpFVFhBOXJyazJEQzJZcEQtRDhXVUF3Um9Nak9kc3ZmOUZBVFJGWklnS0JqWDBUZ09iZ0RENnI4QmdxN0t1ZzJmS0hvLWtCdi1OQVpreTlXNHNxQQ?oc=5",
+     "source": "뉴스1",
+     "published": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "밈코인 발행 넘어 무기한선물 거래 플랫폼으로…28% 뛴 펌프닷펀[코인현미경]",
+   "created_at": "2027-01-01T23:30:23.854028+00:00",
+   "updated_at": "2027-01-01T23:30:23.854028+00:00",
+   "score": 1
+  },
+  {
+   "id": "fd52e20bcc4a6da3",
+   "title": "[사이언스영상] 역대급 속도로 발전한 AI, 2026년 총정리",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSZ1hpaE9xSVNOb0o4YUVsNGc1bjdvM3d6Vl80MXVhS1dzYjNrUjR0YU9zLW1RWk14NU5GallfNjAyb2VmRmFtakhwV0phc2pnRzRYdw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "[사이언스영상] 역대급 속도로 발전한 AI, 2026년 총정리",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSZ1hpaE9xSVNOb0o4YUVsNGc1bjdvM3d6Vl80MXVhS1dzYjNrUjR0YU9zLW1RWk14NU5GallfNjAyb2VmRmFtakhwV0phc2pnRzRYdw?oc=5",
+     "source": "DongA Science",
+     "published": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[사이언스영상] 역대급 속도로 발전한 AI, 2026년 총정리",
+   "created_at": "2027-01-01T23:30:23.835907+00:00",
+   "updated_at": "2027-01-01T23:30:23.835907+00:00",
+   "score": 1
+  },
+  {
+   "id": "497f1417957ad50e",
+   "title": "'AI 논문 검증' 확산에…과학계, \"후속 검증할 인간 과학자 부족\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85aXozeWtPblhMcEVNeXk2YlJKa0ZXbng5STZrRGJBczRUR0FSakJZeFp0Qjh3SjlOZXpwNGI1Q3dZWUhDNzVxdG93OUJSakFkYk8wUw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "'AI 논문 검증' 확산에…과학계, \"후속 검증할 인간 과학자 부족\"",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85aXozeWtPblhMcEVNeXk2YlJKa0ZXbng5STZrRGJBczRUR0FSakJZeFp0Qjh3SjlOZXpwNGI1Q3dZWUhDNzVxdG93OUJSakFkYk8wUw?oc=5",
+     "source": "DongA Science",
+     "published": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "'AI 논문 검증' 확산에…과학계, \"후속 검증할 인간 과학자 부족\"",
+   "created_at": "2027-01-01T23:30:23.817672+00:00",
+   "updated_at": "2027-01-01T23:30:23.817672+00:00",
+   "score": 1
+  },
+  {
+   "id": "ad333bed7e915425",
+   "title": "한국 최초 달 착륙선 개발 늦어지나…예타 조사 결론 새해로",
+   "link": "https://www.yna.co.kr/view/AKR20270101052300017",
+   "category": "사회_경제산업",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "한국 최초 달 착륙선 개발 늦어지나…예타 조사 결론 새해로",
+     "link": "https://www.yna.co.kr/view/AKR20270101052300017",
+     "source": "연합뉴스",
+     "published": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(서울=연합뉴스) 박건희 기자 = 한국 최초의 소형 달 착륙선 개발 사업이 수개월에 걸친 예비타당성 조사에서 결론을 내지 못하고 결국 해를 넘겼...",
+   "created_at": "2027-01-01T23:30:23.799327+00:00",
+   "updated_at": "2027-01-01T23:30:23.799327+00:00",
+   "score": 1
+  },
+  {
+   "id": "b1ebcdab86a9c60d",
+   "title": "[새인물] 정해숙 건보공단 대구경북본부장 취임 \"지역민 건강·의료환경 발전에 최선”",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ndmhwWUltUHhuWGhmRnRZdG45UmlLV2lsTFFBeFZtMUpLWC1IRzJnRE4yT1V1RnBPWkZFa21oT1lVbXZOcjRsejgtdGV2S2toTjFLZlY5Njg?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강"
+   ],
+   "articles": [
+    {
+     "title": "[새인물] 정해숙 건보공단 대구경북본부장 취임 \"지역민 건강·의료환경 발전에 최선”",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ndmhwWUltUHhuWGhmRnRZdG45UmlLV2lsTFFBeFZtMUpLWC1IRzJnRE4yT1V1RnBPWkZFa21oT1lVbXZOcjRsejgtdGV2S2toTjFLZlY5Njg?oc=5",
+     "source": "경북신문",
+     "published": "2027-01-01T22:59:35+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[새인물] 정해숙 건보공단 대구경북본부장 취임 \"지역민 건강·의료환경 발전에 최선”",
+   "created_at": "2027-01-01T23:30:23.781260+00:00",
+   "updated_at": "2027-01-01T23:30:23.781260+00:00",
+   "score": 1
+  },
+  {
+   "id": "51cbced5d634094e",
+   "title": "엔비디아, 유럽 AI 생태계에 20억 달러 추가 투자 추진…누적 100억 달러 규모",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VZlAwREkyNFI3ajlwYzQ3Q0RCNHlZcW9hMWw5V0x1TmJrampxSnRmZTlUX0ctVmtMTDVPaUw3SVVFeVdKXzVQTFpTV3BvTXJfVkNSbkRrX1RKbDBXZ21PY1k1YXFPXzQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "엔비디아, 유럽 AI 생태계에 20억 달러 추가 투자 추진…누적 100억 달러 규모",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VZlAwREkyNFI3ajlwYzQ3Q0RCNHlZcW9hMWw5V0x1TmJrampxSnRmZTlUX0ctVmtMTDVPaUw3SVVFeVdKXzVQTFpTV3BvTXJfVkNSbkRrX1RKbDBXZ21PY1k1YXFPXzQ?oc=5",
+     "source": "제민일보",
+     "published": "2027-01-01T22:55:24+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "엔비디아, 유럽 AI 생태계에 20억 달러 추가 투자 추진…누적 100억 달러 규모",
+   "created_at": "2027-01-01T23:30:23.762986+00:00",
+   "updated_at": "2027-01-01T23:30:23.762986+00:00",
+   "score": 1
+  },
+  {
+   "id": "0218ba7cf23a149e",
+   "title": "경기도의회사무처 부서장, 생성형 AI 업무 활용 직접 실습 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIY05ZWURaeC1scFg1WHF2XzI4RUgwelJYRWFFZU95TzhKRkNSc3J0N05qdVBOT3dtbGoyWnRadk5tejJibGE1LW9NSQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "경기도의회사무처 부서장, 생성형 AI 업무 활용 직접 실습 > 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIY05ZWURaeC1scFg1WHF2XzI4RUgwelJYRWFFZU95TzhKRkNSc3J0N05qdVBOT3dtbGoyWnRadk5tejJibGE1LW9NSQ?oc=5",
+     "source": "더코리아",
+     "published": "2027-01-01T22:53:59+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "경기도의회사무처 부서장, 생성형 AI 업무 활용 직접 실습 > 뉴스",
+   "created_at": "2027-01-01T23:30:23.744796+00:00",
+   "updated_at": "2027-01-01T23:30:23.744796+00:00",
+   "score": 1
+  },
+  {
+   "id": "a1a77f35f711b6ce",
+   "title": "[다음주 경제] 수출 호황에 외환보유액 4천500억달러 넘었나",
+   "link": "https://www.yna.co.kr/view/AKR20270102010400002",
+   "category": "사회_경제산업",
+   "keywords": [
+    "경제",
+    "수출"
+   ],
+   "articles": [
+    {
+     "title": "[다음주 경제] 수출 호황에 외환보유액 4천500억달러 넘었나",
+     "link": "https://www.yna.co.kr/view/AKR20270102010400002",
+     "source": "연합뉴스",
+     "published": "2027-01-01T22:49:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(세종=연합뉴스) 이대희 배영경 채새롬 기자 = 다음 주(1월 4∼10일)에는 한국의 외환보유액이 공개된다. 최근 해외 교역 성적표도 나온다.",
+   "created_at": "2027-01-01T23:30:23.725838+00:00",
+   "updated_at": "2027-01-01T23:30:23.725838+00:00",
+   "score": 2
+  },
+  {
+   "id": "e816c6bbd8661edc",
+   "title": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NbEUwWU5LTW5LYXVfcDJJWmNEbENuc3B4QnAxRC1yY1Rma3Bucjc1aFRvN2dfRGs1ZkhseW9DYUxjeTg0ZkVXNk9kR0lrZ04xWXVGNVBNYTRRVmRXVHhWdUt2U2I?oc=5",
+   "category": "사회_경제산업",
+   "keywords": [
+    "수출",
+    "기업"
+   ],
+   "articles": [
+    {
+     "title": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NbEUwWU5LTW5LYXVfcDJJWmNEbENuc3B4QnAxRC1yY1Rma3Bucjc1aFRvN2dfRGs1ZkhseW9DYUxjeTg0ZkVXNk9kR0lrZ04xWXVGNVBNYTRRVmRXVHhWdUt2U2I?oc=5",
+     "source": "디지털데일리",
+     "published": "2027-01-01T22:13:15+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아",
+   "created_at": "2027-01-01T23:30:23.707431+00:00",
+   "updated_at": "2027-01-01T23:30:23.707431+00:00",
+   "score": 2
+  },
+  {
+   "id": "8a009c1937fff795",
+   "title": "[세상에 이런 AI] 음성합성 모델인데 크기가 고작 254KB…‘사진 한장’보다 작네",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZThoQzV2eXotUlZrZGZraDR4LVlZcFNDV0tMUjJ3RFJLaVVtUTZ0Q2VFc2g5OWVCaG02eXlsU09BTEJFMzVfalJsWTE3dHFGdHJKNDR6YW1YTF8tOGpTal91cWI?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "[세상에 이런 AI] 음성합성 모델인데 크기가 고작 254KB…‘사진 한장’보다 작네",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZThoQzV2eXotUlZrZGZraDR4LVlZcFNDV0tMUjJ3RFJLaVVtUTZ0Q2VFc2g5OWVCaG02eXlsU09BTEJFMzVfalJsWTE3dHFGdHJKNDR6YW1YTF8tOGpTal91cWI?oc=5",
+     "source": "디지털데일리",
+     "published": "2027-01-01T21:58:30+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[세상에 이런 AI] 음성합성 모델인데 크기가 고작 254KB…‘사진 한장’보다 작네",
+   "created_at": "2027-01-01T23:30:23.689008+00:00",
+   "updated_at": "2027-01-01T23:30:23.689008+00:00",
+   "score": 1
+  },
+  {
+   "id": "420346152ffc7566",
+   "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
+   "link": "https://www.yna.co.kr/view/AKR20261224155600017",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "보안",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
+     "link": "https://www.yna.co.kr/view/AKR20261224155600017",
+     "source": "연합뉴스",
+     "published": "2026-12-31T22:13:02+00:00"
+    },
+    {
+     "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상①]",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MzNsa29fNTZtdlNpa21MN0tDcUdHMmE0V1VpRlJUSFhrMktBM21BTnJ4OUMtMGxGcGEtcE9HNFZlRWl3MjdrYWhDaTNKM3FHcjIzLWpSZUlkZzZubXFDT9IBeEFVX3lxTE9SLXpicnRGa2VJM05ncEIyS1BqaHByN2hyeWlPOGhSemlWSk1OdW9tMW1YcktXbjMtMjE5c3NtYU9IY0h1RG5pa1RlY1d1d29NQ09kWDZzaVV6U1pTMmFRTFJUZVVHeFpYMWhFMTFiU3lMSjZ1cnBkNA?oc=5",
+     "source": "뉴시스",
+     "published": "2027-01-01T21:00:00+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(서울=연합뉴스) 권하영 기자 = 인공지능(AI)을 통한 해킹 위협은 새해 들어 그 규모와 심각성 모두 한층 더 커질 것이라는 관측이 지배적이다...",
+   "created_at": "2026-12-31T22:52:23.543681+00:00",
+   "updated_at": "2027-01-01T23:30:23.680461+00:00",
+   "score": 4
   },
   {
    "id": "e3b6e61a0c155fd2",
@@ -358,13 +1048,63 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tYm9vSmlxWjhVWEJDeG12RG14NkQtNE1LdE5YVDI3N3ZfQURpd00wZmF0ZGtXWnFzaUdUX1dINDdfR2xLRzFXZUV6TTlWcnRCbFBJUWxfZG90X01uejRBZGNKam9QZ0E?oc=5",
      "source": "공감신문",
      "published": "2027-01-01T22:41:49+00:00"
+    },
+    {
+     "title": "LG CNS 해킹 여파 채용 지원자까지…LG AI연구원도 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50a1NCVXMya0k5ZFNOLTRKbkp0cWY4cDk1VVRlNGt3Wm0weHVxSXhjUVdhcklRanJiQXUxYk0yM2NjUnZwZkFhdTdEbWFEZk0?oc=5",
+     "source": "바이라인네트워크",
+     "published": "2027-01-01T13:51:34+00:00"
     }
    ],
-   "source_count": 42,
+   "source_count": 43,
    "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
    "created_at": "2026-12-30T22:26:16.078790+00:00",
-   "updated_at": "2027-01-01T22:51:17.507513+00:00",
+   "updated_at": "2027-01-01T23:30:23.678541+00:00",
    "score": 5
+  },
+  {
+   "id": "b939ae40ab76e548",
+   "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102011800065",
+   "category": "사회_생활문화",
+   "keywords": [
+    "문화"
+   ],
+   "articles": [
+    {
+     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+     "link": "https://www.yna.co.kr/view/AKR20270102011800065",
+     "source": "연합뉴스",
+     "published": "2027-01-01T22:43:48+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(인천=연합뉴스) 김상연 기자 = 2일 오전 1시 58분께 인천시 영종구 운서동 한 복합리조트 내 전시문화시설 1층에서 불이 났다.",
+   "created_at": "2027-01-01T22:51:17.526988+00:00",
+   "updated_at": "2027-01-01T22:51:17.526988+00:00",
+   "score": 1
+  },
+  {
+   "id": "19855660a7b0f43a",
+   "title": "여수시, 청년 면접정장 무료대여 ‘인기’… 올해 540명 이용 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9samprT2c3ZEZ1UFFhUXFwRmRkTElNRjNXb0hBckhsc1pkWXNBN3c4UXlKQ0ZaMFpZOWF3bHRQX2NScERs?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "여수시, 청년 면접정장 무료대여 ‘인기’… 올해 540명 이용 > 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9samprT2c3ZEZ1UFFhUXFwRmRkTElNRjNXb0hBckhsc1pkWXNBN3c4UXlKQ0ZaMFpZOWF3bHRQX2NScERs?oc=5",
+     "source": "더코리아",
+     "published": "2027-01-01T22:43:29+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "여수시, 청년 면접정장 무료대여 ‘인기’… 올해 540명 이용 > 뉴스",
+   "created_at": "2027-01-01T22:51:17.508107+00:00",
+   "updated_at": "2027-01-01T22:51:17.508107+00:00",
+   "score": 1
   },
   {
    "id": "116d25294ac9f897",
@@ -11965,52 +12705,6 @@
    "score": 1
   },
   {
-   "id": "f0dd35bfb70ee63f",
-   "title": "[2027 달라지는 것] 지방 취업·청년 혜택 늘린다…달라지는 제도 350건",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12QXpScVZ0RDVTbHlSTXpyV1BFcVpPMHFITUV1cnVweFNNTmoxMUlwVlBSaDVFSjdITlUxUDNTZjdNQkN6ajBxS3o0ZTNPeWRHMzN4SHZtd3haQXJj?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "[2027 달라지는 것] 지방 취업·청년 혜택 늘린다…달라지는 제도 350건",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12QXpScVZ0RDVTbHlSTXpyV1BFcVpPMHFITUV1cnVweFNNTmoxMUlwVlBSaDVFSjdITlUxUDNTZjdNQkN6ajBxS3o0ZTNPeWRHMzN4SHZtd3haQXJj?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T01:00:00+00:00"
-    },
-    {
-     "title": "[2027 달라지는 것] 지방 中企 취업 청년, 최대 10년 '소득세 90% 감면'",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4taU5qZngwb3Z3TElfVkNHT2F0UG1seU5RU0VsTWlGNDktb3NNLUdkSC1pSWFwaU93QkxHak5Tejd6V2lpY19mVkg1VTJqUS1xWWxGejNpekVrYV9w?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T01:00:00+00:00"
-    },
-    {
-     "title": "지방 취업 청년에 장려금 최대 1800만 원 지원 [새해부터 달라지는 제도]",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NS2Q2RnFMSnpXaEliOWhOdW8taGVwblRrNEV4VF9Ec19ZNGpRMlB1X1FGV2lpcFNwZnJQWS1Oc3lOMW83UWV6ZDFxMC1xUHI0dnJyUGhFMV9Pb1lXMV9BYktCVktOZThLOVdSclZPQmlJVEJJ?oc=5",
-     "source": "부산일보",
-     "published": "2026-12-31T08:00:01+00:00"
-    },
-    {
-     "title": "청년 50만명 AI 이용권, 결혼하면 100만원…새해 달라지는 혜택은 [서울 청년살이②]",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02WHAyeUp0TlhpajFIZkttRkppdTZKekZaN1RrWjk4NWlnNDFoMUxVRFNDUTJXbHF2WkJRcXF5NnpPbVZjSG4yRWl2aFlER3RjelVOVGVMMjV4TkxsT3VId0tJcw?oc=5",
-     "source": "쿠키뉴스",
-     "published": "2026-12-31T21:00:07+00:00"
-    },
-    {
-     "title": "청년 취업부터 결혼·노후까지…2027년 달라지는 민생제도",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40YnVfVGVyNEI1RUgyTGVOM3pXVU0xWXlhWkxDSlpJUkNZMWdPVTN1SWtOUHc5RExzYVJWazItTW9JSnFkV2JYcjhsS2xwVzYyV240SWtiZzFxM3pCZ2Q5Z1FmWEJTcWpOSUpScw?oc=5",
-     "source": "프리진경제",
-     "published": "2027-01-01T04:39:51+00:00"
-    }
-   ],
-   "source_count": 5,
-   "summary": "[2027 달라지는 것] 지방 취업·청년 혜택 늘린다…달라지는 제도 350건",
-   "created_at": "2026-12-31T01:19:18.335055+00:00",
-   "updated_at": "2027-01-01T05:15:52.526269+00:00",
-   "score": 4
-  },
-  {
    "id": "d6e6955735c2042d",
    "title": "장동혁 신년사 “우리 청년들 다시는 거리로 나설 일 없도록 하겠다”",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5SmJ4bDZFUEpxUjlWSjNMRnhPYzQ5dVROTjN1S3VBLVB2U1paSlNsNjdEX3ZSWHVKNld1VnBNaUI5YW9XWmZzMnREYTVjVVEycFZKTmFrSmQwblNfamVlVWRKZlNtM0U1QmJDY1RPbTA?oc=5",
@@ -14010,28 +14704,6 @@
    "summary": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
    "created_at": "2027-01-01T03:03:40.041684+00:00",
    "updated_at": "2027-01-01T03:03:40.041684+00:00",
-   "score": 1
-  },
-  {
-   "id": "fe3434bdd9c68076",
-   "title": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rNTBRRDhRTDVlNXRoTjRiZm1naEVOaEpDeFJSZTFNeVFVc3BHWk9oYkhxTW1SQmdEd1MydkJJUHc5dGhtOVJ1M0JlWGZDNF81Qzh3TE5hRkoyUGJ4Z3o3TXBvMGFLd0JJY0E?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI"
-   ],
-   "articles": [
-    {
-     "title": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rNTBRRDhRTDVlNXRoTjRiZm1naEVOaEpDeFJSZTFNeVFVc3BHWk9oYkhxTW1SQmdEd1MydkJJUHc5dGhtOVJ1M0JlWGZDNF81Qzh3TE5hRkoyUGJ4Z3o3TXBvMGFLd0JJY0E?oc=5",
-     "source": "AI타임스",
-     "published": "2027-01-01T01:41:51+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
-   "created_at": "2027-01-01T03:03:39.971481+00:00",
-   "updated_at": "2027-01-01T03:03:39.971481+00:00",
    "score": 1
   },
   {
@@ -18608,29 +19280,6 @@
    "summary": "(서울=연합뉴스) 장하나 장보인 기자 = 인공지능(AI) 도입이 기업의 선택이 아닌 생존과 경쟁력 확보를 위한 필수 과제로 자리 잡으면서 기업들...",
    "created_at": "2026-12-31T22:52:23.571513+00:00",
    "updated_at": "2026-12-31T22:52:23.571513+00:00",
-   "score": 2
-  },
-  {
-   "id": "420346152ffc7566",
-   "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
-   "link": "https://www.yna.co.kr/view/AKR20261224155600017",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
-     "link": "https://www.yna.co.kr/view/AKR20261224155600017",
-     "source": "연합뉴스",
-     "published": "2026-12-31T22:13:02+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(서울=연합뉴스) 권하영 기자 = 인공지능(AI)을 통한 해킹 위협은 새해 들어 그 규모와 심각성 모두 한층 더 커질 것이라는 관측이 지배적이다...",
-   "created_at": "2026-12-31T22:52:23.543681+00:00",
-   "updated_at": "2026-12-31T22:52:23.543681+00:00",
    "score": 2
   },
   {
@@ -41154,1467 +41803,6 @@
    "summary": "[지역 리포트] 무안군 ‘대학 진학 축하금’ 폐지...‘성년 축하금’ 도입",
    "created_at": "2026-12-30T23:56:22.218350+00:00",
    "updated_at": "2026-12-30T23:56:22.218350+00:00",
-   "score": 1
-  },
-  {
-   "id": "38bc79131a601c0f",
-   "title": "[체험] AI 플랫폼서 ‘CU’ 편의점 쇼핑… 피클까지 접점 확대 ‘속도’·사용성 고도화 ‘과제’",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZ0RIcTVmd09HclJURk4zaFlaVkVuTzZ1MmtiS3lqSm82clktbTdHNjhPY3puVVFPVExMY05KSXhlcW9RQV8wUHJYT29YTVRSZ1d2U2lLNm9seHEwTGFlWFBySzAwYzRXMnBveUdB?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "플랫폼"
-   ],
-   "articles": [
-    {
-     "title": "[체험] AI 플랫폼서 ‘CU’ 편의점 쇼핑… 피클까지 접점 확대 ‘속도’·사용성 고도화 ‘과제’",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZ0RIcTVmd09HclJURk4zaFlaVkVuTzZ1MmtiS3lqSm82clktbTdHNjhPY3puVVFPVExMY05KSXhlcW9RQV8wUHJYT29YTVRSZ1d2U2lLNm9seHEwTGFlWFBySzAwYzRXMnBveUdB?oc=5",
-     "source": "이코노미톡뉴스",
-     "published": "2026-12-30T22:57:01+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[체험] AI 플랫폼서 ‘CU’ 편의점 쇼핑… 피클까지 접점 확대 ‘속도’·사용성 고도화 ‘과제’",
-   "created_at": "2026-12-30T22:59:21.449835+00:00",
-   "updated_at": "2026-12-30T22:59:21.449835+00:00",
-   "score": 2
-  },
-  {
-   "id": "a2360e6e30758c7c",
-   "title": "우송대, '탄핵소추 규탄' 결의…대전·충남 6개大는 정족수 난항",
-   "link": "https://www.yna.co.kr/view/AKR20261230178500063",
-   "category": "사회_정책제도",
-   "keywords": [
-    "교육",
-    "국회"
-   ],
-   "articles": [
-    {
-     "title": "우송대, '탄핵소추 규탄' 결의…대전·충남 6개大는 정족수 난항",
-     "link": "https://www.yna.co.kr/view/AKR20261230178500063",
-     "source": "연합뉴스",
-     "published": "2026-12-30T12:30:44+00:00"
-    },
-    {
-     "title": "대구가톨릭대·전주대 등도 '탄핵소추 규탄' 결의…일부는 난항",
-     "link": "https://www.yna.co.kr/view/AKR20261231001300063",
-     "source": "연합뉴스",
-     "published": "2026-12-30T16:13:03+00:00"
-    },
-    {
-     "title": "부산교대 학생총회, 탄핵소추 규탄 결의…3개 대학 정족수 미달",
-     "link": "https://www.yna.co.kr/view/AKR20261231018100051",
-     "source": "연합뉴스",
-     "published": "2026-12-30T22:49:27+00:00"
-    }
-   ],
-   "source_count": 3,
-   "summary": "(대전=연합뉴스) 변선진 기자 = 우송대 학생들이 30일 학생총회를 열어 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다.",
-   "created_at": "2026-12-30T22:26:15.958245+00:00",
-   "updated_at": "2026-12-30T22:59:21.439814+00:00",
-   "score": 3
-  },
-  {
-   "id": "bc1ad3d5ea2938a4",
-   "title": "한국 스타트업 개발 로버, 내년 국내 최초 달 표면 주행 도전",
-   "link": "https://www.yna.co.kr/view/AKR20261231018200017",
-   "category": "사회_경제산업",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "한국 스타트업 개발 로버, 내년 국내 최초 달 표면 주행 도전",
-     "link": "https://www.yna.co.kr/view/AKR20261231018200017",
-     "source": "연합뉴스",
-     "published": "2026-12-30T22:44:27+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(서울=연합뉴스) 조승한 기자 = 국내 기술로 개발한 달 탐사 로버가 내년 처음으로 달 표면을 달린다.",
-   "created_at": "2026-12-30T22:59:21.428650+00:00",
-   "updated_at": "2026-12-30T22:59:21.428650+00:00",
-   "score": 1
-  },
-  {
-   "id": "b8d1b18d81bd9149",
-   "title": "용인서 횡단보도 건너던 40대, 신호위반 화물차에 치여 숨져",
-   "link": "https://www.yna.co.kr/view/AKR20261231014000061",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "용인서 횡단보도 건너던 40대, 신호위반 화물차에 치여 숨져",
-     "link": "https://www.yna.co.kr/view/AKR20261231014000061",
-     "source": "연합뉴스",
-     "published": "2026-12-30T22:36:07+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(용인=연합뉴스) 김솔 기자 = 경기 용인시에서 횡단보도를 건너던 40대가 신호를 위반한 화물차에 치여 숨지는 사고가 발생했다.",
-   "created_at": "2026-12-30T22:59:21.421670+00:00",
-   "updated_at": "2026-12-30T22:59:21.421670+00:00",
-   "score": 1
-  },
-  {
-   "id": "eeae24bec437ab97",
-   "title": "반포현대 재초환 부담금 1인당 2억1850만원",
-   "link": "https://www.donga.com/news/Society/article/all/20261230/135294539/2",
-   "category": "사회_정책제도",
-   "keywords": [
-    "시행",
-    "제도"
-   ],
-   "articles": [
-    {
-     "title": "반포현대 재초환 부담금 1인당 2억1850만원",
-     "link": "https://www.donga.com/news/Society/article/all/20261230/135294539/2",
-     "source": "동아일보",
-     "published": "2026-12-30T19:30:00+00:00"
-    },
-    {
-     "title": "'강남 1호' 반포현대 재초환 부담금 부과…1인당 2억1천850만원",
-     "link": "https://www.yna.co.kr/view/AKR20261231015700004",
-     "source": "연합뉴스",
-     "published": "2026-12-30T22:30:20+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "서울 서초구 반포현대(현 반포 센트레빌아스테리움) 재건축 조합에 약 175억 원의 재건축초과이익환수제(재초환) 부담금이 통지됐다. 2018년 재초환이 재시행된 이후 서울 강남권에서 부담금이 부과된 첫 사례다.",
-   "created_at": "2026-12-30T22:26:16.128035+00:00",
-   "updated_at": "2026-12-30T22:59:21.409146+00:00",
-   "score": 4
-  },
-  {
-   "id": "0317ad1ab1850d1f",
-   "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-   "link": "https://www.yna.co.kr/view/AKR20261231012800011",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-     "link": "https://www.yna.co.kr/view/AKR20261231012800011",
-     "source": "연합뉴스",
-     "published": "2026-12-30T22:30:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "■ 후속대응 계획 없이 일단 공습…트럼프의 '쿠바 진퇴양난'",
-   "created_at": "2026-12-30T22:59:21.402832+00:00",
-   "updated_at": "2026-12-30T22:59:21.402832+00:00",
-   "score": 1
-  },
-  {
-   "id": "ff5762ff9cfbd5b4",
-   "title": "'마운자로' 국내 매출 5천 억 훌쩍…건강보험 적용될까",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ha0pMNGk3c3lWSHNOOXJZbWc3elppUWxWM2FWNXp6alpwMU5EdU1GZi1CQ2dTRXN0RDJSc0V2ZlZWcHBBbEh2QkFTanlGak9ud1NoNDhXejZvUjBwc25zZjRsME1OV29tNlHSAWZBVV95cUxOMTBURU1OZHc4Sl9HaDZpcVJaRUVnWGktZWk1aURKSjRiVEVvTDlLdllQUHF5VHFwVjNUYlFHNTJsLUN5MHMzTmswcFp1VUZkMlJrRnVXWGtDYkhISU5UNnE3VlNmTnc?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "건강"
-   ],
-   "articles": [
-    {
-     "title": "'마운자로' 국내 매출 5천 억 훌쩍…건강보험 적용될까",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ha0pMNGk3c3lWSHNOOXJZbWc3elppUWxWM2FWNXp6alpwMU5EdU1GZi1CQ2dTRXN0RDJSc0V2ZlZWcHBBbEh2QkFTanlGak9ud1NoNDhXejZvUjBwc25zZjRsME1OV29tNlHSAWZBVV95cUxOMTBURU1OZHc4Sl9HaDZpcVJaRUVnWGktZWk1aURKSjRiVEVvTDlLdllQUHF5VHFwVjNUYlFHNTJsLUN5MHMzTmswcFp1VUZkMlJrRnVXWGtDYkhISU5UNnE3VlNmTnc?oc=5",
-     "source": "SBS 뉴스",
-     "published": "2026-12-30T22:26:33+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "'마운자로' 국내 매출 5천 억 훌쩍…건강보험 적용될까",
-   "created_at": "2026-12-30T22:59:21.397085+00:00",
-   "updated_at": "2026-12-30T22:59:21.397085+00:00",
-   "score": 1
-  },
-  {
-   "id": "d5ed4a94c71b2cdb",
-   "title": "[2027년 달라지는 금융제도] 서민금융 31조원 공급…청년 자산형성·금융소비자 보호 강화",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SQzFEdGFPMC1vYjVXZ0RiNnJHYlJsd3d0UVBqb2pOaDJua0hxRVVWa2QxN3htR2xUYlBMaXcwd3BCZ3NUd09yRkhUdDVYY3BtcW5RWUptZjNmQU9UdmFaZlYtUEJRUU1JQnVB?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "소비",
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "[2027년 달라지는 금융제도] 서민금융 31조원 공급…청년 자산형성·금융소비자 보호 강화",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SQzFEdGFPMC1vYjVXZ0RiNnJHYlJsd3d0UVBqb2pOaDJua0hxRVVWa2QxN3htR2xUYlBMaXcwd3BCZ3NUd09yRkhUdDVYY3BtcW5RWUptZjNmQU9UdmFaZlYtUEJRUU1JQnVB?oc=5",
-     "source": "라이센스뉴스",
-     "published": "2026-12-30T22:25:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[2027년 달라지는 금융제도] 서민금융 31조원 공급…청년 자산형성·금융소비자 보호 강화",
-   "created_at": "2026-12-30T22:59:21.391671+00:00",
-   "updated_at": "2026-12-30T22:59:21.391671+00:00",
-   "score": 2
-  },
-  {
-   "id": "c210290aa819ee6f",
-   "title": "청년층 주식·펀드 투자도 양극화…상·하위층 보유액 51배 차이",
-   "link": "https://www.yna.co.kr/view/AKR20261230165900002",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "청년층 주식·펀드 투자도 양극화…상·하위층 보유액 51배 차이",
-     "link": "https://www.yna.co.kr/view/AKR20261230165900002",
-     "source": "연합뉴스",
-     "published": "2026-12-30T21:03:00+00:00"
-    },
-    {
-     "title": "순자산 최상위 청년, 최하위보다 주식 보유액 51배…투자도 양극화",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wR3BWd3VrTy1SOTE1dGMtaHpRNVI2aVRielBSc3JxSWF1TnRwejFYS1c3WXdwcExnUktmTjd1OExUVTlhTmZ3N2FEOGJTVnZURmUyNTUyZ3nSAVhBVV95cUxPcEdwVnd1a08tUjkxNXRjLWh6UTVSNmlUYnpQUnNycUlhdU50cHoxWEtXN1l3cHBMZ1JLZk43dThMVFU5YU5mdzdhRDhiU1Z2VEZlMjU1Mmd5?oc=5",
-     "source": "SBS Biz",
-     "published": "2026-12-30T22:08:00+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "(세종=연합뉴스) 안채원 기자 = 청년층에서도 보유 자산 규모에 따른 주식·펀드 투자 격차가 뚜렷한 것으로 나타났다.",
-   "created_at": "2026-12-30T22:26:16.457172+00:00",
-   "updated_at": "2026-12-30T22:59:21.387417+00:00",
-   "score": 3
-  },
-  {
-   "id": "1da22ce00bff3b8f",
-   "title": "뉴욕증시, 3거래일 연속 하락…다우 5만선 붕괴",
-   "link": "https://www.donga.com/news/Inter/article/all/20261231/135296119/1",
-   "category": "사회_경제산업",
-   "keywords": [
-    "물가",
-    "금리",
-    "산업"
-   ],
-   "articles": [
-    {
-     "title": "뉴욕증시, 3거래일 연속 하락…다우 5만선 붕괴",
-     "link": "https://www.donga.com/news/Inter/article/all/20261231/135296119/1",
-     "source": "동아일보",
-     "published": "2026-12-30T21:55:18+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "미국 뉴욕증시의 3대 주요 지수가 3거래일 연속 하락 마감했다. 12월 연방공개시장위원회(FOMC) 의사록이 매파적으로 해석되면서 추가 금리 인상 우려가 커진 데다, 인공지능(AI)에 대한 불확실성과 기술주 약세가 맞물리며 투자심리를 짓눌렀다.30일(현지시간) 뉴욕증권거래소(NYSE)…",
-   "created_at": "2026-12-30T22:59:21.381488+00:00",
-   "updated_at": "2026-12-30T22:59:21.381488+00:00",
-   "score": 2
-  },
-  {
-   "id": "1bd7a4a4b16c8782",
-   "title": "청년들이 불러낸 ‘정당성 위기’…갈림길에 선 한국 민주주의 [릴레이 기고]",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYS1IxOHNheEdPWi1fVGNxZUpYb2RiektycFRZNGljRmQ0UldmVnQ4TF9UNEVNaXpqN09Cb3VGSzNqNzd5UEpyVTgxcGMwTE9DZm1Id3UwSExraUtrQ2ZuanFsRmpxUQ?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "청년들이 불러낸 ‘정당성 위기’…갈림길에 선 한국 민주주의 [릴레이 기고]",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYS1IxOHNheEdPWi1fVGNxZUpYb2RiektycFRZNGljRmQ0UldmVnQ4TF9UNEVNaXpqN09Cb3VGSzNqNzd5UEpyVTgxcGMwTE9DZm1Id3UwSExraUtrQ2ZuanFsRmpxUQ?oc=5",
-     "source": "한겨레",
-     "published": "2026-12-30T21:48:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "청년들이 불러낸 ‘정당성 위기’…갈림길에 선 한국 민주주의 [릴레이 기고]",
-   "created_at": "2026-12-30T22:59:21.375709+00:00",
-   "updated_at": "2026-12-30T22:59:21.375709+00:00",
-   "score": 1
-  },
-  {
-   "id": "b930ed4f9685b9d1",
-   "title": "[2026년 10대 뉴스⑩] ‘AI 가짜의사 소탕' 입법 결실로...걸리면 '혼쭐'",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDYlhWX2d4Ml9LSGZJSnd1eHhXT3BKaTlmOW9ZT25mUFJIcE0yYXFlLWdRaldLVnA1eWF0cE5YMFpaTHZ1dC04bVhYaVFCNWF6aE9CY3E0c212N3hqR0VWbXZqYU5qTmlKR1RRM0NnWV9Pdw?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI"
-   ],
-   "articles": [
-    {
-     "title": "[2026년 10대 뉴스⑩] ‘AI 가짜의사 소탕' 입법 결실로...걸리면 '혼쭐'",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDYlhWX2d4Ml9LSGZJSnd1eHhXT3BKaTlmOW9ZT25mUFJIcE0yYXFlLWdRaldLVnA1eWF0cE5YMFpaTHZ1dC04bVhYaVFCNWF6aE9CY3E0c212N3hqR0VWbXZqYU5qTmlKR1RRM0NnWV9Pdw?oc=5",
-     "source": "의협신문",
-     "published": "2026-12-30T21:00:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[2026년 10대 뉴스⑩] ‘AI 가짜의사 소탕' 입법 결실로...걸리면 '혼쭐'",
-   "created_at": "2026-12-30T22:59:21.369865+00:00",
-   "updated_at": "2026-12-30T22:59:21.369865+00:00",
-   "score": 1
-  },
-  {
-   "id": "583b04db36572835",
-   "title": "과학 연구 플랫폼 3곳 잇단 중단…스프링거 네이처 \"연구 기록 영향 증거 없다\"",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTTBHOUpYaUM1ZHlpNkwwb01ZMEtEZUZKNUxIRkpGdXVMU21GUGdyNlZfQmZ2STJGQU1VUWFPUExJd1FnOEpzaXpuSnpRa1BEMGpvV3lvd3V4ZmF6WVpOcE1sS0Y?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "플랫폼"
-   ],
-   "articles": [
-    {
-     "title": "과학 연구 플랫폼 3곳 잇단 중단…스프링거 네이처 \"연구 기록 영향 증거 없다\"",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTTBHOUpYaUM1ZHlpNkwwb01ZMEtEZUZKNUxIRkpGdXVMU21GUGdyNlZfQmZ2STJGQU1VUWFPUExJd1FnOEpzaXpuSnpRa1BEMGpvV3lvd3V4ZmF6WVpOcE1sS0Y?oc=5",
-     "source": "디지털데일리",
-     "published": "2026-12-30T20:27:35+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "과학 연구 플랫폼 3곳 잇단 중단…스프링거 네이처 \"연구 기록 영향 증거 없다\"",
-   "created_at": "2026-12-30T22:59:21.358695+00:00",
-   "updated_at": "2026-12-30T22:59:21.358695+00:00",
-   "score": 1
-  },
-  {
-   "id": "9795a1eedd039b22",
-   "title": "턱뼈에 가려 수술 어려운 목뼈…'이것' 활용해 치료 성공",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0N3lrU1pzMjk4UnVOcTltRl9EcnFUR2ZzZE9Wd2ZTeWp6X0VZcjlKU2JUMTA2WkdLeVNRRDNXeG1HWjJ1SDhDTkFnMXZBUzFPYTBCTGo3RG00OWx0T1NqRDRFRXJyaFAxM3ZJOA?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "턱뼈에 가려 수술 어려운 목뼈…'이것' 활용해 치료 성공",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0N3lrU1pzMjk4UnVOcTltRl9EcnFUR2ZzZE9Wd2ZTeWp6X0VZcjlKU2JUMTA2WkdLeVNRRDNXeG1HWjJ1SDhDTkFnMXZBUzFPYTBCTGo3RG00OWx0T1NqRDRFRXJyaFAxM3ZJOA?oc=5",
-     "source": "매경헬스",
-     "published": "2026-12-30T20:00:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "턱뼈에 가려 수술 어려운 목뼈…'이것' 활용해 치료 성공",
-   "created_at": "2026-12-30T22:59:21.353309+00:00",
-   "updated_at": "2026-12-30T22:59:21.353309+00:00",
-   "score": 1
-  },
-  {
-   "id": "c8f3b75c5495925d",
-   "title": "늦겨울, 처연하고도 강인한 그 꽃 -수선화",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFQ3Q3A2dWZXOFhkd0lCa0NRU1prLTBMMTFrNnRJaWRnYzV2aFFxYTVFcjY1N0FCZ0FxUUV5ekVKNklYeTd0czAyRVd2QVpsSV9ndXplUFh5RTBOcXgtLTNLZURzWXBsWnhVYkhBcmkybkpCQlhtRkFCU0x0RVBlUmlYZjRxQy1aeHFuMUEtX3pLRjJRSWpHOWpvV3FreWxXN1NSOXA3Ynk5bTBSZDVQRWhrby1lQklJNThYVjBtd3J5RlM0b2JmYw?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "늦겨울, 처연하고도 강인한 그 꽃 -수선화",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFQ3Q3A2dWZXOFhkd0lCa0NRU1prLTBMMTFrNnRJaWRnYzV2aFFxYTVFcjY1N0FCZ0FxUUV5ekVKNklYeTd0czAyRVd2QVpsSV9ndXplUFh5RTBOcXgtLTNLZURzWXBsWnhVYkhBcmkybkpCQlhtRkFCU0x0RVBlUmlYZjRxQy1aeHFuMUEtX3pLRjJRSWpHOWpvV3FreWxXN1NSOXA3Ynk5bTBSZDVQRWhrby1lQklJNThYVjBtd3J5RlM0b2JmYw?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T19:40:54+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "늦겨울, 처연하고도 강인한 그 꽃 -수선화",
-   "created_at": "2026-12-30T22:59:21.347473+00:00",
-   "updated_at": "2026-12-30T22:59:21.347473+00:00",
-   "score": 1
-  },
-  {
-   "id": "c62186bc12bc5ee4",
-   "title": "이 주의 한 컷",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDVRNVJGT2M2SUFNcTFyYlZTa2lROVgwRVliZzlUSkFYLW84ZTB4dXZmaS1YTC1RWHhYcEQyZm9IQU9SZDlocUlMZ0dsVjRkZGc5ZVB1OTNVVkVScDd2VGxWUEdwcTAteGxlRVdqTnpUd29lUllWenU1RjY4cG9hTmV4dkRHT0hBSm5zaEhIMWdkLXNVQlB2MnJ1Zjd4LWl1OEpDSmtsVWJBaTFWVklRZzN4aFNxaGV1Uk82YmdEdG1VWWZXMlF5bg?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "이 주의 한 컷",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDVRNVJGT2M2SUFNcTFyYlZTa2lROVgwRVliZzlUSkFYLW84ZTB4dXZmaS1YTC1RWHhYcEQyZm9IQU9SZDlocUlMZ0dsVjRkZGc5ZVB1OTNVVkVScDd2VGxWUEdwcTAteGxlRVdqTnpUd29lUllWenU1RjY4cG9hTmV4dkRHT0hBSm5zaEhIMWdkLXNVQlB2MnJ1Zjd4LWl1OEpDSmtsVWJBaTFWVklRZzN4aFNxaGV1Uk82YmdEdG1VWWZXMlF5bg?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T19:33:21+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "이 주의 한 컷",
-   "created_at": "2026-12-30T22:59:21.342247+00:00",
-   "updated_at": "2026-12-30T22:59:21.342247+00:00",
-   "score": 1
-  },
-  {
-   "id": "c1593f1315acfd85",
-   "title": "스도쿠",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTRfcGI0WTJPcUVvdHNqRUxHeDZQYjRGd3dlaWdEZlJuNTBqcy1DZ2xHUWVMM19zT3NOTEV1SjFyaEVMOGxONXhadzg3ZUdhcmRmNnNKb0s2QUQ5ZWZmQUpWWUw5MVp6VU5WNE5ZSTM2QzZ2dURMb0gxV2dXVkl4ZjVPME53T01maGZNbXl6c3F2VWtRMDdYbXRiSk05QVM0dnFFa3Uzc0RMdXR2dFZ6X3JfVnBUNzNLSk95czRIbG1rSVFpQ2hIQw?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "스도쿠",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTRfcGI0WTJPcUVvdHNqRUxHeDZQYjRGd3dlaWdEZlJuNTBqcy1DZ2xHUWVMM19zT3NOTEV1SjFyaEVMOGxONXhadzg3ZUdhcmRmNnNKb0s2QUQ5ZWZmQUpWWUw5MVp6VU5WNE5ZSTM2QzZ2dURMb0gxV2dXVkl4ZjVPME53T01maGZNbXl6c3F2VWtRMDdYbXRiSk05QVM0dnFFa3Uzc0RMdXR2dFZ6X3JfVnBUNzNLSk95czRIbG1rSVFpQ2hIQw?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T19:23:22+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "스도쿠",
-   "created_at": "2026-12-30T22:59:21.330136+00:00",
-   "updated_at": "2026-12-30T22:59:21.330136+00:00",
-   "score": 1
-  },
-  {
-   "id": "501f34e8b36b4782",
-   "title": "섬. 찬란한 섬광에 시름 모두 씻고 새롭게 서 보자",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamNPc2N2SU9xTm5aVjdGN2tTRTlOTTcwUWl5TFJtbjltSUYtQXR4dklvZ1AyNkllbVFYdVdLTVJDSnJnUzdCSXEtaWpFSExNRjVtTDkydjlJRDQ1eWJ1Rmg1SzY0bGFabWlEUHFnbG1aTkxWTFFfLURyMzFSbW9XcVJ1VG4yR1YzdlBHM2wxQUZjVDIwcW1zTWFpQjhvMHRVX3lhMEFRMl94SUxacFdKTGcyRTU5OEg4N0p1cGFTQnZnclRzWGp0eQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "섬. 찬란한 섬광에 시름 모두 씻고 새롭게 서 보자",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamNPc2N2SU9xTm5aVjdGN2tTRTlOTTcwUWl5TFJtbjltSUYtQXR4dklvZ1AyNkllbVFYdVdLTVJDSnJnUzdCSXEtaWpFSExNRjVtTDkydjlJRDQ1eWJ1Rmg1SzY0bGFabWlEUHFnbG1aTkxWTFFfLURyMzFSbW9XcVJ1VG4yR1YzdlBHM2wxQUZjVDIwcW1zTWFpQjhvMHRVX3lhMEFRMl94SUxacFdKTGcyRTU5OEg4N0p1cGFTQnZnclRzWGp0eQ?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T19:20:57+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "섬. 찬란한 섬광에 시름 모두 씻고 새롭게 서 보자",
-   "created_at": "2026-12-30T22:59:21.324971+00:00",
-   "updated_at": "2026-12-30T22:59:21.324971+00:00",
-   "score": 1
-  },
-  {
-   "id": "4ef373716a896c9d",
-   "title": "‘생산자’의",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMEdydHFFQ2FUZTEtN0w3TmJyTWlHOUtudDFDMzVYVVU3TGdCdkxsT1c3amgxNmhlYkhuRnRYY2tuZURTYW5oMzVXNkVocGNqdWFFcERSUjZkNFJhbHIwM2ZOMkJzUGJoQVktdGFnU1hMUWYyQ3RUd3NBUXN3Q0w2Yk1wTnkxckV5VVM1TDlGeWVLUG1ZRU1PTi1BUU1McDFjTmxLbzVJd0p6S2lsWXF6ek1yd09qUU15VWtUQkVQZlEzcDJSMlNZWWxBSi11eTVUZnM3ZWZCZHFVSzd5bFFwN2N5SWJYSlQwQ1RpVTZqdnVtaFAt?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "‘생산자’의",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMEdydHFFQ2FUZTEtN0w3TmJyTWlHOUtudDFDMzVYVVU3TGdCdkxsT1c3amgxNmhlYkhuRnRYY2tuZURTYW5oMzVXNkVocGNqdWFFcERSUjZkNFJhbHIwM2ZOMkJzUGJoQVktdGFnU1hMUWYyQ3RUd3NBUXN3Q0w2Yk1wTnkxckV5VVM1TDlGeWVLUG1ZRU1PTi1BUU1McDFjTmxLbzVJd0p6S2lsWXF6ek1yd09qUU15VWtUQkVQZlEzcDJSMlNZWWxBSi11eTVUZnM3ZWZCZHFVSzd5bFFwN2N5SWJYSlQwQ1RpVTZqdnVtaFAt?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T18:28:11+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "‘생산자’의",
-   "created_at": "2026-12-30T22:59:21.319702+00:00",
-   "updated_at": "2026-12-30T22:59:21.319702+00:00",
-   "score": 1
-  },
-  {
-   "id": "e3096371b12bec9b",
-   "title": "새로운 필진을 소개합니다.",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN1hhOHBfOW5UZnczYWFMTER4Yi0xVkVrMENxUXNNeUx1YUctX1RNN3pQMmhIdGl6Nnc3c09JaHlSNVUyQkFBM2J3SVkyVHVIT0d6YkttNl9sUnc0dnBseUExVzVKazc0M2hqVmt2dEJlWm1DWWVGTi1CSkJYOU56S2FzX1VHQW10cC1WQUJZZW1XYlRPVEVmRG40MkpnS1FUZE1DOFY2YXZRNmZJaXNoN1NnVnFIa2R4TUVzQnpfNTRUSVNONHBDTHNoZmZtZHdfdU43QWlsUFVjQUtLOVQyejh6WmxHdnd1YkNSUDFpRGFMcDQtTEh2TnBKUnBxeXNHNm9UQ3JHejlJY1k?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "새로운 필진을 소개합니다.",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN1hhOHBfOW5UZnczYWFMTER4Yi0xVkVrMENxUXNNeUx1YUctX1RNN3pQMmhIdGl6Nnc3c09JaHlSNVUyQkFBM2J3SVkyVHVIT0d6YkttNl9sUnc0dnBseUExVzVKazc0M2hqVmt2dEJlWm1DWWVGTi1CSkJYOU56S2FzX1VHQW10cC1WQUJZZW1XYlRPVEVmRG40MkpnS1FUZE1DOFY2YXZRNmZJaXNoN1NnVnFIa2R4TUVzQnpfNTRUSVNONHBDTHNoZmZtZHdfdU43QWlsUFVjQUtLOVQyejh6WmxHdnd1YkNSUDFpRGFMcDQtTEh2TnBKUnBxeXNHNm9UQ3JHejlJY1k?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T17:38:21+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "새로운 필진을 소개합니다.",
-   "created_at": "2026-12-30T22:59:21.314242+00:00",
-   "updated_at": "2026-12-30T22:59:21.314242+00:00",
-   "score": 1
-  },
-  {
-   "id": "2818f29b62a591b6",
-   "title": "5극3특, 3대 민생 프로젝트, K-유스개런티",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd01jVFlsOW1BZHZKbndHOF9RSENXbXpBUHBQY3o5eVZmQXVsRzVicTg1aG0zOXhwc1hmb3p1MEJIQUE4QllfMVBXWERhajdKQXh1SFk4OFFRT3VqM1FVVG9KbWNRMUR0bUFiLU41eHZfcF9CbUcyOVdFLXRtQndZeXkyVDNkdThKYWZ1N29STWxMTUE4cVhrUEs5UWN1aFZibEZWdjd2cHA5M3Y5d1loQS1MWE93SU9BY2ZqTTFSTE50Y1UzMnNsbHE0ZVBYcm5kUXhDNVAxVlE4Wl9IQ0hlWkdyem1haXBCN2J2eWF5TlMwLXY2STVwcEpMNzFvVUNYLWNIMWZIY3pSZw?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "5극3특, 3대 민생 프로젝트, K-유스개런티",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd01jVFlsOW1BZHZKbndHOF9RSENXbXpBUHBQY3o5eVZmQXVsRzVicTg1aG0zOXhwc1hmb3p1MEJIQUE4QllfMVBXWERhajdKQXh1SFk4OFFRT3VqM1FVVG9KbWNRMUR0bUFiLU41eHZfcF9CbUcyOVdFLXRtQndZeXkyVDNkdThKYWZ1N29STWxMTUE4cVhrUEs5UWN1aFZibEZWdjd2cHA5M3Y5d1loQS1MWE93SU9BY2ZqTTFSTE50Y1UzMnNsbHE0ZVBYcm5kUXhDNVAxVlE4Wl9IQ0hlWkdyem1haXBCN2J2eWF5TlMwLXY2STVwcEpMNzFvVUNYLWNIMWZIY3pSZw?oc=5",
-     "source": "K-공감",
-     "published": "2026-12-30T17:26:53+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "5극3특, 3대 민생 프로젝트, K-유스개런티",
-   "created_at": "2026-12-30T22:59:21.308999+00:00",
-   "updated_at": "2026-12-30T22:59:21.308999+00:00",
-   "score": 1
-  },
-  {
-   "id": "9d4969b876e57dbf",
-   "title": "3개월전망[26년 12월_27년 2월] 올겨울 평년보다 기온 높고, 강수량 많겠으나 기온 변동 클 가능성",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFJ6SmlKR3VONmduOUdYNEduU3JDX2pETTJ5LWFLaHp5bnBXLXZMSmZCRUY2RUVENDIxb0Jyam1KTUhnMzhxYlpBTWM4ZExvXzNwZU5RUmVqbi1mcExWT3FQT3hyTzBtWEFBbTd1d0JvODVBb1V3WkJFVXU0Ynhvekl5V3N6R1VfNTVaamFnOWFwR2dpWXptLUNqYndxbHpYM1Y5eGVqX05WXzVYTjdzUkZNVzBSTG9hdV81WHNOaVRnNWtWWXIyZFpJaW10ZEdwV2lwTGJQMkFuUGdBdzE3WW1YR01KbGRValRJ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "3개월전망[26년 12월_27년 2월] 올겨울 평년보다 기온 높고, 강수량 많겠으나 기온 변동 클 가능성",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFJ6SmlKR3VONmduOUdYNEduU3JDX2pETTJ5LWFLaHp5bnBXLXZMSmZCRUY2RUVENDIxb0Jyam1KTUhnMzhxYlpBTWM4ZExvXzNwZU5RUmVqbi1mcExWT3FQT3hyTzBtWEFBbTd1d0JvODVBb1V3WkJFVXU0Ynhvekl5V3N6R1VfNTVaamFnOWFwR2dpWXptLUNqYndxbHpYM1Y5eGVqX05WXzVYTjdzUkZNVzBSTG9hdV81WHNOaVRnNWtWWXIyZFpJaW10ZEdwV2lwTGJQMkFuUGdBdzE3WW1YR01KbGRValRJ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T13:39:22+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "3개월전망[26년 12월_27년 2월] 올겨울 평년보다 기온 높고, 강수량 많겠으나 기온 변동 클 가능성",
-   "created_at": "2026-12-30T22:59:21.303490+00:00",
-   "updated_at": "2026-12-30T22:59:21.303490+00:00",
-   "score": 1
-  },
-  {
-   "id": "845cf3231f22762e",
-   "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN0NULXB0SFAwMTg5MlAtNndnS3Y1LTVYMGNUYmVQMDNSTlNLRDhZRGFkaVNVdFNsWExyV3VPcjRGQWE2RjlScGdmVTNzWGRzdjdpc3I0ZkRrZ09yYzVQdDAxbkp3RzNzOVFaNDIxOUxaSTRjbkV0Q3RFQk0zMHI4ZHJySml3YkZlX0xB?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN0NULXB0SFAwMTg5MlAtNndnS3Y1LTVYMGNUYmVQMDNSTlNLRDhZRGFkaVNVdFNsWExyV3VPcjRGQWE2RjlScGdmVTNzWGRzdjdpc3I0ZkRrZ09yYzVQdDAxbkp3RzNzOVFaNDIxOUxaSTRjbkV0Q3RFQk0zMHI4ZHJySml3YkZlX0xB?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T12:12:45+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
-   "created_at": "2026-12-30T22:59:21.297882+00:00",
-   "updated_at": "2026-12-30T22:59:21.297882+00:00",
-   "score": 1
-  },
-  {
-   "id": "e9ad9edf202adcf8",
-   "title": "청년 노동자의 장시간·공짜 노동 근절을 위한 장시간 노동 기획감독 실시",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnB3ODJRUVNGbmliRF82cFRnT3JlTmVQd2lzNTEwOGpPbjBPczFiOUFKREpVeXg0QkZnVGU1OTNraHVYVVItRXJHbmJJQVM4X1ppQ3B1SjJXUjhHVEJWZ1ctYnYxUklDMFJBaHVlNmlrLXNjQ0p0T1czcGpja2ZoV1NFS1NkUzVQS05FZ2hOMmhfdmZnQ2EyNXVHQkZNNHVLeU5vWjN1ZDZPdGFUazhaZXhKWTNFVS1KMW5lWWdtYmtsVWJBU3lEa0FNZDNSUQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "노동"
-   ],
-   "articles": [
-    {
-     "title": "청년 노동자의 장시간·공짜 노동 근절을 위한 장시간 노동 기획감독 실시",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnB3ODJRUVNGbmliRF82cFRnT3JlTmVQd2lzNTEwOGpPbjBPczFiOUFKREpVeXg0QkZnVGU1OTNraHVYVVItRXJHbmJJQVM4X1ppQ3B1SjJXUjhHVEJWZ1ctYnYxUklDMFJBaHVlNmlrLXNjQ0p0T1czcGpja2ZoV1NFS1NkUzVQS05FZ2hOMmhfdmZnQ2EyNXVHQkZNNHVLeU5vWjN1ZDZPdGFUazhaZXhKWTNFVS1KMW5lWWdtYmtsVWJBU3lEa0FNZDNSUQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T12:10:26+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "청년 노동자의 장시간·공짜 노동 근절을 위한 장시간 노동 기획감독 실시",
-   "created_at": "2026-12-30T22:59:21.292619+00:00",
-   "updated_at": "2026-12-30T22:59:21.292619+00:00",
-   "score": 1
-  },
-  {
-   "id": "44fd169806b3b3d1",
-   "title": "새해 무치악 임플란트 건보 적용, 수가 인상률 2.6%",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FdnlLcTZHRG9vMnBIdXFnTGMzZnFnRE94eEZWTHgzWWViUU1UMERsSEpvOFJFSTRWZjlNQk5LLTliZGVRLTRkQXJsSV9oSmFiMHZmNEctcC1idnVLcmFhUl9fNXVGYzVq?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "새해 무치악 임플란트 건보 적용, 수가 인상률 2.6%",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FdnlLcTZHRG9vMnBIdXFnTGMzZnFnRE94eEZWTHgzWWViUU1UMERsSEpvOFJFSTRWZjlNQk5LLTliZGVRLTRkQXJsSV9oSmFiMHZmNEctcC1idnVLcmFhUl9fNXVGYzVq?oc=5",
-     "source": "치의신보",
-     "published": "2026-12-30T11:45:27+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "새해 무치악 임플란트 건보 적용, 수가 인상률 2.6%",
-   "created_at": "2026-12-30T22:59:21.287360+00:00",
-   "updated_at": "2026-12-30T22:59:21.287360+00:00",
-   "score": 1
-  },
-  {
-   "id": "91ccb456d1700cf3",
-   "title": "시세 90%에 최대 8년 거주…'든든전세주택' 900가구 입주자 모집",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuV2JPbnRDaVl0Q1RlVGhvZ3ZNQ0t3R2thZGFkR1Zoc2NSNEtUUGZSNTRpeWt3SUJycXRSbWIzRm1Ec1l3SmM4T295Wk1uUHFYWUZaLVVaTkcwUTJVclpvTl9SWEhJZzk1cVV4aw?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "시세 90%에 최대 8년 거주…'든든전세주택' 900가구 입주자 모집",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuV2JPbnRDaVl0Q1RlVGhvZ3ZNQ0t3R2thZGFkR1Zoc2NSNEtUUGZSNTRpeWt3SUJycXRSbWIzRm1Ec1l3SmM4T295Wk1uUHFYWUZaLVVaTkcwUTJVclpvTl9SWEhJZzk1cVV4aw?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T11:41:17+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "시세 90%에 최대 8년 거주…'든든전세주택' 900가구 입주자 모집",
-   "created_at": "2026-12-30T22:59:21.281897+00:00",
-   "updated_at": "2026-12-30T22:59:21.281897+00:00",
-   "score": 1
-  },
-  {
-   "id": "fc4ebdba24eb775d",
-   "title": "네이버-두나무 기업결합 건 심사 결과 발표",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FaHR6enlBdWZ5ck9hODhsNDBwVWJPV3M4N2V5WjU4bXFxVW1kM1BTVTZxTzJuU2hYRU5YbGtwekZRSkI2WW03VHRlQTdxRm5iSWVGV3hraGloQmVldkg1cFBFcnlJaXJYLVVCWTFIREdYSnBYOXpJ?oc=5",
-   "category": "사회_경제산업",
-   "keywords": [
-    "기업"
-   ],
-   "articles": [
-    {
-     "title": "네이버-두나무 기업결합 건 심사 결과 발표",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FaHR6enlBdWZ5ck9hODhsNDBwVWJPV3M4N2V5WjU4bXFxVW1kM1BTVTZxTzJuU2hYRU5YbGtwekZRSkI2WW03VHRlQTdxRm5iSWVGV3hraGloQmVldkg1cFBFcnlJaXJYLVVCWTFIREdYSnBYOXpJ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T10:15:28+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "네이버-두나무 기업결합 건 심사 결과 발표",
-   "created_at": "2026-12-30T22:59:21.276361+00:00",
-   "updated_at": "2026-12-30T22:59:21.276361+00:00",
-   "score": 1
-  },
-  {
-   "id": "c2f27901f6b29384",
-   "title": "한-UAE 외교장관 통화(12.30.) 결과",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVFsdVF1REo0d3lCNE5HWmFEcUdOM1Z3aHFoamY0eXhSNHlSLUlxeGJiU3FocUxWMDdWSFNEQk1CSV9yaGRaRjFua2kzNTVGN2hhOGZ4U2VZWThZSHJDb3hmVjVWc1p0cnRSekJtazIwbE5aYmtCWnpZd1piTjlPN3g1cnVNdUx0U213?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "한-UAE 외교장관 통화(12.30.) 결과",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVFsdVF1REo0d3lCNE5HWmFEcUdOM1Z3aHFoamY0eXhSNHlSLUlxeGJiU3FocUxWMDdWSFNEQk1CSV9yaGRaRjFua2kzNTVGN2hhOGZ4U2VZWThZSHJDb3hmVjVWc1p0cnRSekJtazIwbE5aYmtCWnpZd1piTjlPN3g1cnVNdUx0U213?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T10:13:01+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "한-UAE 외교장관 통화(12.30.) 결과",
-   "created_at": "2026-12-30T22:59:21.271005+00:00",
-   "updated_at": "2026-12-30T22:59:21.271005+00:00",
-   "score": 1
-  },
-  {
-   "id": "dff6b77384d857eb",
-   "title": "정부, 내년 GPU 3만 3000장 배분…산·학·연·정부 AI 사업 지원",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzk3WjBnRTVJcjJiME45bEtUS29LNV9ZcHF3b2h4NGtSamZpOExaMXdudkY5OGZNd0xGZkRWN1hYRTVmemg4am8wZ3FUVDJVc0NJTHZxYW83dDhSbmI0RjljVDJGcFRkQmRuZUd2Rl9Cb1JVcTNLcHM5Tkl3d3hJUFlXWFZGWGNkaVE?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI"
-   ],
-   "articles": [
-    {
-     "title": "정부, 내년 GPU 3만 3000장 배분…산·학·연·정부 AI 사업 지원",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzk3WjBnRTVJcjJiME45bEtUS29LNV9ZcHF3b2h4NGtSamZpOExaMXdudkY5OGZNd0xGZkRWN1hYRTVmemg4am8wZ3FUVDJVc0NJTHZxYW83dDhSbmI0RjljVDJGcFRkQmRuZUd2Rl9Cb1JVcTNLcHM5Tkl3d3hJUFlXWFZGWGNkaVE?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T09:27:31+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "정부, 내년 GPU 3만 3000장 배분…산·학·연·정부 AI 사업 지원",
-   "created_at": "2026-12-30T22:59:21.265579+00:00",
-   "updated_at": "2026-12-30T22:59:21.265579+00:00",
-   "score": 1
-  },
-  {
-   "id": "e2b12355d2b0f26c",
-   "title": "새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0tPVEpYREkxZ1RFM2dDYTV5UFFpRFBuSGVpTHo0UGZoZ3hsclBOd1A0VlU0LUFnRGxOUThoQU5JOGtka1h0ZzVGTEN6aVFicTBXTnJES0hpQmVCNy1rdWNIbTBVSHFqcS1kUTZOU2hVaDY5Ymx5bjQ5UFplWHF6b2o3S0VHMi1xX1E?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0tPVEpYREkxZ1RFM2dDYTV5UFFpRFBuSGVpTHo0UGZoZ3hsclBOd1A0VlU0LUFnRGxOUThoQU5JOGtka1h0ZzVGTEN6aVFicTBXTnJES0hpQmVCNy1rdWNIbTBVSHFqcS1kUTZOU2hVaDY5Ymx5bjQ5UFplWHF6b2o3S0VHMi1xX1E?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T09:26:29+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터",
-   "created_at": "2026-12-30T22:59:21.255175+00:00",
-   "updated_at": "2026-12-30T22:59:21.255175+00:00",
-   "score": 1
-  },
-  {
-   "id": "f64392cc9b1b068d",
-   "title": "방미통위, 연계정보 안전조치 위반 티빙에 과태료 1천125만원",
-   "link": "https://www.yna.co.kr/view/AKR20261230130800017",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "미디어",
-    "방송",
-    "안전",
-    "통신"
-   ],
-   "articles": [
-    {
-     "title": "방미통위, 연계정보 안전조치 위반 티빙에 과태료 1천125만원",
-     "link": "https://www.yna.co.kr/view/AKR20261230130800017",
-     "source": "연합뉴스",
-     "published": "2026-12-30T09:24:09+00:00"
-    },
-    {
-     "title": "'연계정보 안전조치 의무 위반' ㈜티빙에 과태료 부과",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcDE4bnFkWTBQTmNkeGR6SWVYb01oUktZVzVBVHR1ZXp1eVVJbWphanAxSXBmSXdxX05hUHRLQ05EMnpkaHNCcUFkWC1hOHZqRjFPblNNanNBRmxTU0Z0UHp3aHlGMXJ5eTFydm5uN0N0NWRHV3VWUmg5RXdNcEhxd2E4cnNDZEdJMkpv?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T09:21:00+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "(서울=연합뉴스) 유현민 기자 = 방송미디어통신위원회가 연계정보 안전조치 의무를 위반한 온라인동영상서비스(OTT) 티빙에 과태료 1천125만원을...",
-   "created_at": "2026-12-30T22:26:15.875163+00:00",
-   "updated_at": "2026-12-30T22:59:21.253057+00:00",
-   "score": 4
-  },
-  {
-   "id": "3ed04dba2e6e933c",
-   "title": "디엘 앰버호 충돌 기름유출사고 보도에 다음과 같이 설명드립니다.",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSM0dZUThCWWREWlZ5YkRLdHMxWjZlbmJSZ1RTcEtETXNfUmpzU0Z6a1lFZkl1cnFzbkFkOVN3RnQxTlh6T2ZyUV9qRjMxeEdyME16dzM0TTMxNlZramJpNGQ3TGZxazAyS19PLS1fWQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "디엘 앰버호 충돌 기름유출사고 보도에 다음과 같이 설명드립니다.",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSM0dZUThCWWREWlZ5YkRLdHMxWjZlbmJSZ1RTcEtETXNfUmpzU0Z6a1lFZkl1cnFzbkFkOVN3RnQxTlh6T2ZyUV9qRjMxeEdyME16dzM0TTMxNlZramJpNGQ3TGZxazAyS19PLS1fWQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T08:51:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "디엘 앰버호 충돌 기름유출사고 보도에 다음과 같이 설명드립니다.",
-   "created_at": "2026-12-30T22:59:21.242416+00:00",
-   "updated_at": "2026-12-30T22:59:21.242416+00:00",
-   "score": 1
-  },
-  {
-   "id": "799a7cd9413ba4e7",
-   "title": "관세청, 해외직구 건강식품 139개 안전성 분석… 95개 제품에서 유해성분 검출",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWl4c2NRdk9XdC1qbEZRdjk1ZG9zR21VNFMwWUNhLUQtekNsU3llSDNVNHp0Q3BKVzhmVEhaQTJSWFdXTHRCaF9vTVJrNGswb2lpaGVvMHVFX2JiWTZsa2dpcmNVUHlpMElCWnJwS3daWXBmMkRXVllrOWtIMk0zLWNhalYySy14N3A0?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "건강",
-    "안전"
-   ],
-   "articles": [
-    {
-     "title": "관세청, 해외직구 건강식품 139개 안전성 분석… 95개 제품에서 유해성분 검출",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWl4c2NRdk9XdC1qbEZRdjk1ZG9zR21VNFMwWUNhLUQtekNsU3llSDNVNHp0Q3BKVzhmVEhaQTJSWFdXTHRCaF9vTVJrNGswb2lpaGVvMHVFX2JiWTZsa2dpcmNVUHlpMElCWnJwS3daWXBmMkRXVllrOWtIMk0zLWNhalYySy14N3A0?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T08:47:38+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "관세청, 해외직구 건강식품 139개 안전성 분석… 95개 제품에서 유해성분 검출",
-   "created_at": "2026-12-30T22:59:21.237145+00:00",
-   "updated_at": "2026-12-30T22:59:21.237145+00:00",
-   "score": 2
-  },
-  {
-   "id": "8ea59ad3fdf3176b",
-   "title": "긴급 시장상황점검회의 개최",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWpQTmxXTEJ5TV9LSFZkUG0xLWh3WnNzbVVNNEk1REtLV0ZOVVhVUEl0aXFvaXJwS0NiTmNlUC1oYVJreG9FbFRrSEwyNDZIemVmQURTVTkzYTFseXFZWmN0bDNxNWozVk5OemxGemZWbEx4cGxFUWZBT3VwVVlKLXBlcWFXdlQyVU0zNmlWZXEzN3lFMFZiMEpJdGo5b29uMXI3WkVfSQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "긴급 시장상황점검회의 개최",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWpQTmxXTEJ5TV9LSFZkUG0xLWh3WnNzbVVNNEk1REtLV0ZOVVhVUEl0aXFvaXJwS0NiTmNlUC1oYVJreG9FbFRrSEwyNDZIemVmQURTVTkzYTFseXFZWmN0bDNxNWozVk5OemxGemZWbEx4cGxFUWZBT3VwVVlKLXBlcWFXdlQyVU0zNmlWZXEzN3lFMFZiMEpJdGo5b29uMXI3WkVfSQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T08:12:54+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "긴급 시장상황점검회의 개최",
-   "created_at": "2026-12-30T22:59:21.231837+00:00",
-   "updated_at": "2026-12-30T22:59:21.231837+00:00",
-   "score": 1
-  },
-  {
-   "id": "a257f24963f49eb7",
-   "title": "'26년도 제2회 건축사 자격시험 합격예정자 발표",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTdqS0EyN01URGVaZEx4MXF0azhfdkpoYm04d25EQWJfM1U2R19QLXVaallkWWVjRWdlQzkxVkhJLUo0M3gzTDhia3czTnNfU1hHOFZWcjBKcTlZTmZuQ1RtbmZlSTRuaW1USDItVWdkTXpBX1ZRa3EtSHQ2eUhVT1UxV25FZEJrUmdpbU15SHJIYXJ6aGh3dER2ZExnWE5IM1QtbHl2bw?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "'26년도 제2회 건축사 자격시험 합격예정자 발표",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTdqS0EyN01URGVaZEx4MXF0azhfdkpoYm04d25EQWJfM1U2R19QLXVaallkWWVjRWdlQzkxVkhJLUo0M3gzTDhia3czTnNfU1hHOFZWcjBKcTlZTmZuQ1RtbmZlSTRuaW1USDItVWdkTXpBX1ZRa3EtSHQ2eUhVT1UxV25FZEJrUmdpbU15SHJIYXJ6aGh3dER2ZExnWE5IM1QtbHl2bw?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:55:53+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "'26년도 제2회 건축사 자격시험 합격예정자 발표",
-   "created_at": "2026-12-30T22:59:21.226443+00:00",
-   "updated_at": "2026-12-30T22:59:21.226443+00:00",
-   "score": 1
-  },
-  {
-   "id": "deb983007e9c0a39",
-   "title": "(보도설명) 정부는 기술혁신과 가격경쟁이 가능하도록 다양한 계약방식을 운용하고 있습니다.",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZdm9IRmxMeHk2b2dWOGlUVmpVeFF5NzJKdUN5Mm9sdXAwN3VVTl9vX1hQZUNEN00zaVFFbTdpNDFwcmJFTjVMZTVac0wybk1VVlNEOVNnVDIzWHlmVEtxM0lDY1gyUFA2cjNKdGJrQQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "(보도설명) 정부는 기술혁신과 가격경쟁이 가능하도록 다양한 계약방식을 운용하고 있습니다.",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZdm9IRmxMeHk2b2dWOGlUVmpVeFF5NzJKdUN5Mm9sdXAwN3VVTl9vX1hQZUNEN00zaVFFbTdpNDFwcmJFTjVMZTVac0wybk1VVlNEOVNnVDIzWHlmVEtxM0lDY1gyUFA2cjNKdGJrQQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:52:07+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(보도설명) 정부는 기술혁신과 가격경쟁이 가능하도록 다양한 계약방식을 운용하고 있습니다.",
-   "created_at": "2026-12-30T22:59:21.221277+00:00",
-   "updated_at": "2026-12-30T22:59:21.221277+00:00",
-   "score": 1
-  },
-  {
-   "id": "750f3c937320103e",
-   "title": "어려운 내수 여건에도 「코리아 그랜드 페스티벌」로 소비 활성화 온기 확산",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazdPM01CdFJ0WEhrOWFlWkhMWXJCMmk0T2EwZTZRclRUTHh6c0VrcjJ0aVRNUk9lUzQtY0hsUFNYMXdZQ0VkUTVMTnk0M0J3LVBSanVmbEpuVjIzaVU0NWNQUlVlWktwU0NiUmlGUWM3am8tOGl2VXRsb1BiNHN4NGJ6M2hPWnBhN3hFd1g3MEwzeVRRLTFob3o5V1g5WkloMWJaUFBPaw?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "소비"
-   ],
-   "articles": [
-    {
-     "title": "어려운 내수 여건에도 「코리아 그랜드 페스티벌」로 소비 활성화 온기 확산",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazdPM01CdFJ0WEhrOWFlWkhMWXJCMmk0T2EwZTZRclRUTHh6c0VrcjJ0aVRNUk9lUzQtY0hsUFNYMXdZQ0VkUTVMTnk0M0J3LVBSanVmbEpuVjIzaVU0NWNQUlVlWktwU0NiUmlGUWM3am8tOGl2VXRsb1BiNHN4NGJ6M2hPWnBhN3hFd1g3MEwzeVRRLTFob3o5V1g5WkloMWJaUFBPaw?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:43:45+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "어려운 내수 여건에도 「코리아 그랜드 페스티벌」로 소비 활성화 온기 확산",
-   "created_at": "2026-12-30T22:59:21.216030+00:00",
-   "updated_at": "2026-12-30T22:59:21.216030+00:00",
-   "score": 1
-  },
-  {
-   "id": "0483b4aa8db65d92",
-   "title": "사회복지시설 종사자 2027년 처우개선",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPaG5URlJMeFB5N0toQWNtRWNUWDNvVEVSaUNMcVp6N2hzbENMdlN1eGRoRTdJOUhscWQ4cnJFSW5XbkE1ck9XWnozMzM2OUdvb09oOW8xVFlvVVZkQU9qMU4zWC1IVzBnSE5FSmRB?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "복지"
-   ],
-   "articles": [
-    {
-     "title": "사회복지시설 종사자 2027년 처우개선",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPaG5URlJMeFB5N0toQWNtRWNUWDNvVEVSaUNMcVp6N2hzbENMdlN1eGRoRTdJOUhscWQ4cnJFSW5XbkE1ck9XWnozMzM2OUdvb09oOW8xVFlvVVZkQU9qMU4zWC1IVzBnSE5FSmRB?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:39:19+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "사회복지시설 종사자 2027년 처우개선",
-   "created_at": "2026-12-30T22:59:21.210658+00:00",
-   "updated_at": "2026-12-30T22:59:21.210658+00:00",
-   "score": 1
-  },
-  {
-   "id": "4443772b64bb2bd2",
-   "title": "조선산업 현장전문인력 양성",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVnMwVGJUbU1RNVh5dWUwYWpNUC1jeHZXZGtUOWw0R3I3Q0RHYVVuV3BPc0hCNGhZcUFIRlBqMF9Ba2V2dEd0SGZBVTE4eHFDRG5TVHpLUldhNnZPTVNzeXlaS3o5TDR1TG9FVU13?oc=5",
-   "category": "사회_경제산업",
-   "keywords": [
-    "산업"
-   ],
-   "articles": [
-    {
-     "title": "조선산업 현장전문인력 양성",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVnMwVGJUbU1RNVh5dWUwYWpNUC1jeHZXZGtUOWw0R3I3Q0RHYVVuV3BPc0hCNGhZcUFIRlBqMF9Ba2V2dEd0SGZBVTE4eHFDRG5TVHpLUldhNnZPTVNzeXlaS3o5TDR1TG9FVU13?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:39:15+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "조선산업 현장전문인력 양성",
-   "created_at": "2026-12-30T22:59:21.205547+00:00",
-   "updated_at": "2026-12-30T22:59:21.205547+00:00",
-   "score": 1
-  },
-  {
-   "id": "5b8457ebff134dbe",
-   "title": "국민 주거안정을 위한 공적임대주택 공급에 속도를 낸다",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0l2QU9TZ0JCSEhPRVBWY3g3NE9xMFMzamN5a1lZTGhsaXEzb05mM1FEWEdoSWxUcEdHZVF6ZHN0S3pQSk5ONFFBYkFjeDg1Qm03ZHc1dnpYLXEyRDFfQ1YteTJpYkdGYXc4VjItVGt2YlZabHZzZUlORDlZc3NaT2JpUHR6Q0x0T3R3?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "주거"
-   ],
-   "articles": [
-    {
-     "title": "국민 주거안정을 위한 공적임대주택 공급에 속도를 낸다",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0l2QU9TZ0JCSEhPRVBWY3g3NE9xMFMzamN5a1lZTGhsaXEzb05mM1FEWEdoSWxUcEdHZVF6ZHN0S3pQSk5ONFFBYkFjeDg1Qm03ZHc1dnpYLXEyRDFfQ1YteTJpYkdGYXc4VjItVGt2YlZabHZzZUlORDlZc3NaT2JpUHR6Q0x0T3R3?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T02:30:00+00:00"
-    },
-    {
-     "title": "태릉CC 6800가구 공급 속도 낸다…2029년 9월 착공 목표",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYM1lKN2xYd3BRQzZoVVE3TkRLbnJPc0RGbDEwUGhXWVVDdFlOUFMxZmVZMFFQVUxmaXhSRXFjUWZhaW1PWEQzTkhySTFxdjRsYVVMQ2M1QWNidGZIaElVMFhyQURGMjl4emZLYQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:13:40+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "국민 주거안정을 위한 공적임대주택 공급에 속도를 낸다",
-   "created_at": "2026-12-30T22:59:21.092761+00:00",
-   "updated_at": "2026-12-30T22:59:21.200519+00:00",
-   "score": 2
-  },
-  {
-   "id": "085caef74e4775e2",
-   "title": "5극3특 성장엔진 기업캠퍼스 중심 지역인재 양성 플랫폼 구축",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yd3Vzb3RHcE05amQ0V0wycExBVm1VTFdNNUp2OEpIM1UyQjVyZkI4U1cwSmMzek9CZC15ZW9ZdHlwai1WRjdRM2V6RXhjLUtveVB0b3RqTTlIMXZsSGh3OFVTcnBfOW1RSXBxNGh3?oc=5",
-   "category": "사회_경제산업",
-   "keywords": [
-    "기업"
-   ],
-   "articles": [
-    {
-     "title": "5극3특 성장엔진 기업캠퍼스 중심 지역인재 양성 플랫폼 구축",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yd3Vzb3RHcE05amQ0V0wycExBVm1VTFdNNUp2OEpIM1UyQjVyZkI4U1cwSmMzek9CZC15ZW9ZdHlwai1WRjdRM2V6RXhjLUtveVB0b3RqTTlIMXZsSGh3OFVTcnBfOW1RSXBxNGh3?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:05:04+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "5극3특 성장엔진 기업캠퍼스 중심 지역인재 양성 플랫폼 구축",
-   "created_at": "2026-12-30T22:59:21.194960+00:00",
-   "updated_at": "2026-12-30T22:59:21.194960+00:00",
-   "score": 1
-  },
-  {
-   "id": "d72be94352856c2f",
-   "title": "70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSlpxd3FFb2dCN0xsdFZURl9XY3FzcVpLNFZkVFhadHVHenB4X0ctWWI2cmQzZGtWWUxCWkZlZFFmS1djdS1pVHdEblV3OUx1cVBwNXhtUzhTazZLc29HVXNEQjNvdEVyWWVlbzA1NzZMQmROWjdnWHRjZmFGOE1iblFPeVVRbTR6TVdXRjJzd2hRTWE4OXI4eGppcXpjRDNUckxtbEpFZ3BfdUhKbk56NjdvcklSV1dOSmxieW1mdnJReGQyMC1TR21sSy15clFZQVZqTGpHdkc2QW1iMV9KNDRZUWo0YVBubXhLZDlDRQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "시행"
-   ],
-   "articles": [
-    {
-     "title": "70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSlpxd3FFb2dCN0xsdFZURl9XY3FzcVpLNFZkVFhadHVHenB4X0ctWWI2cmQzZGtWWUxCWkZlZFFmS1djdS1pVHdEblV3OUx1cVBwNXhtUzhTazZLc29HVXNEQjNvdEVyWWVlbzA1NzZMQmROWjdnWHRjZmFGOE1iblFPeVVRbTR6TVdXRjJzd2hRTWE4OXI4eGppcXpjRDNUckxtbEpFZ3BfdUhKbk56NjdvcklSV1dOSmxieW1mdnJReGQyMC1TR21sSy15clFZQVZqTGpHdkc2QW1iMV9KNDRZUWo0YVBubXhLZDlDRQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T07:00:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행",
-   "created_at": "2026-12-30T22:59:21.189761+00:00",
-   "updated_at": "2026-12-30T22:59:21.189761+00:00",
-   "score": 1
-  },
-  {
-   "id": "cbb17d57c915ea67",
-   "title": "(보도설명자료) 새만금 수상태양광 발전사업의 기자재 등이 친환경·안전 기준에 맞춰 제작·투입되도록 관리할 계획입니다",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaTdwUWRTVHMyN2lnNnY1MUdxd3VPa0hNVXFpdEJrOWJHVnN1Z1BiLXd5U3pPU0hoR2tBbm1BV1dVWDFKSmhqVGd6WWwwMVNOSi14LTBaYWNqVWY4OUt0R3pjVkpOdFlibV9GSHprb2pVRTZ6emZmZWZIMXRmS0hydDVYaHJoeGFSeUtQV29jUjlrbWZXdVlnczUta2JvTERhSkRPck1IMm45YWtNZENTbUktRUxPOF9YVXRjTlJfS0l3N1ZoU241VWpsZ3RzRnlBOVZwSG5rZkpRVl9tdXYwRlJyeXk4enVmVVJFdU9raw?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "안전"
-   ],
-   "articles": [
-    {
-     "title": "(보도설명자료) 새만금 수상태양광 발전사업의 기자재 등이 친환경·안전 기준에 맞춰 제작·투입되도록 관리할 계획입니다",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaTdwUWRTVHMyN2lnNnY1MUdxd3VPa0hNVXFpdEJrOWJHVnN1Z1BiLXd5U3pPU0hoR2tBbm1BV1dVWDFKSmhqVGd6WWwwMVNOSi14LTBaYWNqVWY4OUt0R3pjVkpOdFlibV9GSHprb2pVRTZ6emZmZWZIMXRmS0hydDVYaHJoeGFSeUtQV29jUjlrbWZXdVlnczUta2JvTERhSkRPck1IMm45YWtNZENTbUktRUxPOF9YVXRjTlJfS0l3N1ZoU241VWpsZ3RzRnlBOVZwSG5rZkpRVl9tdXYwRlJyeXk4enVmVVJFdU9raw?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T06:42:29+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(보도설명자료) 새만금 수상태양광 발전사업의 기자재 등이 친환경·안전 기준에 맞춰 제작·투입되도록 관리할 계획입니다",
-   "created_at": "2026-12-30T22:59:21.184738+00:00",
-   "updated_at": "2026-12-30T22:59:21.184738+00:00",
-   "score": 1
-  },
-  {
-   "id": "db166d95fa286eaf",
-   "title": "노력하면 자살도 예방할 수 있습니다",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzQVE5STl6T1JtbUFhd0t5ZTF2MzdWd3l6NXA4WXJfaUZ5RmY2Z0Q1ZFFaUmlWdjBWMWZ6V1ZkeTF0QWNyeUwxMWl6VEpvWEdMWXZrXzRsTmdjOGtMc2NCcjNXYk54RlZJWVZSdmdB?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "노력하면 자살도 예방할 수 있습니다",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzQVE5STl6T1JtbUFhd0t5ZTF2MzdWd3l6NXA4WXJfaUZ5RmY2Z0Q1ZFFaUmlWdjBWMWZ6V1ZkeTF0QWNyeUwxMWl6VEpvWEdMWXZrXzRsTmdjOGtMc2NCcjNXYk54RlZJWVZSdmdB?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T06:24:03+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "노력하면 자살도 예방할 수 있습니다",
-   "created_at": "2026-12-30T22:59:21.179380+00:00",
-   "updated_at": "2026-12-30T22:59:21.179380+00:00",
-   "score": 1
-  },
-  {
-   "id": "c3bbdd69e6f8169c",
-   "title": "외국인 유학생 35만명 시대…법무부, 취업·정착 중심 비자정책 개편",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzM5YUp5NW95aGZXTVVsa0VYMTBJaTVjNVc1alpoaW9sRlBNR3hSX0hDREdNVnktdlZZWm9YY3J3eUNpcklPbGU4WnRnb3c0ZW5fekFyYloxZ2VOdENSUjJCUGhQbm1CbzJHVWZaQmh6RmllYTdGTVJIWjY2aGd6WQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "정책",
-    "제도"
-   ],
-   "articles": [
-    {
-     "title": "외국인 유학생 35만명 시대…법무부, 취업·정착 중심 비자정책 개편",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzM5YUp5NW95aGZXTVVsa0VYMTBJaTVjNVc1alpoaW9sRlBNR3hSX0hDREdNVnktdlZZWm9YY3J3eUNpcklPbGU4WnRnb3c0ZW5fekFyYloxZ2VOdENSUjJCUGhQbm1CbzJHVWZaQmh6RmllYTdGTVJIWjY2aGd6WQ?oc=5",
-     "source": "이데일리",
-     "published": "2026-12-30T06:06:15+00:00"
-    },
-    {
-     "title": "외국인 인재 키워 지역 정착까지…법무부, 비자제도 개편 설명",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16OFlYSW8xTWhKaHcyZUVUak84YVdaTklrNzRwQ1dKOV9Wd1VxSFdUUUtwa2FyX1NLeVZWYlppX0N6Yk1Jcm1oaUZnY2pvR2J3dFllQXh2b1VzZmc4QmtBZkdyb3VxZDB5Ni1N0gFwQVVfeXFMUDZWX3F1Umh6ZlU4RzB4V3lJT0F0eE1HODVtNHZxa09uOHMteGY0OXlLbGJaaXoxdUd5cXNJMHVONzIyQ2RhZ29HMTlyamtZdkotMUdmdFVsZ3Fic3A2d1o3X2k5U1djeVlzbkI2YjlWXw?oc=5",
-     "source": "머니투데이",
-     "published": "2026-12-30T06:24:19+00:00"
-    },
-    {
-     "title": "유학부터 지역 취업･정착까지, 비자정책과 이민행정 현장을 한눈에",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOE1Cam9idHZ5WURvYWxMc1k5X0xKWVhmQ0QwZjh6X0ZTLWVrM3JzbllsMm1taGJQM0RPNHp3YVhHUk1JemNEUTVlSmNFVHJvdHZyTkllTXQyMDMzUExBUFpaSHFxd2tfOE4xMGlUeVJMQWFraW9pbkd6ejlDdnhPQU95UTN6a1ZBV1ZR?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T06:22:42+00:00"
-    }
-   ],
-   "source_count": 3,
-   "summary": "외국인 유학생 35만명 시대…법무부, 취업·정착 중심 비자정책 개편",
-   "created_at": "2026-12-30T22:26:15.678045+00:00",
-   "updated_at": "2026-12-30T22:59:21.178544+00:00",
-   "score": 4
-  },
-  {
-   "id": "d245b0fa372a7a46",
-   "title": "정읍국유림관리소, 전북특별자치도지사 기관 표창 수상",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjF2dkZtRUlKZm1ONFgyUW96SV9HN19naFBFY2VZdnFNN1d2WGIwZmpJZ2pCQ08wdE5KSHJCMVJyMF94TDNzeUE3dEpvTndYdDRadEhOdlFvVmRweDcxbW9VZHluSWNuYzhnbEpTeXlXaG92bWplR1hNc0V0alJ5QVRmRVhUakhvTlpv?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "정읍국유림관리소, 전북특별자치도지사 기관 표창 수상",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjF2dkZtRUlKZm1ONFgyUW96SV9HN19naFBFY2VZdnFNN1d2WGIwZmpJZ2pCQ08wdE5KSHJCMVJyMF94TDNzeUE3dEpvTndYdDRadEhOdlFvVmRweDcxbW9VZHluSWNuYzhnbEpTeXlXaG92bWplR1hNc0V0alJ5QVRmRVhUakhvTlpv?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T06:13:13+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "정읍국유림관리소, 전북특별자치도지사 기관 표창 수상",
-   "created_at": "2026-12-30T22:59:21.173262+00:00",
-   "updated_at": "2026-12-30T22:59:21.173262+00:00",
-   "score": 1
-  },
-  {
-   "id": "506a024994b65163",
-   "title": "중증 난치질환 학생 정기진료 결석, '출석 인정'…내년 3월부터",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wQUNOTURDWnd5S2JEZ0R3MjJwMnMxRmxWUlJzbGdocU0wdVNVR1hvejZVclgwcE5TdjZKU3d4M0pKWE9nd284Zll4UWszdXRtRENrZGJPb3JnNXBSZXZxYlI2Z1ZOVHR3V3d6UjU5S3hSQQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "중증 난치질환 학생 정기진료 결석, '출석 인정'…내년 3월부터",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wQUNOTURDWnd5S2JEZ0R3MjJwMnMxRmxWUlJzbGdocU0wdVNVR1hvejZVclgwcE5TdjZKU3d4M0pKWE9nd284Zll4UWszdXRtRENrZGJPb3JnNXBSZXZxYlI2Z1ZOVHR3V3d6UjU5S3hSQQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T05:59:09+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "중증 난치질환 학생 정기진료 결석, '출석 인정'…내년 3월부터",
-   "created_at": "2026-12-30T22:59:21.157532+00:00",
-   "updated_at": "2026-12-30T22:59:21.157532+00:00",
-   "score": 1
-  },
-  {
-   "id": "8614518f2f527e32",
-   "title": "세종지방법원·세종지방공소청 건립 예산 68억 원 확보",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOa0UxSXBxcTVuaWJPNXpYNXBmYkx2ZFpMWkprVEgtUG5Ldl90eElyaXZITEs4NnJ0UDNXTDY4emdpcDVrU0dHbEtTWkljdmdGLUY2X3RvQi1hMW5VR2QtYVVtMVBHdTFZZks2MktwVnFuazJOYUJGSlFLMkNPN09OdC1nY3pDdm4zSW1SWFVYUFdPUDBtUlR1Nlhqa2o5RmxrRWRNUFFNVllHZ0NySTJvaDN1cjhOb25ZblRueEhwakpYVUVPSEt2WEVHWkRlMTJsQXJRRnpYY1p3QXk1M1ZNWU52NmtrVTZvUjJEYXRrSVM5czhfRlp4aVdYZHhQY1JNb2tKMHdQWU9WWXZuYkdnSm5SUXVTejdCTUVWYWZKYUJCdmdqTHRaMWNnbmQzeFYzSVNaWnpaX2pySUNPaS1pOEJn?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "세종지방법원·세종지방공소청 건립 예산 68억 원 확보",
-     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOa0UxSXBxcTVuaWJPNXpYNXBmYkx2ZFpMWkprVEgtUG5Ldl90eElyaXZITEs4NnJ0UDNXTDY4emdpcDVrU0dHbEtTWkljdmdGLUY2X3RvQi1hMW5VR2QtYVVtMVBHdTFZZks2MktwVnFuazJOYUJGSlFLMkNPN09OdC1nY3pDdm4zSW1SWFVYUFdPUDBtUlR1Nlhqa2o5RmxrRWRNUFFNVllHZ0NySTJvaDN1cjhOb25ZblRueEhwakpYVUVPSEt2WEVHWkRlMTJsQXJRRnpYY1p3QXk1M1ZNWU52NmtrVTZvUjJEYXRrSVM5czhfRlp4aVdYZHhQY1JNb2tKMHdQWU9WWXZuYkdnSm5SUXVTejdCTUVWYWZKYUJCdmdqTHRaMWNnbmQzeFYzSVNaWnpaX2pySUNPaS1pOEJn?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T05:54:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "세종지방법원·세종지방공소청 건립 예산 68억 원 확보",
-   "created_at": "2026-12-30T22:59:21.152621+00:00",
-   "updated_at": "2026-12-30T22:59:21.152621+00:00",
-   "score": 1
-  },
-  {
-   "id": "49206b408bd01b8b",
-   "title": "숲을 지키는 일자리 9804명으로 확대",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMV9TLXd2TUd2WG5JOTBGYjVsY1Q5OTRtZzI2enRqcE0xaHNObnVuRy12blJObFNjbE9COGZ1Z2wzcFpZS1lHRkZJTGtHaTlZa21zZWt0bllzbFJWMzdnSVloYktFRVJXWmpmcXlpc2pvUVNfc2NHOEhSVG9DZmdKZXZSel9SemxZMXc?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "숲을 지키는 일자리 9804명으로 확대",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMV9TLXd2TUd2WG5JOTBGYjVsY1Q5OTRtZzI2enRqcE0xaHNObnVuRy12blJObFNjbE9COGZ1Z2wzcFpZS1lHRkZJTGtHaTlZa21zZWt0bllzbFJWMzdnSVloYktFRVJXWmpmcXlpc2pvUVNfc2NHOEhSVG9DZmdKZXZSel9SemxZMXc?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T05:25:53+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "숲을 지키는 일자리 9804명으로 확대",
-   "created_at": "2026-12-30T22:59:21.147272+00:00",
-   "updated_at": "2026-12-30T22:59:21.147272+00:00",
-   "score": 1
-  },
-  {
-   "id": "22208072823fb0b1",
-   "title": "인문으로 '인간다움' 되찾고, 서로 연결되는 공동체 만든다",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2lzT1NtUDloanJVSFg1cXBNZ0F4THltbFkyRk9EZmxnek9kX051bTZPU3BFblM2MU9IVDV2SGFzenlOdXgzOXBUOC1mQ05oZ0N2Vk94VnBHTVZRVUhfSVZpNjF3YTNsUW9sRnE5MXpfQUs3cUJCdkd2Ti1sWGs0dUoteXJ6YlBqeWt3a3NJbFR3UQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "인문으로 '인간다움' 되찾고, 서로 연결되는 공동체 만든다",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2lzT1NtUDloanJVSFg1cXBNZ0F4THltbFkyRk9EZmxnek9kX051bTZPU3BFblM2MU9IVDV2SGFzenlOdXgzOXBUOC1mQ05oZ0N2Vk94VnBHTVZRVUhfSVZpNjF3YTNsUW9sRnE5MXpfQUs3cUJCdkd2Ti1sWGs0dUoteXJ6YlBqeWt3a3NJbFR3UQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T05:19:56+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "인문으로 '인간다움' 되찾고, 서로 연결되는 공동체 만든다",
-   "created_at": "2026-12-30T22:59:21.142429+00:00",
-   "updated_at": "2026-12-30T22:59:21.142429+00:00",
-   "score": 1
-  },
-  {
-   "id": "13d9db28f632e625",
-   "title": "[참고] 커넥티드자동차 확산에 대응하여 해킹 및 백도어 등 대응체계 강화한다",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDY4Y2MwTXotenpmdzNyNEFrQjBkZ3lTWnRUbmxwdXF1aTI1Y0g3a0lyZlBpbjFackZWS0FKWmVMbjlLS3VnYXhKMWtCQTBJZEs4aTdqaXpNTmZDalQ2Yl91allkVHVFNDJURlBsTHVpNjBfVlRsOWE4RnRBLUY1S2hEbkFUc2RzZXVB?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "[참고] 커넥티드자동차 확산에 대응하여 해킹 및 백도어 등 대응체계 강화한다",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDY4Y2MwTXotenpmdzNyNEFrQjBkZ3lTWnRUbmxwdXF1aTI1Y0g3a0lyZlBpbjFackZWS0FKWmVMbjlLS3VnYXhKMWtCQTBJZEs4aTdqaXpNTmZDalQ2Yl91allkVHVFNDJURlBsTHVpNjBfVlRsOWE4RnRBLUY1S2hEbkFUc2RzZXVB?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T04:58:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[참고] 커넥티드자동차 확산에 대응하여 해킹 및 백도어 등 대응체계 강화한다",
-   "created_at": "2026-12-30T22:59:21.137493+00:00",
-   "updated_at": "2026-12-30T22:59:21.137493+00:00",
-   "score": 1
-  },
-  {
-   "id": "7398ddf83dbffb6a",
-   "title": "경제성장 온기가 일자리와 소득으로…'국민일자리 프로젝트' 시동",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rS1ZFVXZoZkwwSWtaWTlQekw3Rjdhd0d0OHZ6cGFoQjliM3h5b3BrOGIxQ3lsMU5DOFFJcjRZbExhWTd6bUFIXzFSX1h5UVhVN3gtVWR5Q0NFUHZYYTdFVkVsRVpJYUdDUTBqMg?oc=5",
-   "category": "사회_경제산업",
-   "keywords": [
-    "경제"
-   ],
-   "articles": [
-    {
-     "title": "경제성장 온기가 일자리와 소득으로…'국민일자리 프로젝트' 시동",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rS1ZFVXZoZkwwSWtaWTlQekw3Rjdhd0d0OHZ6cGFoQjliM3h5b3BrOGIxQ3lsMU5DOFFJcjRZbExhWTd6bUFIXzFSX1h5UVhVN3gtVWR5Q0NFUHZYYTdFVkVsRVpJYUdDUTBqMg?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T04:53:35+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "경제성장 온기가 일자리와 소득으로…'국민일자리 프로젝트' 시동",
-   "created_at": "2026-12-30T22:59:21.132111+00:00",
-   "updated_at": "2026-12-30T22:59:21.132111+00:00",
-   "score": 1
-  },
-  {
-   "id": "7a8d92d83c6f6e7b",
-   "title": "청년들의 창의적 아이디어로 합성생물학의 미래를 열다",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHpNNGp1eVllUXBPUXZ0bFg0UDhJNVgzTjhLMDZMYXBVXy1vMlhJcEVQSkZ1dm5rWGNFS3lvTG5XUUZlZzNWMkNYTHc0bFdtel9ZVVlEMjJ5MmdlODdKVkEwZXVCVGZ1YmEwLUFpYnFYNGpaencyQWRWQWxES2doa29qcFBIUElsbjA3MXZ2R3Q3ZTNFQjVZY1NMN21JaFAxblEzaGdaTVI4eWYxMTNn?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "청년들의 창의적 아이디어로 합성생물학의 미래를 열다",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHpNNGp1eVllUXBPUXZ0bFg0UDhJNVgzTjhLMDZMYXBVXy1vMlhJcEVQSkZ1dm5rWGNFS3lvTG5XUUZlZzNWMkNYTHc0bFdtel9ZVVlEMjJ5MmdlODdKVkEwZXVCVGZ1YmEwLUFpYnFYNGpaencyQWRWQWxES2doa29qcFBIUElsbjA3MXZ2R3Q3ZTNFQjVZY1NMN21JaFAxblEzaGdaTVI4eWYxMTNn?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T04:49:32+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "청년들의 창의적 아이디어로 합성생물학의 미래를 열다",
-   "created_at": "2026-12-30T22:59:21.126635+00:00",
-   "updated_at": "2026-12-30T22:59:21.126635+00:00",
-   "score": 1
-  },
-  {
-   "id": "d5fb5913228f871a",
-   "title": "과기정통부, '26년 하반기 생활제품·환경 전자파 측정결과 공개",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSlVZNE1nU05DUTRMTXhlckJId3lwaHdEd2ljU2ZvVG8yVEU0SV82aDhrcnQyZ1NWWWNsMjlnblpEZERReDN0bFhfVFBwdm1OeWNBdHhGbUdPVTZyVWVibDV5amJKVzJPc1FrMDJkdmpOZG80cm40NXhmb0ZDcVJmeG5RWTNlakNsV2c1bHcxQkV4cHQyell4U0hpbTBFdUp1THFrS2pSR2M0RXVSdmxsQ3lOYXdYTlE0dkprVGtXZXhpMkg3TC1tT1Iza2RYOWo5UUxlYTBoeWp6TjJ0SjlocTJfVS0tZUZhTUhqMkhsOA?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "과기정통부, '26년 하반기 생활제품·환경 전자파 측정결과 공개",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSlVZNE1nU05DUTRMTXhlckJId3lwaHdEd2ljU2ZvVG8yVEU0SV82aDhrcnQyZ1NWWWNsMjlnblpEZERReDN0bFhfVFBwdm1OeWNBdHhGbUdPVTZyVWVibDV5amJKVzJPc1FrMDJkdmpOZG80cm40NXhmb0ZDcVJmeG5RWTNlakNsV2c1bHcxQkV4cHQyell4U0hpbTBFdUp1THFrS2pSR2M0RXVSdmxsQ3lOYXdYTlE0dkprVGtXZXhpMkg3TC1tT1Iza2RYOWo5UUxlYTBoeWp6TjJ0SjlocTJfVS0tZUZhTUhqMkhsOA?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T04:24:37+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "과기정통부, '26년 하반기 생활제품·환경 전자파 측정결과 공개",
-   "created_at": "2026-12-30T22:59:21.121760+00:00",
-   "updated_at": "2026-12-30T22:59:21.121760+00:00",
-   "score": 1
-  },
-  {
-   "id": "488ea3df2208d941",
-   "title": "유아용 침대 7종 품질 비교정보 제공",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUEhITjdJSlp5d084NXJXSHRhbGlOWXFmcDdxVU00OV9JR1VNXzhmM1NjUjlQbHMzOE9Remw2UEw3WktvYXA5YVZmOUJPcjVWUTJQaEFpYVF2NXBhMFhtS0JHb2tQS0VpclpxVEFkMWtwYnRnVkgza2MxYjZFWlNTTHZ5dXN1NzdvWWlJVV9BTTNtbVlJVVlMTml4Rzdpb3MwU0ROLXdxSXBUYVVUOG9pVUV1QTF6ckw5ckJGNGF0d0pMWmwwem83NkpRU1dYUE1qMG9vcDZfUC1aLWdDZUtDN0JSTnFHQTlIT3o5WkZjVQ?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "유아용 침대 7종 품질 비교정보 제공",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUEhITjdJSlp5d084NXJXSHRhbGlOWXFmcDdxVU00OV9JR1VNXzhmM1NjUjlQbHMzOE9Remw2UEw3WktvYXA5YVZmOUJPcjVWUTJQaEFpYVF2NXBhMFhtS0JHb2tQS0VpclpxVEFkMWtwYnRnVkgza2MxYjZFWlNTTHZ5dXN1NzdvWWlJVV9BTTNtbVlJVVlMTml4Rzdpb3MwU0ROLXdxSXBUYVVUOG9pVUV1QTF6ckw5ckJGNGF0d0pMWmwwem83NkpRU1dYUE1qMG9vcDZfUC1aLWdDZUtDN0JSTnFHQTlIT3o5WkZjVQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T03:00:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "유아용 침대 7종 품질 비교정보 제공",
-   "created_at": "2026-12-30T22:59:21.116106+00:00",
-   "updated_at": "2026-12-30T22:59:21.116106+00:00",
-   "score": 1
-  },
-  {
-   "id": "a14ebda55d778495",
-   "title": "2026년 지역안전지수·보행안전지수 공표",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUVXbF9JclNLWDFEUTA1VmFQYlNRdnpTWVlvaVlFNk5OOVA0ZGd3RFBhMXdvekExYnVLWVBsU3F4cVlBX2ZNVEVZcm1TckNLLXlvUVpOWThHMGJiR3ZXMlpBZHhqMEdoSVlGVnBoMHQyOXhoYzF0WDNvQTN3V2xZcjgxRDRRWUIwQ1puLXY1blZtS1ZPVFFnbS1jYTYyVVdZN2lKaWo1QVVOSkdVUzdwdVZuTDEwMnk3WV9aYnhsXzFucHlLd2FpYkh6NmpHVkxjYWRvc1hnOWJ3U0huWXQzaUVGTFlhMzZJVkV0cFR4OA?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "안전"
-   ],
-   "articles": [
-    {
-     "title": "2026년 지역안전지수·보행안전지수 공표",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUVXbF9JclNLWDFEUTA1VmFQYlNRdnpTWVlvaVlFNk5OOVA0ZGd3RFBhMXdvekExYnVLWVBsU3F4cVlBX2ZNVEVZcm1TckNLLXlvUVpOWThHMGJiR3ZXMlpBZHhqMEdoSVlGVnBoMHQyOXhoYzF0WDNvQTN3V2xZcjgxRDRRWUIwQ1puLXY1blZtS1ZPVFFnbS1jYTYyVVdZN2lKaWo1QVVOSkdVUzdwdVZuTDEwMnk3WV9aYnhsXzFucHlLd2FpYkh6NmpHVkxjYWRvc1hnOWJ3U0huWXQzaUVGTFlhMzZJVkV0cFR4OA?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T03:00:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "2026년 지역안전지수·보행안전지수 공표",
-   "created_at": "2026-12-30T22:59:21.111202+00:00",
-   "updated_at": "2026-12-30T22:59:21.111202+00:00",
-   "score": 1
-  },
-  {
-   "id": "8469a088224d62ce",
-   "title": "반세기 봉사부터 2조 원 기부까지… 나눔 실천한 132명 '대한민국 나눔국민대상' 수상",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1FreTFudmZxc01sMW5GRTBTQ0E4MXZ1WVpkR3k4WGxqcFFwbm12VDktdXZOU2ZzSVF1S2F1Z0JmVktDVHYzYVUzem9DRS1LNTh3UXU5cHhVNHJGRTBrZ25NdmEzTVRiUDNoUU8wVXE4Z09oWDJ3b1gyME03OG5QMzR3OTBWR3lRRnJV?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "반세기 봉사부터 2조 원 기부까지… 나눔 실천한 132명 '대한민국 나눔국민대상' 수상",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1FreTFudmZxc01sMW5GRTBTQ0E4MXZ1WVpkR3k4WGxqcFFwbm12VDktdXZOU2ZzSVF1S2F1Z0JmVktDVHYzYVUzem9DRS1LNTh3UXU5cHhVNHJGRTBrZ25NdmEzTVRiUDNoUU8wVXE4Z09oWDJ3b1gyME03OG5QMzR3OTBWR3lRRnJV?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T02:37:12+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "반세기 봉사부터 2조 원 기부까지… 나눔 실천한 132명 '대한민국 나눔국민대상' 수상",
-   "created_at": "2026-12-30T22:59:21.102665+00:00",
-   "updated_at": "2026-12-30T22:59:21.102665+00:00",
-   "score": 1
-  },
-  {
-   "id": "d97c8df595db76f7",
-   "title": "Strengthening Safety for Children and Solidifying Foundations for Defense Semiconductor Technology",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONGhtUjVjN28zQWxIRTFsNXV0aHJKZ3NlT1RscFJSQjZCYU9NZG9aenJPM21HanA2d0VzZTlmYkk5SmdocGI4dklSNmtLMm9GT21VNy1GdDBYNU9VNzBGeXkxVnBaSzl3WnFCVTVNd0pBcHpXZ0psT3FyNUVUNTRQemM2djFUS0dudDJfSnhZTTNpSXJJeTVZYWJDbFZYTEZvUWV2M3VUTGhkWVFQY1BJMElVLTM2c2hoV01yVW1fSXotY0F6a1BERU54ZFVYeGNHU1dRa3NXOElRc3Nl?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "Strengthening Safety for Children and Solidifying Foundations for Defense Semiconductor Technology",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONGhtUjVjN28zQWxIRTFsNXV0aHJKZ3NlT1RscFJSQjZCYU9NZG9aenJPM21HanA2d0VzZTlmYkk5SmdocGI4dklSNmtLMm9GT21VNy1GdDBYNU9VNzBGeXkxVnBaSzl3WnFCVTVNd0pBcHpXZ0psT3FyNUVUNTRQemM2djFUS0dudDJfSnhZTTNpSXJJeTVZYWJDbFZYTEZvUWV2M3VUTGhkWVFQY1BJMElVLTM2c2hoV01yVW1fSXotY0F6a1BERU54ZFVYeGNHU1dRa3NXOElRc3Nl?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T02:32:35+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "Strengthening Safety for Children and Solidifying Foundations for Defense Semiconductor Technology",
-   "created_at": "2026-12-30T22:59:21.097630+00:00",
-   "updated_at": "2026-12-30T22:59:21.097630+00:00",
-   "score": 1
-  },
-  {
-   "id": "2e9d938bccce3490",
-   "title": "드론, 글로벌 국방·방산의 게임체인저…한국의 대응은",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHJ2YTBfQW1HN0JzMDVQdjJPcEdzMi1nN1MwNU9ndi1tMmxOcGtrY0gtbnZyZERfMHVfeUhvX0tsQ3Y5WUFxYmVwR2Q1SmFMZ3dxOFQ1UmNjX2VWUThZa3JSRFhTcTFsUzFBa0V0QVdLblU0dTN5NDlneG11Ri1MbW9Fc0JEUktjdUYzY1Q3OTk4RnpH?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "드론, 글로벌 국방·방산의 게임체인저…한국의 대응은",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHJ2YTBfQW1HN0JzMDVQdjJPcEdzMi1nN1MwNU9ndi1tMmxOcGtrY0gtbnZyZERfMHVfeUhvX0tsQ3Y5WUFxYmVwR2Q1SmFMZ3dxOFQ1UmNjX2VWUThZa3JSRFhTcTFsUzFBa0V0QVdLblU0dTN5NDlneG11Ri1MbW9Fc0JEUktjdUYzY1Q3OTk4RnpH?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T01:59:02+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "드론, 글로벌 국방·방산의 게임체인저…한국의 대응은",
-   "created_at": "2026-12-30T22:59:21.087850+00:00",
-   "updated_at": "2026-12-30T22:59:21.087850+00:00",
-   "score": 1
-  },
-  {
-   "id": "724709d359253cd6",
-   "title": "[보도설명] \"'모두의 AI' 개발에 클로드 코드 썼다\" 관련 보도에 대해 설명드립니다.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckcyV1FrcW9oQzEySUktMjlhMXo5cTk5dTEtdEpLN3d1Q0RGUzJRYk5hVG8zSi1YZk42bGd2UVhlZGVTUERyOHpsTWN3UFduUnZGbHhYcjJ5ZlNMc1ZwWXM3aWwzRVBQS1RRSjdnXzlERDF2bjRmblVNSDRHVnJpeWlJMW5IXzVGb3k2WmVlZw?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI"
-   ],
-   "articles": [
-    {
-     "title": "[보도설명] \"'모두의 AI' 개발에 클로드 코드 썼다\" 관련 보도에 대해 설명드립니다.",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckcyV1FrcW9oQzEySUktMjlhMXo5cTk5dTEtdEpLN3d1Q0RGUzJRYk5hVG8zSi1YZk42bGd2UVhlZGVTUERyOHpsTWN3UFduUnZGbHhYcjJ5ZlNMc1ZwWXM3aWwzRVBQS1RRSjdnXzlERDF2bjRmblVNSDRHVnJpeWlJMW5IXzVGb3k2WmVlZw?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T01:59:02+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[보도설명] \"'모두의 AI' 개발에 클로드 코드 썼다\" 관련 보도에 대해 설명드립니다.",
-   "created_at": "2026-12-30T22:59:21.082519+00:00",
-   "updated_at": "2026-12-30T22:59:21.082519+00:00",
-   "score": 1
-  },
-  {
-   "id": "63c484ff6943c089",
-   "title": "제4회 '금융위人상', 혁신적인 성과에 파격포상",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zNS1XZlNWYTVoVTlhbDlhSmllS29ya0FlaWJKRHpiVk50RjhaX0xNelhVNGFhY3BfMUFzajg2TTJwSFllMkp6My10MmNnZjd0VHpCR2oteXVQZ2I3Q0tFTlNxWnI2SmhaSXEtOUlmNC14WjBX?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "제4회 '금융위人상', 혁신적인 성과에 파격포상",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zNS1XZlNWYTVoVTlhbDlhSmllS29ya0FlaWJKRHpiVk50RjhaX0xNelhVNGFhY3BfMUFzajg2TTJwSFllMkp6My10MmNnZjd0VHpCR2oteXVQZ2I3Q0tFTlNxWnI2SmhaSXEtOUlmNC14WjBX?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T01:50:16+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "제4회 '금융위人상', 혁신적인 성과에 파격포상",
-   "created_at": "2026-12-30T22:59:21.077246+00:00",
-   "updated_at": "2026-12-30T22:59:21.077246+00:00",
-   "score": 1
-  },
-  {
-   "id": "a1b1281feea14b13",
-   "title": "[사전컨설팅 보도자료 15] 영세·고령 납세자의 종합소득세 신고 부담 완화… 사전 예약하면 자동으로 신고 완료",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BWTFUajNnTXQ2QlhQc3dfME5DVnBzWjVWbWJvSXFPU1pzcFVnRkg5UkdFY0MyNDc1MjhKM2ZaOE1za25uMVd6OUVTdlltWHBFcmVqd1NFUVplUHh5UGxESGhJWUJEazIwcVo4WGRlTmdnWlBS?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "고령"
-   ],
-   "articles": [
-    {
-     "title": "[사전컨설팅 보도자료 15] 영세·고령 납세자의 종합소득세 신고 부담 완화… 사전 예약하면 자동으로 신고 완료",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BWTFUajNnTXQ2QlhQc3dfME5DVnBzWjVWbWJvSXFPU1pzcFVnRkg5UkdFY0MyNDc1MjhKM2ZaOE1za25uMVd6OUVTdlltWHBFcmVqd1NFUVplUHh5UGxESGhJWUJEazIwcVo4WGRlTmdnWlBS?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T01:40:23+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "[사전컨설팅 보도자료 15] 영세·고령 납세자의 종합소득세 신고 부담 완화… 사전 예약하면 자동으로 신고 완료",
-   "created_at": "2026-12-30T22:59:21.072371+00:00",
-   "updated_at": "2026-12-30T22:59:21.072371+00:00",
-   "score": 1
-  },
-  {
-   "id": "16a190c1c65ce28f",
-   "title": "농촌진흥청, 난축맛돈 산업화 육가공 현장 소통",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5HQmtFV0FTNW90VTk5NDBmLUQ2WjFjZ1NjRmhQNGtGdTJzdnAwbG8xYktaQ0ZVZTNBZ0RrVlUyaFgxTGVKLXNrRzlDTl80el9qaThqTHFCc2ZCbFpCQUVEZlkzR0RqcVZrSi02amQyN2ZlWnU3emtZVGdnT0dXRmZtUnlHdVY4U21PTg?oc=5",
-   "category": "사회_경제산업",
-   "keywords": [
-    "산업"
-   ],
-   "articles": [
-    {
-     "title": "농촌진흥청, 난축맛돈 산업화 육가공 현장 소통",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5HQmtFV0FTNW90VTk5NDBmLUQ2WjFjZ1NjRmhQNGtGdTJzdnAwbG8xYktaQ0ZVZTNBZ0RrVlUyaFgxTGVKLXNrRzlDTl80el9qaThqTHFCc2ZCbFpCQUVEZlkzR0RqcVZrSi02amQyN2ZlWnU3emtZVGdnT0dXRmZtUnlHdVY4U21PTg?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T01:10:37+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "농촌진흥청, 난축맛돈 산업화 육가공 현장 소통",
-   "created_at": "2026-12-30T22:59:21.067480+00:00",
-   "updated_at": "2026-12-30T22:59:21.067480+00:00",
-   "score": 1
-  },
-  {
-   "id": "db7b22c77525c181",
-   "title": "낡은 집은 새롭게, 새로운 일상은 쾌적하게",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc0RwRi1OdXZGZldvVUJRLW8zSHg1YXBEelNFejdtYWVQX0NJVlFtQ3FPT1Z4d0swNDNSSzFnaFh1VzdqU2JuTHVMRXctZTR0UHhLSUtva0VOWXVDWFo1eVo2eWRJSU9WZ0lnMGdwMlVidWcwZ01uNUdpbXBYTVA3Q2k5RnQzeG5kalE?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "낡은 집은 새롭게, 새로운 일상은 쾌적하게",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc0RwRi1OdXZGZldvVUJRLW8zSHg1YXBEelNFejdtYWVQX0NJVlFtQ3FPT1Z4d0swNDNSSzFnaFh1VzdqU2JuTHVMRXctZTR0UHhLSUtva0VOWXVDWFo1eVo2eWRJSU9WZ0lnMGdwMlVidWcwZ01uNUdpbXBYTVA3Q2k5RnQzeG5kalE?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-30T00:08:45+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "낡은 집은 새롭게, 새로운 일상은 쾌적하게",
-   "created_at": "2026-12-30T22:59:21.062264+00:00",
-   "updated_at": "2026-12-30T22:59:21.062264+00:00",
-   "score": 1
-  },
-  {
-   "id": "c3d3a48aa61f56f1",
-   "title": "왁자지껄한 지역의 번화가와 대중교통",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVdkZ1RMSG5sakVWLTVtYXRDTTJ0WURXQW1XT1VZZnprbXJISVFFR011UTVtMVVELXN0OXhyS2pveENMQVF1UV9Sam9IS3FULUxFeG5BZl9lMnJlbjhpQUpWemE1ZGt2Q1RfQVVJMnllUTNHWExUcHM1b3pCUGc3OU0wMlVWWDI3WWpCT0h1M25ONHMtOHoxLQ?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "교통"
-   ],
-   "articles": [
-    {
-     "title": "왁자지껄한 지역의 번화가와 대중교통",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVdkZ1RMSG5sakVWLTVtYXRDTTJ0WURXQW1XT1VZZnprbXJISVFFR011UTVtMVVELXN0OXhyS2pveENMQVF1UV9Sam9IS3FULUxFeG5BZl9lMnJlbjhpQUpWemE1ZGt2Q1RfQVVJMnllUTNHWExUcHM1b3pCUGc3OU0wMlVWWDI3WWpCT0h1M25ONHMtOHoxLQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-29T23:03:45+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "왁자지껄한 지역의 번화가와 대중교통",
-   "created_at": "2026-12-30T22:59:21.057560+00:00",
-   "updated_at": "2026-12-30T22:59:21.057560+00:00",
-   "score": 1
-  },
-  {
-   "id": "f18ef2ff09acc846",
-   "title": "2026년 11월 산업활동동향",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlNicjhlRy1IWUZIOVd1MTlyY25fUU16QkltVlVPWmxnVTh3X2w5MmRQcEZmbVBWUWV6TGhPYkt1NnRMZ1R4R0l5MzFWRnRMa2QtUVEyYzJiTUhyM2t6Ymx0YmpST21kTmZjMk84MWx3ekhVeVBYdTE0M0Zoeml4cERTMkNrdWgwQTBEM0Z4X2dQQQ?oc=5",
-   "category": "사회_경제산업",
-   "keywords": [
-    "산업"
-   ],
-   "articles": [
-    {
-     "title": "2026년 11월 산업활동동향",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlNicjhlRy1IWUZIOVd1MTlyY25fUU16QkltVlVPWmxnVTh3X2w5MmRQcEZmbVBWUWV6TGhPYkt1NnRMZ1R4R0l5MzFWRnRMa2QtUVEyYzJiTUhyM2t6Ymx0YmpST21kTmZjMk84MWx3ekhVeVBYdTE0M0Zoeml4cERTMkNrdWgwQTBEM0Z4X2dQQQ?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-29T23:00:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "2026년 11월 산업활동동향",
-   "created_at": "2026-12-30T22:59:21.052822+00:00",
-   "updated_at": "2026-12-30T22:59:21.052822+00:00",
-   "score": 1
-  },
-  {
-   "id": "ef1feb3b7199a938",
-   "title": "국립고궁박물관, 국립국악원과 5년간의 편종·편경 공동 분석연구 성과 공개",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkVZR3g0RERtZE4xeG9YVzc3SXdxaU9TUzZxdDhxUktTU3hsRC11ZGtwbDIzZjlib3ZScm1sTDNKNDhZSFRybGUzNl8zWjlialdlR0tXNWZCQzRoZlpGRU9aVXV2QWEtM09Tb0p0bHhPaW9zWm5xdjhHc3k0U2wzbnZvUnh4Si1VeXc4TXhjS3Y5c3g5bkJjck84WWViY3FZU0NqTmdkZlJyejI1Y1Fr?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "국립고궁박물관, 국립국악원과 5년간의 편종·편경 공동 분석연구 성과 공개",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkVZR3g0RERtZE4xeG9YVzc3SXdxaU9TUzZxdDhxUktTU3hsRC11ZGtwbDIzZjlib3ZScm1sTDNKNDhZSFRybGUzNl8zWjlialdlR0tXNWZCQzRoZlpGRU9aVXV2QWEtM09Tb0p0bHhPaW9zWm5xdjhHc3k0U2wzbnZvUnh4Si1VeXc4TXhjS3Y5c3g5bkJjck84WWViY3FZU0NqTmdkZlJyejI1Y1Fr?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-29T22:59:37+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "국립고궁박물관, 국립국악원과 5년간의 편종·편경 공동 분석연구 성과 공개",
-   "created_at": "2026-12-30T22:59:21.047189+00:00",
-   "updated_at": "2026-12-30T22:59:21.047189+00:00",
    "score": 1
   }
  ]
