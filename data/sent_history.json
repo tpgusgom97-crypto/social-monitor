@@ -5227,7 +5227,25 @@
   "86cd07cf0346a5f7": "2027-01-01T10:45:11.463920+00:00",
   "406e36977ff9bdfd": "2027-01-01T10:45:11.463920+00:00",
   "4298cfb0f4490d5a": "2027-01-01T10:45:11.464948+00:00",
-  "850de862c0e2a9a9": "2027-01-01T10:45:11.464948+00:00"
+  "850de862c0e2a9a9": "2027-01-01T10:45:11.464948+00:00",
+  "2791d8e598cf516f": "2027-01-01T10:59:35.053065+00:00",
+  "7116548578b4f6e9": "2027-01-01T10:59:35.053065+00:00",
+  "c7553d1cb1f3ebeb": "2027-01-01T10:59:35.053674+00:00",
+  "927dd3d187ad0480": "2027-01-01T10:59:35.053674+00:00",
+  "bfa3a78e1b6faac4": "2027-01-01T10:59:35.057626+00:00",
+  "d91c699a43b8c260": "2027-01-01T10:59:35.057626+00:00",
+  "ffdd4b3ce3511fbc": "2027-01-01T10:59:35.073577+00:00",
+  "8f8be7b10f6913a9": "2027-01-01T10:59:35.073577+00:00",
+  "84aee7a5b4c7df07": "2027-01-01T10:59:35.077040+00:00",
+  "5f16547ce9299acc": "2027-01-01T10:59:35.077040+00:00",
+  "4bb05345c15618bc": "2027-01-01T10:59:35.092380+00:00",
+  "fe2bcb151431e763": "2027-01-01T10:59:35.092380+00:00",
+  "50ed3b0da4c2250d": "2027-01-01T10:59:35.107558+00:00",
+  "4a948f1ca23e98f4": "2027-01-01T10:59:35.107558+00:00",
+  "74a5d477f710c490": "2027-01-01T10:59:35.122965+00:00",
+  "e38c66df651139ec": "2027-01-01T10:59:35.122965+00:00",
+  "a85b53fa292fca85": "2027-01-01T10:59:35.137971+00:00",
+  "fb0a1fb7cc400642": "2027-01-01T10:59:35.137971+00:00"
  },
  "issues": [
   {
@@ -7288,12 +7306,18 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YSS1sWHBnVmxYQXlXQmJ1cnY4OVhuaExOcUZDQlhINlZEWXo1Yk1yTldIOGVPNFg0TG9hSndoeGJKTDZvRF96Q1FxUF9UOC1IZXo2NE9vWUtySXZOclVZQ1ZRQ0ZPRUpwM3p5R0J3QWxSUQ?oc=5",
      "source": "메디칼타임즈",
      "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+     "title": "2027년 일상 속 내 생활을 바꿀 혜택, 새해 달라지는 정책 350건을 한눈에",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcUFOTi1HZEg2REg1SnVhclVkSTd4cW5XRnF4M0huaWFuSHhCQ1hGbjlWRFRmNWFSdmEzVkVvOUlUdnNNYXgyazhGNlI4OTE5NXFSWHdsWWZveVdEcnJxU2dnZWZnQlMxdm1YUE12MnQ3OFgz?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T07:26:50+00:00"
     }
    ],
-   "source_count": 16,
+   "source_count": 17,
    "summary": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
    "created_at": "2026-12-30T22:26:15.693291+00:00",
-   "updated_at": "2027-01-01T10:45:10.411818+00:00",
+   "updated_at": "2027-01-01T10:59:35.053065+00:00",
    "score": 5
   },
   {
@@ -23530,12 +23554,18 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40UzhVUXc2dVVDbGZSODQycmFYcUpkQkIzTTJaUkNkNGxrT0h0cGFDX0d6aS11c2VqS011MXRMOVVnRFUxSXpSQXp4RQ?oc=5",
      "source": "더코리아",
      "published": "2027-01-01T08:59:57+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82TFFBNTlmVWFBclF2M0dsOWkyOEFBYU5aQTFHWWdPWUhqV3h0NGpWOVprSjhxLW1seFJFWU5Sa0pYM2tuUG1oN0dwWFpsbEtUTy1SczdFY1N1TzRKMk9lY0RJYnMzdw?oc=5",
+     "source": "화성저널",
+     "published": "2027-01-01T08:45:11+00:00"
     }
    ],
-   "source_count": 5,
+   "source_count": 6,
    "summary": "(대구=연합뉴스) 이강일 기자 = 내년부터 대구에 주민등록을 둔 미취업 청년은 각종 자격증이나 어학시험 준비에 필요한 응시료를 1인당 최대 12...",
    "created_at": "2026-12-31T01:19:18.789326+00:00",
-   "updated_at": "2027-01-01T09:03:51.251352+00:00",
+   "updated_at": "2027-01-01T10:59:35.073577+00:00",
    "score": 4
   },
   {
@@ -23924,12 +23954,18 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQklDeV92dmdBVWpTeF8tMXh0VEZNTHBQMURRY0VMUzBSd2ctQjJ3QW5lTDZQaXRvZVdGX3dubXJxYl9RU3hKVU00MVdTQjlSNmtnRXc3X1RaZXdTUE9YTjB3?oc=5",
      "source": "매일신문",
      "published": "2027-01-01T09:40:07+00:00"
+    },
+    {
+     "title": "‘세무냥이’, 여친·가족에게 구글·AI 계정 20여개 빌려 시험 부정행위 활용",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUldyWGV4SmhxLV9wU3Qyb2Zna1l3Wm5lWDZfNWtEVEM5dkR4NkpROHV0eUh5bFhHeGp6QnA2Ymc2VmNmVGdDVUh6amVoTW5qcDNtZUM4blRhUdIBX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB?oc=5",
+     "source": "경향신문",
+     "published": "2027-01-01T07:40:00+00:00"
     }
    ],
-   "source_count": 5,
+   "source_count": 6,
    "summary": "(용인=연합뉴스) 김지원 기자 = 경희대학교 국제캠퍼스는 지난해 12월 치러진 2026학년도 편입학 시험에서 한 응시자가 인공지능(AI) 기기를...",
    "created_at": "2026-12-31T01:19:19.065857+00:00",
-   "updated_at": "2027-01-01T10:45:11.165896+00:00",
+   "updated_at": "2027-01-01T10:59:35.053674+00:00",
    "score": 5
   },
   {
@@ -49454,13 +49490,19 @@
      "link": "https://www.donga.com/news/Economy/article/all/20270101/135302700/1",
      "source": "동아일보",
      "published": "2027-01-01T07:38:00+00:00"
+    },
+    {
+     "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+     "link": "https://www.yna.co.kr/view/AKR20270101065500003",
+     "source": "연합뉴스",
+     "published": "2027-01-01T10:48:43+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "테슬라코리아가 새해 첫날부터 국내에서 판매하는 전기자동차 모델3와 모델Y의 가격을 최대 170만 원 인상했다. 지난해 4월과 7월에 이어 6개월 만에 또다시 국내 판매 가격을 올린 것이다.",
    "created_at": "2027-01-01T09:03:50.540192+00:00",
-   "updated_at": "2027-01-01T09:03:50.540192+00:00",
-   "score": 1
+   "updated_at": "2027-01-01T10:59:35.122965+00:00",
+   "score": 3
   },
   {
    "id": "b049ffb564563dcf",
@@ -49649,12 +49691,18 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUkxfRkM1VlFGQUY3X0tMdU1UZVNUXzNJajZzNV82S0VNQ2RrU3FEOWMzOXhuRUhzQldESDVPZ3dCVVhmQkhQakNWaHlqOHNNd085RW12TTBDb3M?oc=5",
      "source": "에너지경제신문",
      "published": "2027-01-01T09:37:44+00:00"
+    },
+    {
+     "title": "‘세무냥이’, 여친· 가족 AI 계정 20여개 빌려 범행",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4YlZ6bWU3MDN6aTFDeXp1bmNDYk5VTnpfYVdDS3JJQXFENTZOZzloYkJJR3VRZlllRDlhaEFUZ3hSamZpanNQcjNGYVFmWWxk?oc=5",
+     "source": "문화일보",
+     "published": "2027-01-01T09:16:03+00:00"
     }
    ],
-   "source_count": 9,
+   "source_count": 10,
    "summary": "(서울=연합뉴스) 김채린 기자 = 세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자 한모(34)씨가 여자친구와 가족으로부터...",
    "created_at": "2027-01-01T09:03:50.737283+00:00",
-   "updated_at": "2027-01-01T10:45:11.056681+00:00",
+   "updated_at": "2027-01-01T10:59:35.092380+00:00",
    "score": 5
   },
   {
@@ -50383,6 +50431,95 @@
    "summary": "(춘천=연합뉴스) 기상청은 1일 오후 7시 30분을 기해 강릉평지 등 강원 12곳에 강풍주의보를 발효한다고 밝혔다.",
    "created_at": "2027-01-01T10:45:11.435208+00:00",
    "updated_at": "2027-01-01T10:45:11.435208+00:00",
+   "score": 1
+  },
+  {
+   "id": "bfa3a78e1b6faac4",
+   "title": "오세훈 “이 대통령, 청년들 거리 나서는 상황에 응답해야”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQnNoR3pwSmpmOXJyUDBlTGRoWUFUbmtQc1BLVURFMUJBUnU1bnFlQlRfVUh1R1VsRG1ob2p4RWVSSFk5NlBMQkpHTWl3OWlLNklaS2prMnBjVUlGV1g2X3QxWUY2Z3BqeXhCTFhCY2M?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "오세훈 “이 대통령, 청년들 거리 나서는 상황에 응답해야”",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQnNoR3pwSmpmOXJyUDBlTGRoWUFUbmtQc1BLVURFMUJBUnU1bnFlQlRfVUh1R1VsRG1ob2p4RWVSSFk5NlBMQkpHTWl3OWlLNklaS2prMnBjVUlGV1g2X3QxWUY2Z3BqeXhCTFhCY2M?oc=5",
+     "source": "미디어오늘",
+     "published": "2027-01-01T08:10:46+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "오세훈 “이 대통령, 청년들 거리 나서는 상황에 응답해야”",
+   "created_at": "2027-01-01T10:59:35.057626+00:00",
+   "updated_at": "2027-01-01T10:59:35.057626+00:00",
+   "score": 1
+  },
+  {
+   "id": "84aee7a5b4c7df07",
+   "title": "AI 중심대학 18곳에서 67곳으로 확대 추진",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZXdYX2dMVnBBbWpoR2UyZ2k0eHlxVDJCSU5haEhlVGc1a1Y1WVZhS2Q0QkV3dkQtZ1R2SzhXVmo2WlQyRHc4R3NPRnhBUWFkSGN6STlXUXhCaDE2eXc?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "AI 중심대학 18곳에서 67곳으로 확대 추진",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZXdYX2dMVnBBbWpoR2UyZ2k0eHlxVDJCSU5haEhlVGc1a1Y1WVZhS2Q0QkV3dkQtZ1R2SzhXVmo2WlQyRHc4R3NPRnhBUWFkSGN6STlXUXhCaDE2eXc?oc=5",
+     "source": "EBS",
+     "published": "2027-01-01T09:11:02+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "AI 중심대학 18곳에서 67곳으로 확대 추진",
+   "created_at": "2027-01-01T10:59:35.077040+00:00",
+   "updated_at": "2027-01-01T10:59:35.077040+00:00",
+   "score": 1
+  },
+  {
+   "id": "50ed3b0da4c2250d",
+   "title": "인천 영종구, 주민 정신건강 안전망 강화 박차",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLa1ZTYjhzaXRtck8tU2hWd2k0ZzB3UkNyMHZrOXpFRkhKbi1xWUJydFptUTVnRDJOUXNIbVlZbllfRjJyR2FoTEhJTE90a21aNzEwTk1KTExnalNYaVVkc3Y2c0E3VkJLdFJZ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강",
+    "안전"
+   ],
+   "articles": [
+    {
+     "title": "인천 영종구, 주민 정신건강 안전망 강화 박차",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLa1ZTYjhzaXRtck8tU2hWd2k0ZzB3UkNyMHZrOXpFRkhKbi1xWUJydFptUTVnRDJOUXNIbVlZbllfRjJyR2FoTEhJTE90a21aNzEwTk1KTExnalNYaVVkc3Y2c0E3VkJLdFJZ?oc=5",
+     "source": "일간투데이",
+     "published": "2027-01-01T10:36:49+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "인천 영종구, 주민 정신건강 안전망 강화 박차",
+   "created_at": "2027-01-01T10:59:35.107558+00:00",
+   "updated_at": "2027-01-01T10:59:35.107558+00:00",
+   "score": 2
+  },
+  {
+   "id": "a85b53fa292fca85",
+   "title": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1udnBwMzBiZlcwZk9mUlhZb0tTQzVseDdSaFo5aWVNdXBJeS1nZmVSNGNPSzRpSVo0U0RsUS1Dd1RZb2tpM3NOMkN2aUxkQ01BQmNuSVdVejdFOXpOSzRpa3lDZw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1udnBwMzBiZlcwZk9mUlhZb0tTQzVseDdSaFo5aWVNdXBJeS1nZmVSNGNPSzRpSVo0U0RsUS1Dd1RZb2tpM3NOMkN2aUxkQ01BQmNuSVdVejdFOXpOSzRpa3lDZw?oc=5",
+     "source": "포쓰저널",
+     "published": "2027-01-01T10:52:17+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+   "created_at": "2027-01-01T10:59:35.137971+00:00",
+   "updated_at": "2027-01-01T10:59:35.137971+00:00",
    "score": 1
   }
  ],

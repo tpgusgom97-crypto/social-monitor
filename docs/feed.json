@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:45:17.988182+00:00",
+ "generated_at": "2027-01-01T10:59:35.252529+00:00",
  "categories": [
   {
    "id": "사회_정책제도",
@@ -19,25 +19,25 @@
   }
  ],
  "stats": {
-  "total": 789,
+  "total": 740,
   "by_category": {
-   "사회_생활문화": 233,
-   "사회_정책제도": 243,
-   "사회_기술미디어": 212,
-   "사회_경제산업": 101
+   "사회_생활문화": 219,
+   "사회_정책제도": 228,
+   "사회_기술미디어": 201,
+   "사회_경제산업": 92
   },
   "top_keywords": [
    {
     "word": "ai",
-    "count": 170
+    "count": 164
    },
    {
     "word": "청년",
-    "count": 106
+    "count": 96
    },
    {
     "word": "새해",
-    "count": 71
+    "count": 70
    },
    {
     "word": "건강",
@@ -45,11 +45,433 @@
    },
    {
     "word": "인공지능",
-    "count": 61
+    "count": 59
    }
   ]
  },
  "issues": [
+  {
+   "id": "a85b53fa292fca85",
+   "title": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1udnBwMzBiZlcwZk9mUlhZb0tTQzVseDdSaFo5aWVNdXBJeS1nZmVSNGNPSzRpSVo0U0RsUS1Dd1RZb2tpM3NOMkN2aUxkQ01BQmNuSVdVejdFOXpOSzRpa3lDZw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1udnBwMzBiZlcwZk9mUlhZb0tTQzVseDdSaFo5aWVNdXBJeS1nZmVSNGNPSzRpSVo0U0RsUS1Dd1RZb2tpM3NOMkN2aUxkQ01BQmNuSVdVejdFOXpOSzRpa3lDZw?oc=5",
+     "source": "포쓰저널",
+     "published": "2027-01-01T10:52:17+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "재계 신년사 관통한 AI…기업 작동 원리까지 바꾼다",
+   "created_at": "2027-01-01T10:59:35.137971+00:00",
+   "updated_at": "2027-01-01T10:59:35.137971+00:00",
+   "score": 1
+  },
+  {
+   "id": "11c900462a721863",
+   "title": "‘시가 테슬라’ 반년만에 또 인상…모델3-Y 최대 170만원 올려",
+   "link": "https://www.donga.com/news/Economy/article/all/20270101/135302700/1",
+   "category": "사회_경제산업",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "‘시가 테슬라’ 반년만에 또 인상…모델3-Y 최대 170만원 올려",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135302700/1",
+     "source": "동아일보",
+     "published": "2027-01-01T07:38:00+00:00"
+    },
+    {
+     "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+     "link": "https://www.yna.co.kr/view/AKR20270101065500003",
+     "source": "연합뉴스",
+     "published": "2027-01-01T10:48:43+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "테슬라코리아가 새해 첫날부터 국내에서 판매하는 전기자동차 모델3와 모델Y의 가격을 최대 170만 원 인상했다. 지난해 4월과 7월에 이어 6개월 만에 또다시 국내 판매 가격을 올린 것이다.",
+   "created_at": "2027-01-01T09:03:50.540192+00:00",
+   "updated_at": "2027-01-01T10:59:35.122965+00:00",
+   "score": 3
+  },
+  {
+   "id": "50ed3b0da4c2250d",
+   "title": "인천 영종구, 주민 정신건강 안전망 강화 박차",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLa1ZTYjhzaXRtck8tU2hWd2k0ZzB3UkNyMHZrOXpFRkhKbi1xWUJydFptUTVnRDJOUXNIbVlZbllfRjJyR2FoTEhJTE90a21aNzEwTk1KTExnalNYaVVkc3Y2c0E3VkJLdFJZ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강",
+    "안전"
+   ],
+   "articles": [
+    {
+     "title": "인천 영종구, 주민 정신건강 안전망 강화 박차",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLa1ZTYjhzaXRtck8tU2hWd2k0ZzB3UkNyMHZrOXpFRkhKbi1xWUJydFptUTVnRDJOUXNIbVlZbllfRjJyR2FoTEhJTE90a21aNzEwTk1KTExnalNYaVVkc3Y2c0E3VkJLdFJZ?oc=5",
+     "source": "일간투데이",
+     "published": "2027-01-01T10:36:49+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "인천 영종구, 주민 정신건강 안전망 강화 박차",
+   "created_at": "2027-01-01T10:59:35.107558+00:00",
+   "updated_at": "2027-01-01T10:59:35.107558+00:00",
+   "score": 2
+  },
+  {
+   "id": "03af81bfab87d35d",
+   "title": "'세무사 수석', 애인·가족에게 AI계정 20여개 빌려 부정행위",
+   "link": "https://www.yna.co.kr/view/AKR20270101055500004",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "'세무사 수석', 애인·가족에게 AI계정 20여개 빌려 부정행위",
+     "link": "https://www.yna.co.kr/view/AKR20270101055500004",
+     "source": "연합뉴스",
+     "published": "2027-01-01T07:51:09+00:00"
+    },
+    {
+     "title": "‘세무사 수석’ 연인·가족 ‘AI 커닝’ 도왔나…“계정 20여개 활용”",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZDJpZWxJMEpDVE5sWDVTUjFMclJkT1VCcVByVXZZTXJVc2JGOTJzUjFoU3lVQzAySnhXOEIwR0VFYktONW9FUVRqbUkzMl9XYmhSalhfVGhveklNMnFEeVhVeWE0RzdTc3FrUmpxNkRsQQ?oc=5",
+     "source": "한겨레",
+     "published": "2027-01-01T07:57:00+00:00"
+    },
+    {
+     "title": "'AI 부정행위' 세무사 수석, 여친·가족 계정 20여개 동원 정황",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuY1dRV3dGb2k1cUpzbUJ2a3d0QXdROVByU21LMDJ5TlVmNDdaa2NjREsxRTJBRWFSYlJkQ0RjMXFVV1VxYWMza0FPRTZMVFE4RGFveUZPZkZyQjJTMjYzcGQ1QlBHVEN5NGxPMS00UQ?oc=5",
+     "source": "조세일보",
+     "published": "2027-01-01T08:08:07+00:00"
+    },
+    {
+     "title": "'AI 부정행위' 세무사 수석 합격자, 여자친구·가족 계정 20여 개 동원",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2OHlfZ1lLcnROOGkwakFyZHRZX0RMSEN6UUY2UTZoZzZTc1BBel9HdWxmM0RZYVBrdElDNVFyVU9PRlJPVE4yRG1WTnMzNldqU0xoeFNmYnNSSnc0QTA5Zm9LNHBkekZueG1ldHJB0gFzQVVfeXFMUGk4QWlXUUpQby1xS01CMThaUVMzbGl6Umt6X24xSTAyN09vYWloQzJSUEpEeEtmQXU5a204bENGWlJlTzJjYUZzeU1jeTc4UTBsRjBod210aDNVaHJVN1pVYzJNOUlhTkM0Y01janRHbDUwOA?oc=5",
+     "source": "한국일보",
+     "published": "2027-01-01T08:21:00+00:00"
+    },
+    {
+     "title": "[속보] ‘AI 부정행위’ 세무사 수석 합격자, 여자친구·가족 계정 20여개 빌려",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uY09nUXJEV0Q3U3BlbVBYeUpSUmF5bi1SRUZlWEU4RXRqR1hBOVk3eWFpTEhfSUYwSVRNWG9MWDVNeXJIal9CQzNKclM2UEtFT1p0dlk2Z1lGTTA0OVBWLWZrQ0NnbFk?oc=5",
+     "source": "강원도민일보",
+     "published": "2027-01-01T08:23:55+00:00"
+    },
+    {
+     "title": "[속보] ‘AI 부정행위’ 세무사 수석 합격자, 여친·가족 계정 20여개 빌려",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEt0LV9kVjlWNE5hR3hBN0Y1eHlGT1JRUHp3NnZRRDI0cjZTYm55b1g3cEZYZkhCbEFBWGk2NmZQYmlOd2Q5WjlKV0x6QW5xVzRfTTNWUVViamZmZ2xrTi1Od0c0VGNBenNEZmpiWWswZUdmOF8wWElvdXVZRGhaQ1VCeE5xWnJTUXdUTDZ3?oc=5",
+     "source": "국제신문",
+     "published": "2027-01-01T08:30:00+00:00"
+    },
+    {
+     "title": "세무사 수석 합격자, 여자친구·가족 AI 계정 빌려 범행",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FWXhGSW9KcHVyTjhmUUlvclQ5azRVWERVZGhOd1lvYVpmQUdadFl0dEFrd01zbnIwTmVMRDh1TS1UZ2syc1ZBUkxWT1ZLRE53QTA0WWtuSEFPUQ?oc=5",
+     "source": "한국경제",
+     "published": "2027-01-01T08:51:12+00:00"
+    },
+    {
+     "title": "'AI 부정행위' 세무사 수석, 여자친구·가족 계정 20여 개 빌려",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XNWtfX0Z1LXowUkI4RTB5TDdqY1NzQVI1aHgwRjM3VkdWSTZyVjBEcmQwazFpQUg4bkVTOW5oR2EzSTFBdGRrV1dESV9JelpGNUpqS2VLTmZCQW1jME94Q3lmQ1NfQURUUnpIUGVUTERYZ1VEbjNTb9IBeEFVX3lxTFB6MWktR055OHZucTRUZTZSa0dmVzVyNGhaMFpCbGw1YWRUZE1BRUxfcWlYUG1iYVh5YlFwOG9WSTE3aUdkNkdzNl8zZjVTYy1aN0stbHdwVHY1RFBINTBwT3BvanRSVlNLNG51azZ3ZVlIejlNZ2FWdA?oc=5",
+     "source": "MBC 뉴스",
+     "published": "2027-01-01T08:19:19+00:00"
+    },
+    {
+     "title": "세무사 수석, AI 계정 20여개 빌려…경찰, 연인 주거지 압수수색",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUkxfRkM1VlFGQUY3X0tMdU1UZVNUXzNJajZzNV82S0VNQ2RrU3FEOWMzOXhuRUhzQldESDVPZ3dCVVhmQkhQakNWaHlqOHNNd085RW12TTBDb3M?oc=5",
+     "source": "에너지경제신문",
+     "published": "2027-01-01T09:37:44+00:00"
+    },
+    {
+     "title": "‘세무냥이’, 여친· 가족 AI 계정 20여개 빌려 범행",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4YlZ6bWU3MDN6aTFDeXp1bmNDYk5VTnpfYVdDS3JJQXFENTZOZzloYkJJR3VRZlllRDlhaEFUZ3hSamZpanNQcjNGYVFmWWxk?oc=5",
+     "source": "문화일보",
+     "published": "2027-01-01T09:16:03+00:00"
+    }
+   ],
+   "source_count": 10,
+   "summary": "(서울=연합뉴스) 김채린 기자 = 세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자 한모(34)씨가 여자친구와 가족으로부터...",
+   "created_at": "2027-01-01T09:03:50.737283+00:00",
+   "updated_at": "2027-01-01T10:59:35.092380+00:00",
+   "score": 5
+  },
+  {
+   "id": "84aee7a5b4c7df07",
+   "title": "AI 중심대학 18곳에서 67곳으로 확대 추진",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZXdYX2dMVnBBbWpoR2UyZ2k0eHlxVDJCSU5haEhlVGc1a1Y1WVZhS2Q0QkV3dkQtZ1R2SzhXVmo2WlQyRHc4R3NPRnhBUWFkSGN6STlXUXhCaDE2eXc?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "AI 중심대학 18곳에서 67곳으로 확대 추진",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZXdYX2dMVnBBbWpoR2UyZ2k0eHlxVDJCSU5haEhlVGc1a1Y1WVZhS2Q0QkV3dkQtZ1R2SzhXVmo2WlQyRHc4R3NPRnhBUWFkSGN6STlXUXhCaDE2eXc?oc=5",
+     "source": "EBS",
+     "published": "2027-01-01T09:11:02+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "AI 중심대학 18곳에서 67곳으로 확대 추진",
+   "created_at": "2027-01-01T10:59:35.077040+00:00",
+   "updated_at": "2027-01-01T10:59:35.077040+00:00",
+   "score": 1
+  },
+  {
+   "id": "c0a6df41e586e1c9",
+   "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261230137700053",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261230137700053",
+     "source": "연합뉴스",
+     "published": "2026-12-31T01:01:03+00:00"
+    },
+    {
+     "title": "익산시, 청년·신중년 신규 채용기업 지원 확대…1인당 최대 840만 원",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOGYwZjN4dnBfWVRGOFJBZXc1ZWtDWG1yQTFWbWtNdXI1bXdyZTNCUFkyeTM4a3kwVVFYSG5iMFhKWjBnZGNZM080cUZyZW5ycUJnWVhMU1N0OTQ4?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T04:50:00+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bTJwaVVPazRrTGVqRmpBS1I5TVhabmZLMzVaZE45Q3BScFFITDBKMEJqenhNT29DcG56V3ZlQk5RbHI4b1dYWWFDZXlweE5HekFWbFRKa3RfbDROV1Rsam5aTXA2SFZ5LVQ4VUtVUQ?oc=5",
+     "source": "뉴스파이어",
+     "published": "2027-01-01T04:40:42+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9na3E4ekVhWkd5YkhhSjNvandXTC1HX2QtLXBIX1dYRENkbEh0Z2dXeGVWRDV6WlNzVUd0eE9qRTFza0Z3d3BiNjlyQnpvbGpxZGJUTXZudkpOTVU5aGkwSDk1dmJVVENzb0NfeGhKZTlKRnRj?oc=5",
+     "source": "글로벌뉴스통신GNA",
+     "published": "2027-01-01T06:18:02+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원 > 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40UzhVUXc2dVVDbGZSODQycmFYcUpkQkIzTTJaUkNkNGxrT0h0cGFDX0d6aS11c2VqS011MXRMOVVnRFUxSXpSQXp4RQ?oc=5",
+     "source": "더코리아",
+     "published": "2027-01-01T08:59:57+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82TFFBNTlmVWFBclF2M0dsOWkyOEFBYU5aQTFHWWdPWUhqV3h0NGpWOVprSjhxLW1seFJFWU5Sa0pYM2tuUG1oN0dwWFpsbEtUTy1SczdFY1N1TzRKMk9lY0RJYnMzdw?oc=5",
+     "source": "화성저널",
+     "published": "2027-01-01T08:45:11+00:00"
+    }
+   ],
+   "source_count": 6,
+   "summary": "(대구=연합뉴스) 이강일 기자 = 내년부터 대구에 주민등록을 둔 미취업 청년은 각종 자격증이나 어학시험 준비에 필요한 응시료를 1인당 최대 12...",
+   "created_at": "2026-12-31T01:19:18.789326+00:00",
+   "updated_at": "2027-01-01T10:59:35.073577+00:00",
+   "score": 4
+  },
+  {
+   "id": "bfa3a78e1b6faac4",
+   "title": "오세훈 “이 대통령, 청년들 거리 나서는 상황에 응답해야”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQnNoR3pwSmpmOXJyUDBlTGRoWUFUbmtQc1BLVURFMUJBUnU1bnFlQlRfVUh1R1VsRG1ob2p4RWVSSFk5NlBMQkpHTWl3OWlLNklaS2prMnBjVUlGV1g2X3QxWUY2Z3BqeXhCTFhCY2M?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "오세훈 “이 대통령, 청년들 거리 나서는 상황에 응답해야”",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQnNoR3pwSmpmOXJyUDBlTGRoWUFUbmtQc1BLVURFMUJBUnU1bnFlQlRfVUh1R1VsRG1ob2p4RWVSSFk5NlBMQkpHTWl3OWlLNklaS2prMnBjVUlGV1g2X3QxWUY2Z3BqeXhCTFhCY2M?oc=5",
+     "source": "미디어오늘",
+     "published": "2027-01-01T08:10:46+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "오세훈 “이 대통령, 청년들 거리 나서는 상황에 응답해야”",
+   "created_at": "2027-01-01T10:59:35.057626+00:00",
+   "updated_at": "2027-01-01T10:59:35.057626+00:00",
+   "score": 1
+  },
+  {
+   "id": "e28ec1c4fabee36f",
+   "title": "'세무냥이' 이어 '편입냥이'…경희대, AI 부정행위 의혹 조사",
+   "link": "https://www.yna.co.kr/view/AKR20261231054300061",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "'세무냥이' 이어 '편입냥이'…경희대, AI 부정행위 의혹 조사",
+     "link": "https://www.yna.co.kr/view/AKR20261231054300061",
+     "source": "연합뉴스",
+     "published": "2026-12-31T01:13:27+00:00"
+    },
+    {
+     "title": "‘세무냥이’, 여자친구·가족에게 AI 계정 20여개 빌려 시험 부정행위",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB0gFfQVVfeXFMTmRNNm0tT1k2aHlRWVU3RmJON3RMUlZJVktsOXhHNUp6N2hlYUVNUjRKNlNiTWppWk0zSVAyazU1MWJ0WVRqVXRqQzhHbnZaRWxuMEVQWU9tSkExeXBLU0E?oc=5",
+     "source": "경향신문",
+     "published": "2027-01-01T07:40:00+00:00"
+    },
+    {
+     "title": "세무냥이, 여자친구와 가족에게 AI 계정 20여개 빌렸다…‘부정행위 알고 대여’ 의혹",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IVF9UVHh0ZURNNUpFNGVmdklWdF96S2IxVkpOYXFScVRGQXlaalZ4VE9ySGxKMmhNcnd1MjdFbFJndExRdE1OVnoteFVEVmJEZU5Reg?oc=5",
+     "source": "JTBC",
+     "published": "2027-01-01T07:43:00+00:00"
+    },
+    {
+     "title": "세무냥이, 여친·가족에게 AI 계정 20여개 빌렸다…경찰, 공범 의혹 수사",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44c0U4NXFHZzJOdzJ5MWVSYnZCTmUtSmNqRS1RbVNJOVpMYnlHMEFFYWg3bllCeVJaRWNOYnhmOF9RajNTNDdoZG5oWGxYVnB1MW85ei1ON0J5VlE?oc=5",
+     "source": "경기일보",
+     "published": "2027-01-01T09:32:55+00:00"
+    },
+    {
+     "title": "`공범 없다`던 `AI 커닝` 세무냥이…여친·가족 계정 20여개 빌려 부정행위",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQklDeV92dmdBVWpTeF8tMXh0VEZNTHBQMURRY0VMUzBSd2ctQjJ3QW5lTDZQaXRvZVdGX3dubXJxYl9RU3hKVU00MVdTQjlSNmtnRXc3X1RaZXdTUE9YTjB3?oc=5",
+     "source": "매일신문",
+     "published": "2027-01-01T09:40:07+00:00"
+    },
+    {
+     "title": "‘세무냥이’, 여친·가족에게 구글·AI 계정 20여개 빌려 시험 부정행위 활용",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUldyWGV4SmhxLV9wU3Qyb2Zna1l3Wm5lWDZfNWtEVEM5dkR4NkpROHV0eUh5bFhHeGp6QnA2Ymc2VmNmVGdDVUh6amVoTW5qcDNtZUM4blRhUdIBX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB?oc=5",
+     "source": "경향신문",
+     "published": "2027-01-01T07:40:00+00:00"
+    }
+   ],
+   "source_count": 6,
+   "summary": "(용인=연합뉴스) 김지원 기자 = 경희대학교 국제캠퍼스는 지난해 12월 치러진 2026학년도 편입학 시험에서 한 응시자가 인공지능(AI) 기기를...",
+   "created_at": "2026-12-31T01:19:19.065857+00:00",
+   "updated_at": "2027-01-01T10:59:35.053674+00:00",
+   "score": 5
+  },
+  {
+   "id": "492c78cd6b16b2d7",
+   "title": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BejcxTW9KaVJSRGJnbnA1ejJTTzNYWjJ6aWo3bzJSaWhoVnZ2bEVvbjlDbnI1VXNyZjRrc2JHaGIxaVY1cU9xZnY1ZjVOcmx0enE3MDVXLVp1Vm9PRlNQMGlR?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "교통",
+    "복지",
+    "시행",
+    "의료",
+    "정책",
+    "제도",
+    "주거",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BejcxTW9KaVJSRGJnbnA1ejJTTzNYWjJ6aWo3bzJSaWhoVnZ2bEVvbjlDbnI1VXNyZjRrc2JHaGIxaVY1cU9xZnY1ZjVOcmx0enE3MDVXLVp1Vm9PRlNQMGlR?oc=5",
+     "source": "매일신문",
+     "published": "2026-12-30T06:40:03+00:00"
+    },
+    {
+     "title": "2027년 대구 생활, 무엇이 달라지나요?",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWa2E0WW90cmRjclpocjI5YVdFZjV4MU1tN2NYZzBpcGp6Sk05VUJHMVcyS3hKNWFHSnU0Y0RON291dWp1QVlYWlpMRmg0WHVTc1E4NXdaRWdmZWNTRi1MT0VCdw?oc=5",
+     "source": "시사뉴스",
+     "published": "2026-12-30T11:54:35+00:00"
+    },
+    {
+     "title": "부산시, 2027년 달라지는 부산생활 발표...시민 생활 바꾸는 50개 정책 시행",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pbUJYMEU1NUU5ZnIwY0hzY2hEMkh0cXpjZUxNdm1ZUDJEU2tZNGc4SkJzdkJYVHdlcmtIWktXSDJtZw?oc=5",
+     "source": "브레이크뉴스",
+     "published": "2026-12-30T23:47:00+00:00"
+    },
+    {
+     "title": "부산시, ‘2027년 달라지는 부산생활’ 공개…청년·복지·교통 등 50개 정책 변화",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RZWRsVEo0UmxPSFZFbE9Ma0xXNmJPY2FYQXRQR2RHSmJuNmdUV3h0SGZqUC1tM2FtaE5hQi1NRnlmYXpRTi1WVDR2dHFDQ3VpTmllUkJ3bVpENWlXbUN4dXo0Yw?oc=5",
+     "source": "www.nsenior.co.kr",
+     "published": "2026-12-31T01:09:33+00:00"
+    },
+    {
+     "title": "새해 대구 생활 이렇게 바뀐다… 혼인지원금 100만 원·공공배달앱 ‘땡겨요’ 전환",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5udTRSRDZQQWxvZEdDa0FkQXYtRUxaYmZaOVRVZFdzQnBrazVRSjJ6OUhvQVpZbi1DT0pEa1pqN0N1R21fWTlGbzhkUDAta0JuazhKUzA2WF93QkZPbEUtT1hINm55ME0?oc=5",
+     "source": "영남경제",
+     "published": "2026-12-30T06:15:36+00:00"
+    },
+    {
+     "title": "혼인 지원금 100만 원·첫째아 1000만 원…2027년 달라지는 대구의 일상",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1saHpnbVR4RlVZbkNlLVpoMWtpODllNHh6QTd5a2VFSWppZm1IT09PQmVsWTNFWUYzVjhsZjNjd1VXLWpfcHkwSks2TFhwQmZSdmJ4WGh2OERvdnV5eDItYm5IWGFqV1E?oc=5",
+     "source": "이로운넷",
+     "published": "2026-12-30T07:57:16+00:00"
+    },
+    {
+     "title": "부산시, 2027년 달라지는 부산생활 발표…청년·출산·복지·교통 등 50개 정책 바뀐다",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84LThnQ3hncDRWQ3FEcEdseDdUUWNySGJ5OEEzdFBfMXNHVndZemliY1JfLTdBWjU5QUUzcDRIOFh0ZnRNWU9MMTRyVE9lMGxkc215UXN6NDctbi1mTWl5emlXbEc3WTU2OFg0bEtqNA?oc=5",
+     "source": "웰페어뉴스",
+     "published": "2026-12-31T02:47:44+00:00"
+    },
+    {
+     "title": "2027년 새해부터 달라지는 환경·기후에너지 제도와 정책",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RUFoyNUZ5VU5ZQkpkZnlsZVd4Yk4xYURYSkplZGJpMmtNdG54N1JFYUpaSGtZTHdxWENrTHRxMld5V0t0ckl2eU5VYktUTU5TVGcweFZINFQwRUxObnk1WE5kcUV5TnJMbDA3ZnRQbFHSAXRBVV95cUxOMFdJYzNEaF9DbE1kdUJOQVRLdVNuNzJiVEdwLTAyUjR0SlppblRSQkxZSllCZXpYdE1VWFBxMnpQTHo3eFpOTWRRcmlvU2xwVGE3d0V2YW1JVVZJZk5NN2NTdnBWY0R3Q3pxM29QY1Z4bURudw?oc=5",
+     "source": "우먼타임스",
+     "published": "2026-12-31T00:10:04+00:00"
+    },
+    {
+     "title": "대구시 ‘2027 달라지는 제도’ ,일상에 도움이 되는 제도와 정책",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZVmJVMkU3ZmdDdm80NXoyRVlNRnpzQmVZQks5bmljZGZ4ZnBaUXA4Z3RlVUdFUW8xYWZjSjRtXy1uSEJFTElqN2Y4M19MYXk0bktVeU80aG5WLWZ3MjRMVXNIUThRdHpIS3R1NA?oc=5",
+     "source": "저널25방송",
+     "published": "2026-12-31T01:23:12+00:00"
+    },
+    {
+     "title": "새해 내 생활을 바꿀 정책 350건…일자리부터 결혼·육아·노후까지",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWQ5dHduaDM1aVlaZGlqcTVkVmV2NXBGeTlRcUZkYWtnTGtpMXo1OHI5c18zVG04dlNZSXFSWENHa214UlB6YUtBWHp1RFo0RVpHdnJqTTYwYVNRamI4RUJyMFlqMVpmSnJJdGpKdmZqQlRwRE42R01Na0szel9HRGJIdm1vUHlRZnc?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T05:45:22+00:00"
+    },
+    {
+     "title": "2027년 달라지는 일상…일자리·주거·복지 등 350개 정책",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMnJ3Z1FTalNJUTg2Z2kyYjlCblI2eHpLZDFFWFIzSXlfMDgxOERKMGgycDd2RmJPam02TGxzQ0hqbURQa1VnZkVEVk02b2dfRUlTVlpsOFZRZk1rRjlpa1d3VzNjbENkWVlldVRB?oc=5",
+     "source": "뉴스후플러스",
+     "published": "2026-12-31T08:05:00+00:00"
+    },
+    {
+     "title": "2027년 달라지는 청년 정책…자산·주거·일자리 지원 확대",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zTV9oOW1adTNLRlN0NHIteDdGX0FFb2lHSVpNc2FDRTRSVVRlMU1aVXRoclUzSTN2dXdqcWVzeUszVEZraVViUTZEYVN6VURBTTNrMng4eVJGLV9ITm1FZDY2c0FRYWFlZ2lEb2l6VV9pblHSAXZBVV95cUxOdE9HckFwSF9qWW54MklnYWRhRGRzSVY0QVBfSkdwWmtZblA1djZjYUNUdmJBenZqZlBqemZoYlJ5Ui1uS0Jkb1BQVTNYVE4yUElDdUtNYXZIa2EzQXBSalRvTnJlZlVhVmIyeG5LMTFfZGxBN2hR?oc=5",
+     "source": "LG헬로비전",
+     "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+     "title": "2027년부터 달라지는 청년 정책 총정리: 월세 지원 확대·전세임대 한도 2배·휴게소 커피 2000원 이하 🏠",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxV1BsZkVfTFlubUpJblp0aHhERGh3T1FRRDZEMzZIMThIZklXY1NJRF90d0ZaVTlmMjFicF81WEFXVzBxOXJfUGV3TmJudmo5VHBz?oc=5",
+     "source": "뉴닉",
+     "published": "2026-12-31T10:26:00+00:00"
+    },
+    {
+     "title": "2027년 달라지는 '주요 정책'들...청년·결혼·출산·육아 지원 확대",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Y3V6cGJaWW5obWlWc29iUVN3d3lvYUdXdkQ0LXdwRHp2NDg0bWQ5TjVTcXZLZ3E4VWRGdEluRklLRFp2RzFvU2psT2RfcUh4dnpTVDQxRmFjQjNkNS0xeVhwc3YtU0k?oc=5",
+     "source": "전북의소리",
+     "published": "2026-12-31T21:29:03+00:00"
+    },
+    {
+     "title": "2027년 대구 생활, 무엇이 달라지나요",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqQVhodkNyRGtBMGZsZ1l0R0hPNzJvUmY0QkE2bHMtSzVrSzEzbFV6bEV5dGE4SGZuNjFhWjR6Qm53LTQ0QkpETmwtV1ZZV3lBRkJ6bDUzcnI3T09WLW43VGlVNjlFMEs4dFE?oc=5",
+     "source": "의정일보",
+     "published": "2026-12-31T14:40:00+00:00"
+    },
+    {
+     "title": "의원 초진료 2만원 시대…새해 달라지는 의료·제약 정책",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YSS1sWHBnVmxYQXlXQmJ1cnY4OVhuaExOcUZDQlhINlZEWXo1Yk1yTldIOGVPNFg0TG9hSndoeGJKTDZvRF96Q1FxUF9UOC1IZXo2NE9vWUtySXZOclVZQ1ZRQ0ZPRUpwM3p5R0J3QWxSUQ?oc=5",
+     "source": "메디칼타임즈",
+     "published": "2026-12-31T15:00:00+00:00"
+    },
+    {
+     "title": "2027년 일상 속 내 생활을 바꿀 혜택, 새해 달라지는 정책 350건을 한눈에",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcUFOTi1HZEg2REg1SnVhclVkSTd4cW5XRnF4M0huaWFuSHhCQ1hGbjlWRFRmNWFSdmEzVkVvOUlUdnNNYXgyazhGNlI4OTE5NXFSWHdsWWZveVdEcnJxU2dnZWZnQlMxdm1YUE12MnQ3OFgz?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T07:26:50+00:00"
+    }
+   ],
+   "source_count": 17,
+   "summary": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
+   "created_at": "2026-12-30T22:26:15.693291+00:00",
+   "updated_at": "2027-01-01T10:59:35.053065+00:00",
+   "score": 5
+  },
   {
    "id": "b253d53dd86b0e37",
    "title": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
@@ -727,53 +1149,6 @@
    "score": 3
   },
   {
-   "id": "e28ec1c4fabee36f",
-   "title": "'세무냥이' 이어 '편입냥이'…경희대, AI 부정행위 의혹 조사",
-   "link": "https://www.yna.co.kr/view/AKR20261231054300061",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "'세무냥이' 이어 '편입냥이'…경희대, AI 부정행위 의혹 조사",
-     "link": "https://www.yna.co.kr/view/AKR20261231054300061",
-     "source": "연합뉴스",
-     "published": "2026-12-31T01:13:27+00:00"
-    },
-    {
-     "title": "‘세무냥이’, 여자친구·가족에게 AI 계정 20여개 빌려 시험 부정행위",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB0gFfQVVfeXFMTmRNNm0tT1k2aHlRWVU3RmJON3RMUlZJVktsOXhHNUp6N2hlYUVNUjRKNlNiTWppWk0zSVAyazU1MWJ0WVRqVXRqQzhHbnZaRWxuMEVQWU9tSkExeXBLU0E?oc=5",
-     "source": "경향신문",
-     "published": "2027-01-01T07:40:00+00:00"
-    },
-    {
-     "title": "세무냥이, 여자친구와 가족에게 AI 계정 20여개 빌렸다…‘부정행위 알고 대여’ 의혹",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IVF9UVHh0ZURNNUpFNGVmdklWdF96S2IxVkpOYXFScVRGQXlaalZ4VE9ySGxKMmhNcnd1MjdFbFJndExRdE1OVnoteFVEVmJEZU5Reg?oc=5",
-     "source": "JTBC",
-     "published": "2027-01-01T07:43:00+00:00"
-    },
-    {
-     "title": "세무냥이, 여친·가족에게 AI 계정 20여개 빌렸다…경찰, 공범 의혹 수사",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44c0U4NXFHZzJOdzJ5MWVSYnZCTmUtSmNqRS1RbVNJOVpMYnlHMEFFYWg3bllCeVJaRWNOYnhmOF9RajNTNDdoZG5oWGxYVnB1MW85ei1ON0J5VlE?oc=5",
-     "source": "경기일보",
-     "published": "2027-01-01T09:32:55+00:00"
-    },
-    {
-     "title": "`공범 없다`던 `AI 커닝` 세무냥이…여친·가족 계정 20여개 빌려 부정행위",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNQklDeV92dmdBVWpTeF8tMXh0VEZNTHBQMURRY0VMUzBSd2ctQjJ3QW5lTDZQaXRvZVdGX3dubXJxYl9RU3hKVU00MVdTQjlSNmtnRXc3X1RaZXdTUE9YTjB3?oc=5",
-     "source": "매일신문",
-     "published": "2027-01-01T09:40:07+00:00"
-    }
-   ],
-   "source_count": 5,
-   "summary": "(용인=연합뉴스) 김지원 기자 = 경희대학교 국제캠퍼스는 지난해 12월 치러진 2026학년도 편입학 시험에서 한 응시자가 인공지능(AI) 기기를...",
-   "created_at": "2026-12-31T01:19:19.065857+00:00",
-   "updated_at": "2027-01-01T10:45:11.165896+00:00",
-   "score": 5
-  },
-  {
    "id": "fc0177959d2c0f14",
    "title": "군산 상가서 불…고립자 2명 자력 탈출·1명 구조",
    "link": "https://www.yna.co.kr/view/AKR20270101061300055",
@@ -812,77 +1187,6 @@
    "created_at": "2027-01-01T10:45:11.084412+00:00",
    "updated_at": "2027-01-01T10:45:11.084412+00:00",
    "score": 1
-  },
-  {
-   "id": "03af81bfab87d35d",
-   "title": "'세무사 수석', 애인·가족에게 AI계정 20여개 빌려 부정행위",
-   "link": "https://www.yna.co.kr/view/AKR20270101055500004",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "'세무사 수석', 애인·가족에게 AI계정 20여개 빌려 부정행위",
-     "link": "https://www.yna.co.kr/view/AKR20270101055500004",
-     "source": "연합뉴스",
-     "published": "2027-01-01T07:51:09+00:00"
-    },
-    {
-     "title": "‘세무사 수석’ 연인·가족 ‘AI 커닝’ 도왔나…“계정 20여개 활용”",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZDJpZWxJMEpDVE5sWDVTUjFMclJkT1VCcVByVXZZTXJVc2JGOTJzUjFoU3lVQzAySnhXOEIwR0VFYktONW9FUVRqbUkzMl9XYmhSalhfVGhveklNMnFEeVhVeWE0RzdTc3FrUmpxNkRsQQ?oc=5",
-     "source": "한겨레",
-     "published": "2027-01-01T07:57:00+00:00"
-    },
-    {
-     "title": "'AI 부정행위' 세무사 수석, 여친·가족 계정 20여개 동원 정황",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuY1dRV3dGb2k1cUpzbUJ2a3d0QXdROVByU21LMDJ5TlVmNDdaa2NjREsxRTJBRWFSYlJkQ0RjMXFVV1VxYWMza0FPRTZMVFE4RGFveUZPZkZyQjJTMjYzcGQ1QlBHVEN5NGxPMS00UQ?oc=5",
-     "source": "조세일보",
-     "published": "2027-01-01T08:08:07+00:00"
-    },
-    {
-     "title": "'AI 부정행위' 세무사 수석 합격자, 여자친구·가족 계정 20여 개 동원",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2OHlfZ1lLcnROOGkwakFyZHRZX0RMSEN6UUY2UTZoZzZTc1BBel9HdWxmM0RZYVBrdElDNVFyVU9PRlJPVE4yRG1WTnMzNldqU0xoeFNmYnNSSnc0QTA5Zm9LNHBkekZueG1ldHJB0gFzQVVfeXFMUGk4QWlXUUpQby1xS01CMThaUVMzbGl6Umt6X24xSTAyN09vYWloQzJSUEpEeEtmQXU5a204bENGWlJlTzJjYUZzeU1jeTc4UTBsRjBod210aDNVaHJVN1pVYzJNOUlhTkM0Y01janRHbDUwOA?oc=5",
-     "source": "한국일보",
-     "published": "2027-01-01T08:21:00+00:00"
-    },
-    {
-     "title": "[속보] ‘AI 부정행위’ 세무사 수석 합격자, 여자친구·가족 계정 20여개 빌려",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uY09nUXJEV0Q3U3BlbVBYeUpSUmF5bi1SRUZlWEU4RXRqR1hBOVk3eWFpTEhfSUYwSVRNWG9MWDVNeXJIal9CQzNKclM2UEtFT1p0dlk2Z1lGTTA0OVBWLWZrQ0NnbFk?oc=5",
-     "source": "강원도민일보",
-     "published": "2027-01-01T08:23:55+00:00"
-    },
-    {
-     "title": "[속보] ‘AI 부정행위’ 세무사 수석 합격자, 여친·가족 계정 20여개 빌려",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEt0LV9kVjlWNE5hR3hBN0Y1eHlGT1JRUHp3NnZRRDI0cjZTYm55b1g3cEZYZkhCbEFBWGk2NmZQYmlOd2Q5WjlKV0x6QW5xVzRfTTNWUVViamZmZ2xrTi1Od0c0VGNBenNEZmpiWWswZUdmOF8wWElvdXVZRGhaQ1VCeE5xWnJTUXdUTDZ3?oc=5",
-     "source": "국제신문",
-     "published": "2027-01-01T08:30:00+00:00"
-    },
-    {
-     "title": "세무사 수석 합격자, 여자친구·가족 AI 계정 빌려 범행",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FWXhGSW9KcHVyTjhmUUlvclQ5azRVWERVZGhOd1lvYVpmQUdadFl0dEFrd01zbnIwTmVMRDh1TS1UZ2syc1ZBUkxWT1ZLRE53QTA0WWtuSEFPUQ?oc=5",
-     "source": "한국경제",
-     "published": "2027-01-01T08:51:12+00:00"
-    },
-    {
-     "title": "'AI 부정행위' 세무사 수석, 여자친구·가족 계정 20여 개 빌려",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XNWtfX0Z1LXowUkI4RTB5TDdqY1NzQVI1aHgwRjM3VkdWSTZyVjBEcmQwazFpQUg4bkVTOW5oR2EzSTFBdGRrV1dESV9JelpGNUpqS2VLTmZCQW1jME94Q3lmQ1NfQURUUnpIUGVUTERYZ1VEbjNTb9IBeEFVX3lxTFB6MWktR055OHZucTRUZTZSa0dmVzVyNGhaMFpCbGw1YWRUZE1BRUxfcWlYUG1iYVh5YlFwOG9WSTE3aUdkNkdzNl8zZjVTYy1aN0stbHdwVHY1RFBINTBwT3BvanRSVlNLNG51azZ3ZVlIejlNZ2FWdA?oc=5",
-     "source": "MBC 뉴스",
-     "published": "2027-01-01T08:19:19+00:00"
-    },
-    {
-     "title": "세무사 수석, AI 계정 20여개 빌려…경찰, 연인 주거지 압수수색",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUkxfRkM1VlFGQUY3X0tMdU1UZVNUXzNJajZzNV82S0VNQ2RrU3FEOWMzOXhuRUhzQldESDVPZ3dCVVhmQkhQakNWaHlqOHNNd085RW12TTBDb3M?oc=5",
-     "source": "에너지경제신문",
-     "published": "2027-01-01T09:37:44+00:00"
-    }
-   ],
-   "source_count": 9,
-   "summary": "(서울=연합뉴스) 김채린 기자 = 세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자 한모(34)씨가 여자친구와 가족으로부터...",
-   "created_at": "2027-01-01T09:03:50.737283+00:00",
-   "updated_at": "2027-01-01T10:45:11.056681+00:00",
-   "score": 5
   },
   {
    "id": "03f3ec8b30f845de",
@@ -1484,125 +1788,6 @@
    "score": 1
   },
   {
-   "id": "492c78cd6b16b2d7",
-   "title": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BejcxTW9KaVJSRGJnbnA1ejJTTzNYWjJ6aWo3bzJSaWhoVnZ2bEVvbjlDbnI1VXNyZjRrc2JHaGIxaVY1cU9xZnY1ZjVOcmx0enE3MDVXLVp1Vm9PRlNQMGlR?oc=5",
-   "category": "사회_정책제도",
-   "keywords": [
-    "교통",
-    "복지",
-    "시행",
-    "의료",
-    "정책",
-    "제도",
-    "주거",
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BejcxTW9KaVJSRGJnbnA1ejJTTzNYWjJ6aWo3bzJSaWhoVnZ2bEVvbjlDbnI1VXNyZjRrc2JHaGIxaVY1cU9xZnY1ZjVOcmx0enE3MDVXLVp1Vm9PRlNQMGlR?oc=5",
-     "source": "매일신문",
-     "published": "2026-12-30T06:40:03+00:00"
-    },
-    {
-     "title": "2027년 대구 생활, 무엇이 달라지나요?",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWa2E0WW90cmRjclpocjI5YVdFZjV4MU1tN2NYZzBpcGp6Sk05VUJHMVcyS3hKNWFHSnU0Y0RON291dWp1QVlYWlpMRmg0WHVTc1E4NXdaRWdmZWNTRi1MT0VCdw?oc=5",
-     "source": "시사뉴스",
-     "published": "2026-12-30T11:54:35+00:00"
-    },
-    {
-     "title": "부산시, 2027년 달라지는 부산생활 발표...시민 생활 바꾸는 50개 정책 시행",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pbUJYMEU1NUU5ZnIwY0hzY2hEMkh0cXpjZUxNdm1ZUDJEU2tZNGc4SkJzdkJYVHdlcmtIWktXSDJtZw?oc=5",
-     "source": "브레이크뉴스",
-     "published": "2026-12-30T23:47:00+00:00"
-    },
-    {
-     "title": "부산시, ‘2027년 달라지는 부산생활’ 공개…청년·복지·교통 등 50개 정책 변화",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RZWRsVEo0UmxPSFZFbE9Ma0xXNmJPY2FYQXRQR2RHSmJuNmdUV3h0SGZqUC1tM2FtaE5hQi1NRnlmYXpRTi1WVDR2dHFDQ3VpTmllUkJ3bVpENWlXbUN4dXo0Yw?oc=5",
-     "source": "www.nsenior.co.kr",
-     "published": "2026-12-31T01:09:33+00:00"
-    },
-    {
-     "title": "새해 대구 생활 이렇게 바뀐다… 혼인지원금 100만 원·공공배달앱 ‘땡겨요’ 전환",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5udTRSRDZQQWxvZEdDa0FkQXYtRUxaYmZaOVRVZFdzQnBrazVRSjJ6OUhvQVpZbi1DT0pEa1pqN0N1R21fWTlGbzhkUDAta0JuazhKUzA2WF93QkZPbEUtT1hINm55ME0?oc=5",
-     "source": "영남경제",
-     "published": "2026-12-30T06:15:36+00:00"
-    },
-    {
-     "title": "혼인 지원금 100만 원·첫째아 1000만 원…2027년 달라지는 대구의 일상",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1saHpnbVR4RlVZbkNlLVpoMWtpODllNHh6QTd5a2VFSWppZm1IT09PQmVsWTNFWUYzVjhsZjNjd1VXLWpfcHkwSks2TFhwQmZSdmJ4WGh2OERvdnV5eDItYm5IWGFqV1E?oc=5",
-     "source": "이로운넷",
-     "published": "2026-12-30T07:57:16+00:00"
-    },
-    {
-     "title": "부산시, 2027년 달라지는 부산생활 발표…청년·출산·복지·교통 등 50개 정책 바뀐다",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84LThnQ3hncDRWQ3FEcEdseDdUUWNySGJ5OEEzdFBfMXNHVndZemliY1JfLTdBWjU5QUUzcDRIOFh0ZnRNWU9MMTRyVE9lMGxkc215UXN6NDctbi1mTWl5emlXbEc3WTU2OFg0bEtqNA?oc=5",
-     "source": "웰페어뉴스",
-     "published": "2026-12-31T02:47:44+00:00"
-    },
-    {
-     "title": "2027년 새해부터 달라지는 환경·기후에너지 제도와 정책",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RUFoyNUZ5VU5ZQkpkZnlsZVd4Yk4xYURYSkplZGJpMmtNdG54N1JFYUpaSGtZTHdxWENrTHRxMld5V0t0ckl2eU5VYktUTU5TVGcweFZINFQwRUxObnk1WE5kcUV5TnJMbDA3ZnRQbFHSAXRBVV95cUxOMFdJYzNEaF9DbE1kdUJOQVRLdVNuNzJiVEdwLTAyUjR0SlppblRSQkxZSllCZXpYdE1VWFBxMnpQTHo3eFpOTWRRcmlvU2xwVGE3d0V2YW1JVVZJZk5NN2NTdnBWY0R3Q3pxM29QY1Z4bURudw?oc=5",
-     "source": "우먼타임스",
-     "published": "2026-12-31T00:10:04+00:00"
-    },
-    {
-     "title": "대구시 ‘2027 달라지는 제도’ ,일상에 도움이 되는 제도와 정책",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZVmJVMkU3ZmdDdm80NXoyRVlNRnpzQmVZQks5bmljZGZ4ZnBaUXA4Z3RlVUdFUW8xYWZjSjRtXy1uSEJFTElqN2Y4M19MYXk0bktVeU80aG5WLWZ3MjRMVXNIUThRdHpIS3R1NA?oc=5",
-     "source": "저널25방송",
-     "published": "2026-12-31T01:23:12+00:00"
-    },
-    {
-     "title": "새해 내 생활을 바꿀 정책 350건…일자리부터 결혼·육아·노후까지",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWQ5dHduaDM1aVlaZGlqcTVkVmV2NXBGeTlRcUZkYWtnTGtpMXo1OHI5c18zVG04dlNZSXFSWENHa214UlB6YUtBWHp1RFo0RVpHdnJqTTYwYVNRamI4RUJyMFlqMVpmSnJJdGpKdmZqQlRwRE42R01Na0szel9HRGJIdm1vUHlRZnc?oc=5",
-     "source": "대한민국 정책브리핑",
-     "published": "2026-12-31T05:45:22+00:00"
-    },
-    {
-     "title": "2027년 달라지는 일상…일자리·주거·복지 등 350개 정책",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMnJ3Z1FTalNJUTg2Z2kyYjlCblI2eHpLZDFFWFIzSXlfMDgxOERKMGgycDd2RmJPam02TGxzQ0hqbURQa1VnZkVEVk02b2dfRUlTVlpsOFZRZk1rRjlpa1d3VzNjbENkWVlldVRB?oc=5",
-     "source": "뉴스후플러스",
-     "published": "2026-12-31T08:05:00+00:00"
-    },
-    {
-     "title": "2027년 달라지는 청년 정책…자산·주거·일자리 지원 확대",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zTV9oOW1adTNLRlN0NHIteDdGX0FFb2lHSVpNc2FDRTRSVVRlMU1aVXRoclUzSTN2dXdqcWVzeUszVEZraVViUTZEYVN6VURBTTNrMng4eVJGLV9ITm1FZDY2c0FRYWFlZ2lEb2l6VV9pblHSAXZBVV95cUxOdE9HckFwSF9qWW54MklnYWRhRGRzSVY0QVBfSkdwWmtZblA1djZjYUNUdmJBenZqZlBqemZoYlJ5Ui1uS0Jkb1BQVTNYVE4yUElDdUtNYXZIa2EzQXBSalRvTnJlZlVhVmIyeG5LMTFfZGxBN2hR?oc=5",
-     "source": "LG헬로비전",
-     "published": "2026-12-31T15:00:00+00:00"
-    },
-    {
-     "title": "2027년부터 달라지는 청년 정책 총정리: 월세 지원 확대·전세임대 한도 2배·휴게소 커피 2000원 이하 🏠",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxV1BsZkVfTFlubUpJblp0aHhERGh3T1FRRDZEMzZIMThIZklXY1NJRF90d0ZaVTlmMjFicF81WEFXVzBxOXJfUGV3TmJudmo5VHBz?oc=5",
-     "source": "뉴닉",
-     "published": "2026-12-31T10:26:00+00:00"
-    },
-    {
-     "title": "2027년 달라지는 '주요 정책'들...청년·결혼·출산·육아 지원 확대",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Y3V6cGJaWW5obWlWc29iUVN3d3lvYUdXdkQ0LXdwRHp2NDg0bWQ5TjVTcXZLZ3E4VWRGdEluRklLRFp2RzFvU2psT2RfcUh4dnpTVDQxRmFjQjNkNS0xeVhwc3YtU0k?oc=5",
-     "source": "전북의소리",
-     "published": "2026-12-31T21:29:03+00:00"
-    },
-    {
-     "title": "2027년 대구 생활, 무엇이 달라지나요",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqQVhodkNyRGtBMGZsZ1l0R0hPNzJvUmY0QkE2bHMtSzVrSzEzbFV6bEV5dGE4SGZuNjFhWjR6Qm53LTQ0QkpETmwtV1ZZV3lBRkJ6bDUzcnI3T09WLW43VGlVNjlFMEs4dFE?oc=5",
-     "source": "의정일보",
-     "published": "2026-12-31T14:40:00+00:00"
-    },
-    {
-     "title": "의원 초진료 2만원 시대…새해 달라지는 의료·제약 정책",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YSS1sWHBnVmxYQXlXQmJ1cnY4OVhuaExOcUZDQlhINlZEWXo1Yk1yTldIOGVPNFg0TG9hSndoeGJKTDZvRF96Q1FxUF9UOC1IZXo2NE9vWUtySXZOclVZQ1ZRQ0ZPRUpwM3p5R0J3QWxSUQ?oc=5",
-     "source": "메디칼타임즈",
-     "published": "2026-12-31T15:00:00+00:00"
-    }
-   ],
-   "source_count": 16,
-   "summary": "2027년 새해부터 달라지는 대구 생활…대구시, 32개 정책 발표",
-   "created_at": "2026-12-30T22:26:15.693291+00:00",
-   "updated_at": "2027-01-01T10:45:10.411818+00:00",
-   "score": 5
-  },
-  {
    "id": "9938a9b24bd1f153",
    "title": "佛, 신분증 온라인 발급 중단…스웨덴 \"약국·편의점서 현금 써라\"",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVT0JrT09CS25ENkNkWUQxM0VPSXJONG5JUy1qZHFxdTFRTmFSdk83bjFYX2M4MVdYX1pBTVVLcThkVExjQUNrRW00aGhWakNNR0JpMmxsUS1BUQ?oc=5",
@@ -1621,52 +1806,6 @@
    "created_at": "2027-01-01T09:03:51.260193+00:00",
    "updated_at": "2027-01-01T09:03:51.260193+00:00",
    "score": 1
-  },
-  {
-   "id": "c0a6df41e586e1c9",
-   "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
-   "link": "https://www.yna.co.kr/view/AKR20261230137700053",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
-     "link": "https://www.yna.co.kr/view/AKR20261230137700053",
-     "source": "연합뉴스",
-     "published": "2026-12-31T01:01:03+00:00"
-    },
-    {
-     "title": "익산시, 청년·신중년 신규 채용기업 지원 확대…1인당 최대 840만 원",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOGYwZjN4dnBfWVRGOFJBZXc1ZWtDWG1yQTFWbWtNdXI1bXdyZTNCUFkyeTM4a3kwVVFYSG5iMFhKWjBnZGNZM080cUZyZW5ycUJnWVhMU1N0OTQ4?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T04:50:00+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bTJwaVVPazRrTGVqRmpBS1I5TVhabmZLMzVaZE45Q3BScFFITDBKMEJqenhNT29DcG56V3ZlQk5RbHI4b1dYWWFDZXlweE5HekFWbFRKa3RfbDROV1Rsam5aTXA2SFZ5LVQ4VUtVUQ?oc=5",
-     "source": "뉴스파이어",
-     "published": "2027-01-01T04:40:42+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9na3E4ekVhWkd5YkhhSjNvandXTC1HX2QtLXBIX1dYRENkbEh0Z2dXeGVWRDV6WlNzVUd0eE9qRTFza0Z3d3BiNjlyQnpvbGpxZGJUTXZudkpOTVU5aGkwSDk1dmJVVENzb0NfeGhKZTlKRnRj?oc=5",
-     "source": "글로벌뉴스통신GNA",
-     "published": "2027-01-01T06:18:02+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원 > 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40UzhVUXc2dVVDbGZSODQycmFYcUpkQkIzTTJaUkNkNGxrT0h0cGFDX0d6aS11c2VqS011MXRMOVVnRFUxSXpSQXp4RQ?oc=5",
-     "source": "더코리아",
-     "published": "2027-01-01T08:59:57+00:00"
-    }
-   ],
-   "source_count": 5,
-   "summary": "(대구=연합뉴스) 이강일 기자 = 내년부터 대구에 주민등록을 둔 미취업 청년은 각종 자격증이나 어학시험 준비에 필요한 응시료를 1인당 최대 12...",
-   "created_at": "2026-12-31T01:19:18.789326+00:00",
-   "updated_at": "2027-01-01T09:03:51.251352+00:00",
-   "score": 4
   },
   {
    "id": "a845cdff0a359172",
@@ -2399,26 +2538,6 @@
    "created_at": "2026-12-31T22:52:21.052411+00:00",
    "updated_at": "2027-01-01T09:03:50.560728+00:00",
    "score": 3
-  },
-  {
-   "id": "11c900462a721863",
-   "title": "‘시가 테슬라’ 반년만에 또 인상…모델3-Y 최대 170만원 올려",
-   "link": "https://www.donga.com/news/Economy/article/all/20270101/135302700/1",
-   "category": "사회_경제산업",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "‘시가 테슬라’ 반년만에 또 인상…모델3-Y 최대 170만원 올려",
-     "link": "https://www.donga.com/news/Economy/article/all/20270101/135302700/1",
-     "source": "동아일보",
-     "published": "2027-01-01T07:38:00+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "테슬라코리아가 새해 첫날부터 국내에서 판매하는 전기자동차 모델3와 모델Y의 가격을 최대 170만 원 인상했다. 지난해 4월과 7월에 이어 6개월 만에 또다시 국내 판매 가격을 올린 것이다.",
-   "created_at": "2027-01-01T09:03:50.540192+00:00",
-   "updated_at": "2027-01-01T09:03:50.540192+00:00",
-   "score": 1
   },
   {
    "id": "b173bdc2d8199579",
