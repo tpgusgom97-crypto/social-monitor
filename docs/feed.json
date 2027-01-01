@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:58:34.012344+00:00",
+ "generated_at": "2027-01-01T19:04:34.198019+00:00",
  "categories": [
   {
    "id": "사회_정책제도",
@@ -19,37 +19,1189 @@
   }
  ],
  "stats": {
-  "total": 793,
+  "total": 722,
   "by_category": {
-   "사회_생활문화": 236,
-   "사회_정책제도": 255,
-   "사회_기술미디어": 203,
-   "사회_경제산업": 99
+   "사회_생활문화": 206,
+   "사회_정책제도": 236,
+   "사회_기술미디어": 194,
+   "사회_경제산업": 86
   },
   "top_keywords": [
    {
     "word": "ai",
-    "count": 172
+    "count": 164
    },
    {
     "word": "청년",
-    "count": 97
+    "count": 88
    },
    {
     "word": "새해",
-    "count": 76
+    "count": 68
    },
    {
     "word": "건강",
-    "count": 63
+    "count": 59
    },
    {
     "word": "인공지능",
-    "count": 62
+    "count": 58
    }
   ]
  },
  "issues": [
+  {
+   "id": "f57f78f85dd24f17",
+   "title": "충남 태안·홍성서부에 대설경보",
+   "link": "https://www.yna.co.kr/view/AKR20270102001300527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "충남 태안·홍성서부에 대설경보",
+     "link": "https://www.yna.co.kr/view/AKR20270102001300527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T16:23:08+00:00"
+    },
+    {
+     "title": "충남 태안·홍성서부에 대설경보 해제",
+     "link": "https://www.yna.co.kr/view/AKR20270102003300527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T18:44:11+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(대전=연합뉴스) 기상청은 2일 오전 1시 20분을 기해 태안·홍성서부에 대설경보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T16:58:33.322104+00:00",
+   "updated_at": "2027-01-01T19:04:34.075421+00:00",
+   "score": 2
+  },
+  {
+   "id": "8db807600da11848",
+   "title": "대전에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270102002200527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "대전에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270102002200527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T17:32:25+00:00"
+    },
+    {
+     "title": "대전에 대설주의보 해제",
+     "link": "https://www.yna.co.kr/view/AKR20270102003200527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T18:43:49+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(대전=연합뉴스) 기상청은 2일 오전 2시 20분을 기해 대전에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T19:04:33.972003+00:00",
+   "updated_at": "2027-01-01T19:04:34.063841+00:00",
+   "score": 2
+  },
+  {
+   "id": "73d3403d90f7f70c",
+   "title": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CLUwxNEpNNXRXS0lSMUpoNXh5a3EtX2R0VFRIVjFzU2Q3bEtBa0QtQzQ1ejI2aktMcEw5NU45eTJZYXY1a3NfWmRBSVNwcjhDNzVGbUUydkxUcEHSAWBBVV95cUxQZ1Z4WXlzNXpfS252ZHRBbHYyMmRldndsVmQ1QURCdWNzd1RBVzZUNk5iME5RTDcxVFdEeFNfNzU0OWRnU2ZSZUYtU3BHQ3B2VmVzbXlmb3BxM0paSEw0MXo?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CLUwxNEpNNXRXS0lSMUpoNXh5a3EtX2R0VFRIVjFzU2Q3bEtBa0QtQzQ1ejI2aktMcEw5NU45eTJZYXY1a3NfWmRBSVNwcjhDNzVGbUUydkxUcEHSAWBBVV95cUxQZ1Z4WXlzNXpfS252ZHRBbHYyMmRldndsVmQ1QURCdWNzd1RBVzZUNk5iME5RTDcxVFdEeFNfNzU0OWRnU2ZSZUYtU3BHQ3B2VmVzbXlmb3BxM0paSEw0MXo?oc=5",
+     "source": "연합뉴스",
+     "published": "2027-01-01T18:28:59+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포",
+   "created_at": "2027-01-01T19:04:34.052087+00:00",
+   "updated_at": "2027-01-01T19:04:34.052087+00:00",
+   "score": 1
+  },
+  {
+   "id": "755fd143d49b2482",
+   "title": "美 뉴욕주, AI 규제 강화…중대 안전사고 발생 시 72시간 내 신고 의무화",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QYy11c3g2WVFqRTM1LVhoMlZNcWFPNG5RUFp0Yk84aHRvRzVkZklsT3IyeUFScFktU3FyNDJPTEo2dktUbUZEclMwNVU3aGRR?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "美 뉴욕주, AI 규제 강화…중대 안전사고 발생 시 72시간 내 신고 의무화",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QYy11c3g2WVFqRTM1LVhoMlZNcWFPNG5RUFp0Yk84aHRvRzVkZklsT3IyeUFScFktU3FyNDJPTEo2dktUbUZEclMwNVU3aGRR?oc=5",
+     "source": "블루밍비트",
+     "published": "2027-01-01T18:22:09+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "美 뉴욕주, AI 규제 강화…중대 안전사고 발생 시 72시간 내 신고 의무화",
+   "created_at": "2027-01-01T19:04:34.040220+00:00",
+   "updated_at": "2027-01-01T19:04:34.040220+00:00",
+   "score": 1
+  },
+  {
+   "id": "d039577a1074f8f0",
+   "title": "경북 울릉도·독도에 대설경보…포항 등 3곳 건조주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270101034800527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "경북 울릉도·독도에 대설경보…포항 등 3곳 건조주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270101034800527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T01:58:03+00:00"
+    },
+    {
+     "title": "경북 울릉도·독도에 대설주의보 해제",
+     "link": "https://www.yna.co.kr/view/AKR20270101068200527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T12:03:30+00:00"
+    },
+    {
+     "title": "경북 울릉도·독도에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270102002900527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T18:02:54+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "(대구=연합뉴스) 기상청은 1일 오전 11시를 기해 울릉도·독도에 대설경보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T03:03:40.284494+00:00",
+   "updated_at": "2027-01-01T19:04:34.031323+00:00",
+   "score": 2
+  },
+  {
+   "id": "4d568ef6c23f1510",
+   "title": "익산·완주·진안·무주에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270102002800527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "익산·완주·진안·무주에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270102002800527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T17:54:59+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(전주=연합뉴스) 기상청은 2일 오전 2시 50분을 기해 익산·완주·진안·무주에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T19:04:34.019410+00:00",
+   "updated_at": "2027-01-01T19:04:34.019410+00:00",
+   "score": 1
+  },
+  {
+   "id": "d61198f6626e05e8",
+   "title": "[패트롤] 양평군의회-의왕시의회-의정부시의회-하남시의회",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHcEg0SVBKNkFOclJzMXlIREd4ODl0bHhPTWdkMERhNXh3anJ4bTRacmFpUVpLQkxua0dCRW1qdjdTeVVkcmttTmNjMmsyY1dkdE9DN0JDZFd5VUk?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[패트롤] 양평군의회-의왕시의회-의정부시의회-하남시의회",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHcEg0SVBKNkFOclJzMXlIREd4ODl0bHhPTWdkMERhNXh3anJ4bTRacmFpUVpLQkxua0dCRW1qdjdTeVVkcmttTmNjMmsyY1dkdE9DN0JDZFd5VUk?oc=5",
+     "source": "에너지경제신문",
+     "published": "2027-01-01T17:51:52+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[패트롤] 양평군의회-의왕시의회-의정부시의회-하남시의회",
+   "created_at": "2027-01-01T19:04:34.007466+00:00",
+   "updated_at": "2027-01-01T19:04:34.007466+00:00",
+   "score": 1
+  },
+  {
+   "id": "75c1b95a71186a51",
+   "title": "충남 금산에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270102002600527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "충남 금산에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270102002600527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T17:44:03+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(대전=연합뉴스) 기상청은 2일 오전 2시 40분을 기해 금산에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T19:04:33.995502+00:00",
+   "updated_at": "2027-01-01T19:04:33.995502+00:00",
+   "score": 1
+  },
+  {
+   "id": "13aac6eda7e66028",
+   "title": "충남 서산에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270101069300527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "충남 서산에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270101069300527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T12:33:51+00:00"
+    },
+    {
+     "title": "충남 서산·당진에 대설주의보 해제",
+     "link": "https://www.yna.co.kr/view/AKR20270102002400527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T17:32:39+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "(대전=연합뉴스) 기상청은 1일 오후 9시 30분을 기해 서산에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T13:14:01.377490+00:00",
+   "updated_at": "2027-01-01T19:04:33.984312+00:00",
+   "score": 2
+  },
+  {
+   "id": "cd27714a91e408e3",
+   "title": "가족 간병 청년, 주민센터·청년미래센터서 돌봄 상담",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xNXM4UFhUZEV3QzlSZXdWcnpXQTdHZEZJTVlwcjJ5d01hWG5SZUdTUnpzOXVnSzdfTm5NWmJUQmozSmYzUDA1TVZyMnJCOTlmRjh0YWdnbG1MZE1pOE5qLUdMWDJwUQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "가족",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "가족 간병 청년, 주민센터·청년미래센터서 돌봄 상담",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xNXM4UFhUZEV3QzlSZXdWcnpXQTdHZEZJTVlwcjJ5d01hWG5SZUdTUnpzOXVnSzdfTm5NWmJUQmozSmYzUDA1TVZyMnJCOTlmRjh0YWdnbG1MZE1pOE5qLUdMWDJwUQ?oc=5",
+     "source": "비건뉴스",
+     "published": "2027-01-01T17:29:37+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "가족 간병 청년, 주민센터·청년미래센터서 돌봄 상담",
+   "created_at": "2027-01-01T19:04:33.959731+00:00",
+   "updated_at": "2027-01-01T19:04:33.959731+00:00",
+   "score": 2
+  },
+  {
+   "id": "b253d53dd86b0e37",
+   "title": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNzhvRk1SRjZfdF9wQVN1OGdWRVFWVzNkTFc2MXc1QkU3czZhVlk0VzJRZ1V0VXVHV3hGRkdiR2w0MGJWN0ZobVVoOUNOelVlV2VZ0gFYQVVfeXFMTXRKRmRFdFRMbHRyc2NqLUJDUlJvMzZvNzI5cGFuQ3lpYzZlNTN0d1VmbUxQRHlReWhvaFloQ25NQ0EzZ3o4bXBBTGNUNUl3cnJCbkJqNjgyWA?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "개인정보"
+   ],
+   "articles": [
+    {
+     "title": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNzhvRk1SRjZfdF9wQVN1OGdWRVFWVzNkTFc2MXc1QkU3czZhVlk0VzJRZ1V0VXVHV3hGRkdiR2w0MGJWN0ZobVVoOUNOelVlV2VZ0gFYQVVfeXFMTXRKRmRFdFRMbHRyc2NqLUJDUlJvMzZvNzI5cGFuQ3lpYzZlNTN0d1VmbUxQRHlReWhvaFloQ25NQ0EzZ3o4bXBBTGNUNUl3cnJCbkJqNjgyWA?oc=5",
+     "source": "SBS Biz",
+     "published": "2027-01-01T02:27:00+00:00"
+    },
+    {
+     "title": "서울대 이메일 이용자 개인정보 유출…유지보수 업체 침해사고",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZVpKYmZLZXFUeVBrMG5aTVNLMEVPNHNOaHVucDlOOGkwT2xuU00zRkE1RW5RZmplRzFrb2xQd0tCOEljSW9jWnVWVU5JMkVLYk04Y2NaaVJ6d9IBX0FVX3lxTE9tNWxULV9nbEhuMHBCc205a0l5V0htX1VIVEJzMTEyRDVUNTIyb0NtMG9GZ3dhZk51VVZROXF4U3ZqVFNPSVpxZTU1c1lhZ3V6d1VjVWtuS0dQa0N3cjVz?oc=5",
+     "source": "경향신문",
+     "published": "2027-01-01T02:28:00+00:00"
+    },
+    {
+     "title": "서울대 이메일도 뚫렸다…이름·소속 등 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HdmJVR2FxVWF6X2U4bUZwS180Rm1pRGNLOU5ESmljazQ5ZFhmVW1qRVVrWXRpTUIxZ0p1WGhnTWlfbWxJWVFWaElXSjBMQm1VNWfSAVNBVV95cUxQeXY0eV9fQmh4RkNNRjlwUjdLNm5PR3lRQ0Z6TDZscTh3WFc3ZVNuTjFoZmlWbjl0VVpxemRwcFJJUjVRMHVYSmY4dlFqU3dfZEVoZw?oc=5",
+     "source": "서울경제",
+     "published": "2027-01-01T02:41:49+00:00"
+    },
+    {
+     "title": "서울대 구글 메일 이용자 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPRnRWR3lZczhvVlB2SnEycS1SMGNrRmpyMjNkb0I5aVB5SThWQkpSSEJiUUZLRFdSR0ZUbW5ETC1tRU1CcmFib21iQTVfMm1QbkNLZ19qZ2hnVWNUOVdHZjBfcm9KZw?oc=5",
+     "source": "비건뉴스",
+     "published": "2027-01-01T06:54:53+00:00"
+    },
+    {
+     "title": "서울대 구글 메일 이용자 이름·소속 학과 등 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UcXp6UlBUeDREUEktM0FUOWR6cHF2SEo1YTd4WFFFZmczb1pQMWZ2cGpESHBhNEgwRm5QbzZBR2ZHaVFhSUc5c3dYcjZiS0VHMHFRNkM3Vll5ZWxpNGpFVmVieFg4c01EUjVGYVZvUm85TWI0NzNNWNIBeEFVX3lxTE41TWFnS0F4aHNVNkJmY0NscWJYUEVBTkRPUlJKYk1QSzZ5MElUUTdyZVExNHk2RlNnZnlFeGtuZFRRYWlyV2N4VUl4RkZ2ODdYZEtwOUl4U1QwOGJsY1ZKWkVCTFg5VnFPbkF2bVozWjlGM0FKNHRNdA?oc=5",
+     "source": "MBC 뉴스",
+     "published": "2027-01-01T04:05:53+00:00"
+    },
+    {
+     "title": "서울대 구글메일 이용자 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkxVdEdKUkdJTF9TZkd4anVnYUw3dElTVnFrdEpJRExDUk9Jd2gzbDdIOUY3NFJmU2hkUWxoZFlQNFhkbTV0cXFrS1Q0bHNEbjdBaVFmaXBlYm9lQ21aeUtvelQzSWN6LUgwNEJMUVZVWHdJZ1hvSzZmRWRpNmItTzIzUU1IU3h1ZlgyVjd3?oc=5",
+     "source": "국제신문",
+     "published": "2027-01-01T09:17:00+00:00"
+    },
+    {
+     "title": "서울대 구글 연동 이메일 이용자 개인정보 유출 [자막뉴스]",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INGJKei1pa3VBdzBETnZPdnhrdnhqd3hXN0ZpdnVfSTQxMG5WSkRGYUszaEh4WnNKQkhwaGVhbC1MR3RrWGdqdUNqVk91NW9jd0UtZEZJS0RwWFo3OEHSAWNBVV95cUxPR04tUHYxTTFscmtHcHFQS1NFT2x0QzVzZDUwcXhsTjQyMEI1S2hyODNCZU83bVpMLWR3STdQT0tEVXQtazF4V2ZJQTJnQVpEOFdEREVvQzJBZklhcU10OEtrS3M?oc=5",
+     "source": "채널A",
+     "published": "2027-01-01T09:23:00+00:00"
+    },
+    {
+     "title": "서울대 잇단 개인정보 유출…자유전공학부 1974명 정보 2년 가까이 노출(종합)",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52a01VTGJkV2M1TnEwSVhteUU1NXJIQW1BSUJFcjYwMjRfU0YxUG1nd1hwU0ZzSEE2TEl2RTJVMnBqd0hxNV9zRTZzY2RMTDhRM2lvbDNOSHUwajFsLXpaMGVfTkE?oc=5",
+     "source": "뉴스1",
+     "published": "2027-01-01T09:28:58+00:00"
+    },
+    {
+     "title": "서울대, 한달만 또 개인정보 유출…구글 메일·깃허브 잇단 구멍",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JNU5TWVI5WC0waDktcHVKQTBLODVTQVpicjdhUTdjU3ppNXc0VDgybVJoSXVUWVI2bTJMeUdNM0FGWHlEMXBQME4tUkhDNDF2QllIb1dPTjBPSXRhZjdMQWdnSGthNGQwc00tekFmWQ?oc=5",
+     "source": "전남일보|진일보",
+     "published": "2027-01-01T09:38:39+00:00"
+    },
+    {
+     "title": "서울대 또 개인정보 유출…학생 1,974명 학적정보도 2년 가까이 노출",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Jd3pmd3RVdnlyVC1uNmlyZVUwSEFZQ0FKd256SDkzMmVNbTFEZUpQMEVnRGprcnYwbmc0Z1plYlc2aWFWOGtORU1saERhN2dqTjd4Y2tzZ2dJZFZQeU4wRw?oc=5",
+     "source": "KBC광주방송",
+     "published": "2027-01-01T10:33:04+00:00"
+    },
+    {
+     "title": "서울대 또 개인정보 유출… 이름·소속·이메일 등 유출",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUUVBd1pQMHBaOFJnb2xKeVNjQVZTeUFGZ1hQbV9qTmpaNDJTT2x6NTBtQzZkQ1pGeUl2MzRwWWhyVm8wS1VCN2Z5MHdOcFRNeW1CeGFlVTVvQ19vWnIySEplcXkwcTdHemc?oc=5",
+     "source": "천지일보",
+     "published": "2027-01-01T10:39:38+00:00"
+    },
+    {
+     "title": "9개월 전 경고 놓친 서울대…개인정보 줄줄이 유출, 관리 책임 도마",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xbllxa0pJemJMR09TTy1vMWYtT0hKUGRma1o4T2MzcWI5cTJYdlRqZllobHBSSnVwMFNnd09pSGRhQ1F5a0JIVDlwSDZKeHZfMnJpUGVKb045Zw?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": "2027-01-01T11:00:12+00:00"
+    },
+    {
+     "title": "서울대 구글 이메일 이용자 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cUtxQUhyaHA3ekl0UkJldTRGZjZfM0ZRUUNuVkZsOF9YdWJHZ3gzUDhKRmVqM1k1NGFiWVdveWFJRm1ScmViNngxU0otaVBmWVBBTk9rSVNfeE5GN29IUGU4UXdZdw?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T08:06:00+00:00"
+    },
+    {
+     "title": "서울대 개인정보 유출 잇따라…학생 1974명 정보 23개월간 무방비 노출",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05U2ZLX2c1bi1RNkk3TklnTnVoWEZRbExPWWE4Vm52ODZMX0FnUE5mZEd5N3Q1UldJZVhPSTJoR3k0c1BoUlZBTDhOaVlPRVJqY2gwTEVPclRmVUhpS2tLeEJjNXBBY19ZcWhJ?oc=5",
+     "source": "현대경제",
+     "published": "2027-01-01T17:17:19+00:00"
+    }
+   ],
+   "source_count": 14,
+   "summary": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
+   "created_at": "2027-01-01T03:03:40.832379+00:00",
+   "updated_at": "2027-01-01T19:04:33.950231+00:00",
+   "score": 4
+  },
+  {
+   "id": "2b4bb31f4a4d536d",
+   "title": "4.6조 마중물 최정상급 '프런티어 AI' 개발 본격화",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3VW53VTh0T3hwTDZDd1I5eDYwVV9GdzA4T0VVcmNlSHJrQ0U1YVRzbU81enc5TzRReVgwOFFmX1ktZVd4RFZDRDFrOWhmVUtfUGp4R3hGWlFYTGtkUGFvTmQ3dXZyZ0lNeG9UR1pWei0yTk9scVE?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "4.6조 마중물 최정상급 '프런티어 AI' 개발 본격화",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3VW53VTh0T3hwTDZDd1I5eDYwVV9GdzA4T0VVcmNlSHJrQ0U1YVRzbU81enc5TzRReVgwOFFmX1ktZVd4RFZDRDFrOWhmVUtfUGp4R3hGWlFYTGtkUGFvTmQ3dXZyZ0lNeG9UR1pWei0yTk9scVE?oc=5",
+     "source": "YTN",
+     "published": "2027-01-01T16:41:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "4.6조 마중물 최정상급 '프런티어 AI' 개발 본격화",
+   "created_at": "2027-01-01T19:04:33.937992+00:00",
+   "updated_at": "2027-01-01T19:04:33.937992+00:00",
+   "score": 1
+  },
+  {
+   "id": "82291fbe27f8cc84",
+   "title": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVWhpZ3pGYWhzeHpCOF9aUmh5aVdTZG55T01WalJBUmw4OHJLLWpqVm5XRUt0cFd2Sm5xOG5RRWw3VFJ5THVVUWNfMUNDa2RfX1FRdm94TUFaZDMzNnZlblREZHU?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVWhpZ3pGYWhzeHpCOF9aUmh5aVdTZG55T01WalJBUmw4OHJLLWpqVm5XRUt0cFd2Sm5xOG5RRWw3VFJ5THVVUWNfMUNDa2RfX1FRdm94TUFaZDMzNnZlblREZHU?oc=5",
+     "source": "주간동아",
+     "published": "2026-12-30T22:00:02+00:00"
+    },
+    {
+     "title": "카카오 AI 비서 ‘하츠’ 수익 모델은… 선물하기와 카카오페이 연동?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OM2haN3dZR0VtS1NGaktzSk51X2VOdzMxc2djTHRWNVF0TXNibUtpcVVnQTZVcHM1S05nbzQtNWhEVy1BSVVsLUFyMmFxUVRqVTNINkY0WHhjOG00d1ZuZzVUaHNfVkdYV2tWVGdn?oc=5",
+     "source": "이코노미톡뉴스",
+     "published": "2026-12-30T23:02:07+00:00"
+    },
+    {
+     "title": "'AI 국가유산 해설사'와 함께 만나는 경복궁…해설 시범 운영",
+     "link": "https://www.yna.co.kr/view/AKR20261231098700005",
+     "source": "연합뉴스",
+     "published": "2026-12-31T05:18:55+00:00"
+    },
+    {
+     "title": "국가유산청, 경복궁에서 인공지능(AI) 해설서비스 시범 운영",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Vbk1neV9LV0tQY1RsUlRWbXBXUklIaFpzZ1haanpud2pPamJvMzBCdXFsZmZocFk1bVBhSU5QdkZVa2hOa2RVdllRd3QtYm9VRm9XMnp6eERlTVUzLW9OcENXSENLejdlZW11UHlITjl6VlRs?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T16:36:30+00:00"
+    }
+   ],
+   "source_count": 4,
+   "summary": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
+   "created_at": "2026-12-30T22:26:16.623470+00:00",
+   "updated_at": "2027-01-01T19:04:33.937151+00:00",
+   "score": 5
+  },
+  {
+   "id": "31f014a370c1792e",
+   "title": "청년 임대주택 청약도 AI 시대…11건 중 1건 '집지켜' 이용",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvRm5EN29idnUxdzMwSElSWllTeHBHRV9RS19wZGVrZXpqR1lERF9ILTVfMFpqX1ZCQ0hSWnVINFBaMEJ4Q1JBNTRTbU1kVnFEdGtHc05JOFRmNVZRRjlsSXpDT0JycFJXeGfSAW9BVV95cUxOVnUxdnUxOU9wZEZnYnIzTXBMNXBvUnN6YnhIckdtc1AxS0RqcDgxUWRWZWg1V2N1Skw5TXFrYy04UDU3QTJCUWk4bFFTZ1p0QVpSREZLT2pYcHljY0dMaE00cng1OW5GX1ZCbTN4REE?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "청년 임대주택 청약도 AI 시대…11건 중 1건 '집지켜' 이용",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvRm5EN29idnUxdzMwSElSWllTeHBHRV9RS19wZGVrZXpqR1lERF9ILTVfMFpqX1ZCQ0hSWnVINFBaMEJ4Q1JBNTRTbU1kVnFEdGtHc05JOFRmNVZRRjlsSXpDT0JycFJXeGfSAW9BVV95cUxOVnUxdnUxOU9wZEZnYnIzTXBMNXBvUnN6YnhIckdtc1AxS0RqcDgxUWRWZWg1V2N1Skw5TXFrYy04UDU3QTJCUWk4bFFTZ1p0QVpSREZLT2pYcHljY0dMaE00cng1OW5GX1ZCbTN4REE?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-31T10:00:00+00:00"
+    },
+    {
+     "title": "청년 임대주택 신청도 AI로…집지켜, LH 서울 청약 9% 지원",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LdTN3VHBLcWhUbEpXd3ViWWtod1Bmcl9JbnRoQ2ZoYXhsY25LcU9odUZGRGF4WEFlZ2xlejdrSXdESHNxZXhmRmVodzhnSjRBVnhKLWg2QkVWTXZWTzhyQlh5N3IzVTJ3clZv0gFvQVVfeXFMT2VzRFpVMjNSdEh6eDdXS2xjX3UwYnRKa29CaVRXOWlwRkpzZVV5SE1Md3N0aG10aVR1ejNmQnRFeWgtRzhEc05lcGk5allZQUxmUzZXdzlOVFExVlFvc3hhVHk4N1JFR1BwOVNtRmxJ?oc=5",
+     "source": "한스경제",
+     "published": "2027-01-01T05:15:00+00:00"
+    },
+    {
+     "title": "[칼럼] AI 시대 줄어드는 청년 일자리…제주도정, 창업 생태계 조성에 과감히 투자해 청년 유출 막아야",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VS0RNREo2QnpIWUVwWW13SzVjSmhxX0tERjVsdFVwMGhGNm5TWXdSYUZQZmdvNzhQcjNGVWFMSVlKSGpULVc5b0lTcU9aMUFxTkpjWVdlbHFLR1ZXVTk0Q0lMeTZscVhKVDRv0gFvQVVfeXFMTzRjZ2tyMzhfbGRGN1RXQ0NneTdaVXliQmNPNFhkRFJxU0JoRlpUMjIxbVJ2Zk50SzQxSnRmZnpIOGlKYllCR1lSWjA2eGJIN3FFdUFxaThXbjZlOF9SNWZ0aVFxRjE4aDRpdkRzMVFB?oc=5",
+     "source": "제주뉴스",
+     "published": "2027-01-01T16:23:28+00:00"
+    }
+   ],
+   "source_count": 3,
+   "summary": "청년 임대주택 청약도 AI 시대…11건 중 1건 '집지켜' 이용",
+   "created_at": "2026-12-31T13:13:46.458271+00:00",
+   "updated_at": "2027-01-01T19:04:33.931963+00:00",
+   "score": 3
+  },
+  {
+   "id": "e36c4c2443d30d99",
+   "title": "함께 가꾸는 깨끗한 농촌, 클린농촌 만들기!",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWtSQVlwN1JsOWxMaUEyUWZFdEZBYVZwaWlFLVRjbUduQ2lIM24tSTNNd0VoUEIxdlRSRnN4bHpYdUhZZl9meVNWYkVjd3pMc2haNzhrdVdmWlQzaV9FVEplVTQwUHdnRTFKWkwwNHROMl91OEpacS1YZ3VwYXBYRHVmdVdfQTJz?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "함께 가꾸는 깨끗한 농촌, 클린농촌 만들기!",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWtSQVlwN1JsOWxMaUEyUWZFdEZBYVZwaWlFLVRjbUduQ2lIM24tSTNNd0VoUEIxdlRSRnN4bHpYdUhZZl9meVNWYkVjd3pMc2haNzhrdVdmWlQzaV9FVEplVTQwUHdnRTFKWkwwNHROMl91OEpacS1YZ3VwYXBYRHVmdVdfQTJz?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T15:52:06+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "함께 가꾸는 깨끗한 농촌, 클린농촌 만들기!",
+   "created_at": "2027-01-01T19:04:33.919208+00:00",
+   "updated_at": "2027-01-01T19:04:33.919208+00:00",
+   "score": 1
+  },
+  {
+   "id": "073ffff19c2c0f6a",
+   "title": "\"AI로 근본부터 재설계\" \"판 바꿔 신시장 개척하라\"",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeGdHcG11YzBHRmJsNFZMYkdrVElsSnE5WXVGTUlrWlgyY29OcWM4UEhIcmdMeTZQUEVqQWZyMXNIaTBsOFk0VWJNR0NfbVpiSkpGT3ZZM09iM1IzLW8yTnB0UVlQazlnZjhBdVpnUDRVVHdSeWxDTWdhakpZWVBZZXU1aVl6TDdDVGZNalNUTQ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "\"AI로 근본부터 재설계\" \"판 바꿔 신시장 개척하라\"",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeGdHcG11YzBHRmJsNFZMYkdrVElsSnE5WXVGTUlrWlgyY29OcWM4UEhIcmdMeTZQUEVqQWZyMXNIaTBsOFk0VWJNR0NfbVpiSkpGT3ZZM09iM1IzLW8yTnB0UVlQazlnZjhBdVpnUDRVVHdSeWxDTWdhakpZWVBZZXU1aVl6TDdDVGZNalNUTQ?oc=5",
+     "source": "조선일보",
+     "published": "2027-01-01T15:44:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "\"AI로 근본부터 재설계\" \"판 바꿔 신시장 개척하라\"",
+   "created_at": "2027-01-01T19:04:33.906777+00:00",
+   "updated_at": "2027-01-01T19:04:33.906777+00:00",
+   "score": 1
+  },
+  {
+   "id": "e3b6e61a0c155fd2",
+   "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "개인정보",
+    "건강",
+    "보안",
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-30T18:50:22+00:00"
+    },
+    {
+     "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uV2F3NGZlTFlmUEsySzJjZ1Q3MlhDcnhRa2FtQVdleVU5UzY3TTd3eXZvV2ktSGtnQTNOc3dWRXg0X2VKMUIzdG9QQ1dDNlNwd2pGaXNRVG5MTGxmU1RXVHo1dWplS2dkeWM3cw?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-30T21:21:13+00:00"
+    },
+    {
+     "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOOGZNOW05ZTBPS0E1SHFicU9CVFNqTWlvWkE5eDFpaWprUWFUbGNYcVk5Z2s2Si1IOXplQkVLUzh1WThPUlItRVR0Q1RMMEszZlE4cndFYWhsM29Fd2w1UXZTSHA3NW9WY09hdA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-31T00:05:50+00:00"
+    },
+    {
+     "title": "삼진제약, 사이버 공격에 개인정보 유출 정황…피해 범위 조사",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbmt1cW42NUtuWkc3d0o3MWZRZjhQM1NFZFd4MHpsVjlTSFo2NFNhaVdFOUgwMnYwMFMxSDl0LVdjcHVhbGpxYl9IelpMRkl2VXRacWlkZ0YwSXRk?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T00:12:00+00:00"
+    },
+    {
+     "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSUkxd3U4a0Z0UFVMMlFGUE5NUzJPWVotNGR1ZkRGNDFmd1ZhQi1BZUEtMTViR0gtcmZiaWdWQVIxdlY2N2R4ZWhBRUp0Sm55RmpyajI5b29iNWFoMkcxY1JKX0RVeVQ3U3ZR?oc=5",
+     "source": "보안뉴스",
+     "published": "2026-12-31T03:22:01+00:00"
+    },
+    {
+     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFd3TXpPQ3NVTV9YUHBGNVNiTEFJbEF2dHBKWE9nVUI4Z2tjQkRkSGRzanVTQVlfek5BWFVESnZFUTRlM0FqVlZPT1hmR2wyWFlVUHlMMXJRWjJvRlAzd0psZHI1LXNaRGl2cA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-31T07:18:11+00:00"
+    },
+    {
+     "title": "KFC코리아, 외부 해킹에 개인정보 유출.. 전·현직 임직원 정보 털려",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERG5Cem1DREJvYVdjamNzUS1tY1VsRzBXRU4wMEo3UE9oTHhLRGZ1ODlJZV9SQ0RTcG9uM01YdVEySzluMkFtZVoxWFFYVFhRYUlEd0N0RUN1Zw?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": "2026-12-31T08:05:34+00:00"
+    },
+    {
+     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231146551030",
+     "source": "연합뉴스",
+     "published": "2026-12-31T09:27:34+00:00"
+    },
+    {
+     "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
+     "source": "보안뉴스",
+     "published": "2026-12-31T09:37:30+00:00"
+    },
+    {
+     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xcjFabXJQUlZ6QjdaT1RsVTdYRmRrREVtYlo2QWptOXVRc0F1X3ltWmNLZkVPeC02UHEwb3VWVmNGbENMYjVndzJuUGc1QTdjamVhbHhNVlJxRkVhbkpvOHcxRE5zQTdXbmc?oc=5",
+     "source": "SBS 뉴스",
+     "published": "2026-12-31T09:47:49+00:00"
+    },
+    {
+     "title": "경기도 장애인기회소득 참여자 개인정보 유출…추미애 지사, 추가 피해 차단·위탁기관 긴급 점검 지시",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFpSd3pGRnQ0V091R0QtdktpclEybjQ3Wktmbjh5ellMX1pQckZ4aWhMemZ5eVZTdk1GVWVSLU0xTUZyNUJsYms2eXhhOFRmeW1aRG9NMjdVWmswTFFhclpMTGpKQmF1SHY5eTZ0LTNmVzJrME1oTlZDck83RmNDWnB3eDVWOWEwNU1mSWhPazJXY3c?oc=5",
+     "source": "성남포커스",
+     "published": "2026-12-31T10:30:00+00:00"
+    },
+    {
+     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "source": "동아일보",
+     "published": "2026-12-31T11:52:00+00:00"
+    },
+    {
+     "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KY0x2REpiOEdZek0zX1YtdUFGLUowYUNsZmJBWUphRjktc25aUUdRRF9pR2pMYUZKUFhnUDFYXzZLbTNlR3kwaGdqZ3NoakJJb1ctbk16Q3ZfbVJsTmhhTHNOSHlUVDl0bzV2ay1SNnY0S2FUYXfSAWZBVV95cUxPVFMydGstUm1FSjhuUTcxZE41Y1gwU0xiMVJuV3lvNFc0by16c3B0Z2V1NTZVRVRYbWY5UTFHRlBaZHFkTEMtYjIzM1dlR3FmUXYtcUFBMklDU3c2WWlGUUdpa3lQcVE?oc=5",
+     "source": "동아일보",
+     "published": "2026-12-31T11:52:00+00:00"
+    },
+    {
+     "title": "프랑스 정부 신분증 발급 시스템 해킹…개인정보 유출 정황",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rZndVOGxRS3o2LTZRbWV0MkFNNk9UUWstVVhoV1lLWG1hMVpQbzgwMXRsM2w0NS1QQ0k0dHVSb1VEQnBwdGI2T1htMlEzTHhFLVNneHNIeDF4enIzN3labtIBeEFVX3lxTE5YZGpockUtdUw3M0l2enJyRHljS3R2U1BrQ2pPWUgtTFVUM2tLcGhGSmtVRndhUHVTMXhKYVI4RWg3aHFtOXRGX19EaGVydlJ0eUNsNWdnQWltQnRsRy1OY1V1Yjh2Q0p6dnlrRXZDTG90SEJPSXBhaA?oc=5",
+     "source": "뉴시스",
+     "published": "2026-12-31T19:54:32+00:00"
+    },
+    {
+     "title": "AI 해킹에 금융권 무방비…개인정보 유출 넘어 자금 탈취까지",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00MDQ4QXlXV1NHczVZWTRRaUdKaGJ1UkpRalZRSE1MY3BwLTd0TkowUjRWUUZXZFBua1h5ZW5KS2hMUXd5LTR4VHZjS0xhdGIzMmJxSF9NOUFHZjYtc1FHN1dYeFJpSzMwbWc4dDFYbWbSAXRBVV95cUxQMUFCM2FmZ3VhN3JQTE9kbkx6NUdxN2ZySkJyVDFudEJENHE5MEFWOU1ZZ1BtdUl1MHBwS1l3cU5kY2FlWDVZY05pT0d5Vk5kM2ZUci1LQVA2eGdDYVFMeHlkU0JtS0ZSQzljaHVzay1abzYtRA?oc=5",
+     "source": "산경투데이",
+     "published": "2027-01-01T02:02:15+00:00"
+    },
+    {
+     "title": "서울대 구글 이메일 해킹…이름·소속학과 등 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UeE5ESmZvSFdOdDdsMjlMeWZNZ2Y5cThsYVNKUnVYbHVrS3g0MDJ5NGNJSmtOTGpLSU5oX0JjOEpQMmlPc1JhWFM5a0JiZ0hhdkE4cVRTMUpiX3VqR3pJbg?oc=5",
+     "source": "뉴시스",
+     "published": "2027-01-01T02:19:41+00:00"
+    },
+    {
+     "title": "서울대 메일 유지보수 업체 해킹…이름·소속 등 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vMVhoTnNIcXR4c1JjMnNQOVJLRFpIVUpDRjlHelJyYzNYWXR6VUhySDNjeEIzOHpNT3BlMkdEcEdHa2ZldXNnLVAyeHVMZTJRUV80b1RNZkNNYmwtUEhQOHRXN3dpNVdNUGVDS29wWmtEVDE0SUHSAWZBVV95cUxOUVlsbDZhQ2twalZha3hiVXQtWEZpN2t6TkdUTWJ5WEJ1OFE5UmpBVG9lOW8xRllGXzFXTlY1akk5SVZRNVdNRERkWmVVOEhVaWN1UERrQmtId1REbVU0S0dMTVU2TEE?oc=5",
+     "source": "동아일보",
+     "published": "2027-01-01T02:23:02+00:00"
+    },
+    {
+     "title": "hy 전자서명 시스템 해킹…임직원·프레시 매니저 약 24,000명 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04bmo0NEhya2FiWmJfQlowRUVhWjBJUHFGTkNXYkhuWWl4SklpcmRqQjdIZzU1c3p2TzRuWWt6b2FkZktKcHVpMkIxRm9TZERjcS1fM2phSXdYYWswV2F2aUJJbTB1dEE5enhaSA?oc=5",
+     "source": "데일리시큐",
+     "published": "2027-01-01T02:42:30+00:00"
+    },
+    {
+     "title": "서울대 또 개인정보 유출… 도서관 해킹 한 달여 만",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVFCMk0xOXdSZWtUMWxzdE1UaUhaZnNYX2RySGp1Q194MXhuX3VnbEpXZ1lna1dXakd2VDFnYkl4MWhTTmhQalhFSkRoTU5EcHExZmpUR0Q5MHRDSFF6MTAxVHZ4T1g1NFctMXBXWFpNYmR1X1FBUUNlQ1R0cmhGTGZWSG1HdFlPdnfSAZ4BQVVfeXFMTzdfeGRZV3ZJOXAwdDF1OEFQa3c5UHpkeHJOTlRQY01MZ2g3c0xPTTJ3bDJRNEo0WVhJSzRLOXVFZGhVUkJWYnlONTRrRTlOdXJNcUh3R2Q3VVE4cDRTR3FxNHI0WnRxdFd2UzlmUFFCTW5fc0RtdEdSWHo5WHJGTGNITGJCWXRUZEhHZW5TQkpSanNkWF9aMFpfOEVPUWc?oc=5",
+     "source": "Chosunbiz",
+     "published": "2027-01-01T02:47:00+00:00"
+    },
+    {
+     "title": "서울대 구글메일 개인정보 유출…도서관 해킹 한 달여 만",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUmdnbWlkTnhIX2pXbVkzXzFzaC10alZJOVF1SF91dnVOVGxNazUtUUJGY1gxdEZXLTAyWTMtb1NnLWVMbk1fQ3lWSUZZZHRYYlFld1lyb0JGdw?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": "2027-01-01T03:15:08+00:00"
+    },
+    {
+     "title": "[단독] 누적회원 124만 명 디지털 상품거래 플랫폼 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96R1F0T3lYMzhWNXd6VVAzOHdJN3pkWnBRZWJIZXpLbWNKYUVLenFNYzM2cUFnUTVyemRacEZ3UENYUEw2RUY2OWhJQXVrZ1B3d1pZX1BfdFZrS19FZzFyWXhwejVXRzA3c2hFZg?oc=5",
+     "source": "데일리시큐",
+     "published": "2027-01-01T04:07:11+00:00"
+    },
+    {
+     "title": "서울대 구글 이메일 해킹... 이름·소속 등 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWIxODFTMzVMcUF3bjdyVGg3dGFHUlVvYUROZldCVVVfVG5selFybklmbXhacWw5ZkNsajU1TV80dEdXQ0Y2VldvT2sxOEZwdk00VmdubXZid1ZieTlNanFBTVlLcnVKMHJ2OEd5cVVFN3VsSER1NktpdDdYQ2xUdWUtN0lISTVYY2h6NnRFSV8?oc=5",
+     "source": "조선일보",
+     "published": "2027-01-01T04:18:00+00:00"
+    },
+    {
+     "title": "서울대 구글 메일 개인정보 유출…한달여 만에 또 해킹",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSV85MnV6bVd5ci04d3VOcjVibGJEc0hYZFh0akI5VTRzcXFqakxjVzdCNXZQMVhhZG5Bb1IxTHlvaWU5N2dSOW5LQ3M5ZC1RQzYxeHFjU0NFTjZnMkFETA?oc=5",
+     "source": "아시아경제",
+     "published": "2027-01-01T04:36:18+00:00"
+    },
+    {
+     "title": "대학가 잇단 해킹 사고…서울대 구글메일 개인정보도 유출",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXFfemxUT0lJcHhwZWZfM3gyV09YQlpvb0NraDFrS3pXZmdiWkxod1FjWmxpZGRfN2hPQ0JUd3hjWENUSWMyZzYtanNXSGVGSms2NzZNbjlZb1p6cDVYeXpmTQ?oc=5",
+     "source": "쿠키뉴스",
+     "published": "2027-01-01T06:19:46+00:00"
+    },
+    {
+     "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jdWc5QVh4enpxTk8xN3NVTnlGZEJyWml3VTNVZmZ5cTA1WnB1cmM1TWRHNWFkSC0yUzc5ZzJSX1VFWldNSXFkdFB5cTZxS1o0SVltWQ?oc=5",
+     "source": "이투데이",
+     "published": "2027-01-01T09:44:00+00:00"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101064500003",
+     "source": "연합뉴스",
+     "published": "2027-01-01T10:24:37+00:00"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzcG05aEgzQnNRVDBXY2F2UWgxSmdEbXlwUk5XU2J5ZFM3cERYdXlzaXNpN2d5dzgtZG9nbHJVMGdicmVSYTc1aUdQUUo3eDNJUWc?oc=5",
+     "source": "매일경제 마켓",
+     "published": "2027-01-01T10:24:37+00:00"
+    },
+    {
+     "title": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DVmdseXZNWnVqcnFDeWFaLTIzUzBNR29uaXRxNldsMERRTmc2S2NHSFpDSnF2Uy13V0tvR05FaHZxUTNnSUVSS1VOajdqQzdSV3ViTHVsTEd6aDlBMmNnVg?oc=5",
+     "source": "아시아경제",
+     "published": "2027-01-01T10:39:35+00:00"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성‥\"유출 여부·피해 규모 조사 중\"",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUU1jMzYyTlBOU0IzdVcyZlBsTVdKWHM2bkxPSFQzSU9WWXdZTVJweHh1d21EYjZrc0JRTFo3VmcwdnM2VnliWWo4Tk9VRG50Wmx1Q2xaVWZxaXdwLXZPa0VzaV8yNGhSQm11MldXVDRJNXRhbnfSAXZBVV95cUxNZUxfdUFEVEdvZ2xfdkVkdm9qbVFOVFBtaHQzVFo5QmNSeDhKUlR2X1dtbS1lUXZMYmpZYkszRGxuSWd3R0VzSlBEUktIUThIMERjdHhnbExScy1iNHdJTDh0Z2dlTVJQLWlKWFh5RlZfMms0ZnVR?oc=5",
+     "source": "MBC 뉴스",
+     "published": "2027-01-01T10:40:26+00:00"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOE4waWJpbXptVmVkN1Jkajl1dC15S25wTUdjMENnNWdQMHNkcTViNGQwWC11dGVselR1eUFiN2xrWFpDYlEtX2R6R2U0MFRnbWxMZ0pCVllIbmNwRU5oNDVtZDE1UGtkYl9CdlVQeGN4MURjWHdzd1Y1all3cGI3VXVKUGpQMk5GRmNhcmNBV2LSAXNBVV95cUxNdGJjRktHLTJNWEtIRmQ4eGFlWGx3VmJ2dnRjZXo4M3NuVU9WOGNvMVpYS3FlM3djXzVuekdzdFhmNWk0bWtTeWVzSVBBbi14bThpSnFWYmFva0xrcU9wSlllU2lsUmh4MkdLOVJFemNWbl9R?oc=5",
+     "source": "한국일보",
+     "published": "2027-01-01T10:59:00+00:00"
+    },
+    {
+     "title": "볼보자동차코리아도 해킹… 개인정보 유출 가능성",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZUUwM3N1REc4aDF1cHpRakFqcXd1NVpKSVhxWi1hNTZQeHp0VWZENU0xeENKSjJHSENrTVB3QjdFTjhJYWhEVGtaSjBzVjdTd0ZoTThFUWtQcXdzZmI5ZGt4cDBYWG9OSFE?oc=5",
+     "source": "천지일보",
+     "published": "2027-01-01T11:22:10+00:00"
+    },
+    {
+     "title": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSmdmMURoS1NVU3RweHBpaVU4eG1BWGxqcDFNTXR0M0trQnFQemx4aVExWDZCVDg2YlZ5RUM1T3F1QjNCNWVCSUNSTEl5bWVHdzBEcXB1UEppeW8?oc=5",
+     "source": "에너지경제신문",
+     "published": "2027-01-01T11:28:23+00:00"
+    },
+    {
+     "title": "서울대 또 개인정보 유출 사고…대학가 해킹 잇따라",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50R3hyWjlEVnZUVE1hMGNkUnR0Wml2QjNvc05CSG4zVDVaNVg1clNjdkRDM0RwYlljQmNwTkgyUU1kQm1VejVsdnBlYXJuRlp2SDRCN1RPdnNTcDZWMmJ4R0g2dzI3NXMwd21DTUhB?oc=5",
+     "source": "아시아투데이",
+     "published": "2027-01-01T11:40:16+00:00"
+    },
+    {
+     "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FbHBFTkpkOTdFbkh4SXRVcmtES2tpX2swRmdRc20yX3N4ZlZESERXNi0wc2NxM0lpZlNfWXhUNi1nYUVEeDZENGw3YmJsbmNBYXRwTW1saXdzY0p0X1JDZWFaLTJUV2VxRXcwOVZnNndMVnZ3dUtwTFhqSGtqczTSAZMBQVVfeXFMTjBvYXVHQl9MYjRHaUJxYXhvZDBUT2JtY1hOS1FjbjlOSnVhQ2dzbWlOcm5qVDRLZGlXQzJ4ekxRcTJkMDVQSHdwRUkxamZWQjNOVjRiRWg1V2hLVU1faUhMX3lXdlJiNlA5LU1sVmFXT00xWmhQNmJ1YUxiVk15NmN0Vk5GSE1vc2VRVks2OEp4R0xv?oc=5",
+     "source": "Chosunbiz",
+     "published": "2027-01-01T11:41:00+00:00"
+    },
+    {
+     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1V1pvZzVsRWIxbHlpRWZuSEdwRDBHazFfb09yNmRZVEJmVnQzbzJ4RWVfQ0tvNl8zZGRIS1c0cG9OY0wxQlJfblZISHJnRE9vMG90ZXFhb0RrSERETWdBdXdR?oc=5",
+     "source": "에너지경제신문",
+     "published": "2027-01-01T11:44:55+00:00"
+    },
+    {
+     "title": "개인정보 유출 신고포상금 도입…\"과징금 최대 30% 검토\"(종합2보)",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0T3ExazF0VklQOFdYX0JKcWpKd0MtZk5MQXJBN2tHVHJ4bTJJeEllbVNyOGlhQ3FsWm5UM0VKemlaODlIRWM4N1BRZEwtUzZhSFE?oc=5",
+     "source": "매일경제 마켓",
+     "published": "2027-01-01T07:54:12+00:00"
+    },
+    {
+     "title": "대학가 해킹 쓰나미…서울대·연세대 등 연쇄 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6eXpDdUE3MDJFdU1DX2dZOHRiRVVYOU9ZdmdXMVVQMGU2QzRmNGFPNUJNV2Z5QUp6NmVfdTVkazZSRTlWWmxGRnVYUm5oYVR2N3RaaVU2Q3RaMEdzSVR4TXJ0VUPSAWhBVV95cUxQbkFNM0NERFFhRE4xSTRMUHNzWWhMUzJIelFvbV9sVGpXZ3lSUy1EUXZrY2xYdVo1QzNvRHR3bTNqRGRrSFBZYmZGUE8yUDlPLUlCT2ZseFFuMFJPSjJhXzQyUWdpYkxocA?oc=5",
+     "source": "법치뉴스",
+     "published": "2027-01-01T09:14:51+00:00"
+    },
+    {
+     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GdC1EYlB0QXc1VGpZdVVJU2lQSThTbGgteGtoSEUxOU9VSnJXeXhLNmFYZjFpVkRyQWFFQmRGWkExbjAtY3FiY2JJeDJIWUhoNzAxbDhNMEVCQWZXMlZyNDJjUQ?oc=5",
+     "source": "데일리환경",
+     "published": "2027-01-01T11:58:16+00:00"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43YTlibldfMG55Sk1NSFVEcHpfRXRRRjNZUFQ3U2xVd0EtdmQ4ay1hTnNId2MybDJ5S0RXemt6Vi1NTVlDd0xwZFdMdl9PTGRJTWJr0gFYQVVfeXFMT0FjRk1PT2hyNTJsNGpMakdIVlVZaUtENUowQUVRV1ZzYzVhR1JhUGdITTI4ZXVPdmkxbnVEM0F5TFJQNUJheEN3ZWx0QWFzUzN3YWpyLWdyaA?oc=5",
+     "source": "SBS Biz",
+     "published": "2027-01-01T14:53:00+00:00"
+    }
+   ],
+   "source_count": 39,
+   "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+   "created_at": "2026-12-30T22:26:16.078790+00:00",
+   "updated_at": "2027-01-01T19:04:33.906184+00:00",
+   "score": 5
+  },
+  {
+   "id": "ce0206ed634cf448",
+   "title": "임원 보수 ‘퇴직금 제외’·육아휴직 근속비율 신설···내년 1월 기업공시 대개편",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0c25PdGU1OVRJQ2JIaFNfYVh5TWlnNEp2aDNDUGxOd3JrSTMwb01lU3ZzZVhNMnlTT3N5dXhDVkdDdWM3MURldXppU0lzek9KRmJsdk5ld1FuR01weFpfX1JEcmFDckZsaFRiU0owNA?oc=5",
+   "category": "사회_경제산업",
+   "keywords": [
+    "기업"
+   ],
+   "articles": [
+    {
+     "title": "임원 보수 ‘퇴직금 제외’·육아휴직 근속비율 신설···내년 1월 기업공시 대개편",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0c25PdGU1OVRJQ2JIaFNfYVh5TWlnNEp2aDNDUGxOd3JrSTMwb01lU3ZzZVhNMnlTT3N5dXhDVkdDdWM3MURldXppU0lzek9KRmJsdk5ld1FuR01weFpfX1JEcmFDckZsaFRiU0owNA?oc=5",
+     "source": "보험저널",
+     "published": "2027-01-01T14:50:48+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "임원 보수 ‘퇴직금 제외’·육아휴직 근속비율 신설···내년 1월 기업공시 대개편",
+   "created_at": "2027-01-01T19:04:33.893705+00:00",
+   "updated_at": "2027-01-01T19:04:33.893705+00:00",
+   "score": 1
+  },
+  {
+   "id": "ba099f0c81eac37f",
+   "title": "에쓰오일, 인공지능 활용해 구매 업무 디지털 전환 추진",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYY2hjT1RLNGthaDV3bkt6eVprQ2RxVWtfdzE5NnBibENWcWp3MndiX3Boc0dtem1mMW1jSW9xN3M1ZV9iWEI0TVVxYWRXenJ3eHU3QWVCZXJzRnc?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "에쓰오일, 인공지능 활용해 구매 업무 디지털 전환 추진",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYY2hjT1RLNGthaDV3bkt6eVprQ2RxVWtfdzE5NnBibENWcWp3MndiX3Boc0dtem1mMW1jSW9xN3M1ZV9iWEI0TVVxYWRXenJ3eHU3QWVCZXJzRnc?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T13:33:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "에쓰오일, 인공지능 활용해 구매 업무 디지털 전환 추진",
+   "created_at": "2027-01-01T19:04:33.881279+00:00",
+   "updated_at": "2027-01-01T19:04:33.881279+00:00",
+   "score": 1
+  },
+  {
+   "id": "a8d8b91ace976b05",
+   "title": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpX3VTamJOMTVwcFhMOTdNdzN1Qkc0LThxdHZNU09IY2pLYnZGQkR1aUQ4cFJKdXFDWUFienR2cVlKbUUtWVp5YkJJTTQ4MXlyVW1GVmtBTEFrY1NTYUl0Tl93TFZkdw?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "가족",
+    "건강"
+   ],
+   "articles": [
+    {
+     "title": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpX3VTamJOMTVwcFhMOTdNdzN1Qkc0LThxdHZNU09IY2pLYnZGQkR1aUQ4cFJKdXFDWUFienR2cVlKbUUtWVp5YkJJTTQ4MXlyVW1GVmtBTEFrY1NTYUl0Tl93TFZkdw?oc=5",
+     "source": "데일리대구경북뉴스",
+     "published": "2027-01-01T06:04:08+00:00"
+    },
+    {
+     "title": "2027년 새해가 밝았다…“건강·행복 기원”",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4dTVhLUYxQkxwTnJOckdwY1E2N3VRaTNBR1pTUkdIaUxOM014WXRWZ0FSSFFXdkJsZEI5QXZJRkpvMEtEZDhtZHZMS1EtTndyZEFDS2ExNXBWT1U?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T13:24:00+00:00"
+    }
+   ],
+   "source_count": 2,
+   "summary": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
+   "created_at": "2027-01-01T07:31:51.273089+00:00",
+   "updated_at": "2027-01-01T19:04:33.871198+00:00",
+   "score": 4
+  },
+  {
+   "id": "9892878670a00b8d",
+   "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "가족",
+    "교통",
+    "주거",
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
+     "source": "www.pinenews.co.kr",
+     "published": "2026-12-30T23:08:00+00:00"
+    },
+    {
+     "title": "강원 고성군, 청년 공공임대주택 공모 선정…국비 49억원 확보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVExtLUtfNmNIbnhwTVV4TFkxeUpWanRRSFdxem1rWHpsZGhOdXBJa0s3MlE0djVXU3JwQWY0ZmxOdWVGN19ZemVDSGVwS2JkOVJQVGlFOXNQcDTSAWBBVV95cUxQTTBVdFc4d0wyeGlBUXFIOWs4d3BpM3RXWVBCQnYyRWh5UmVzMW5YVFd3SDM4dTBGM1htMXNLNHRqM3FVVzgtTjVlLThpWGFlZDVkMVVFN3Y2RzJJbDNLZGw?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-31T00:21:19+00:00"
+    },
+    {
+     "title": "경남도, 청년특화주택 공모 선정…신진주역세권에 124가구 공급",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BVnlPM1ZDM2lnWVVRSlh5M1JmMG50UW5ncFFGRkNqcGFQUU9Sb3BfSHVoZ1ZZTTEtS3J0VWk0aHJUQjFEa2ZtNEdqbDJKbC1zZ3YxN0pQbGpRVWJ5TU5jbnZLLW1ZcWJKU1FN?oc=5",
+     "source": "CNB뉴스",
+     "published": "2026-12-31T00:32:33+00:00"
+    },
+    {
+     "title": "고창군 해리면, 지역제안형 특화주택 공모 선정…청년·농촌유학 가족 정착 기반 마련",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sYzhCcTNMYUtYT0VZSmxuemVkZU10elNRaFBCQkxBMUdybkItbVBNYVhQb2RRbjZxWnJhTVdMYVg4c3BYQVJfY0s2Qlg5ODJ6ZW95R1VLOF9WX1VLX21aRUFWdTFONjA?oc=5",
+     "source": "이로운넷",
+     "published": "2026-12-31T01:14:15+00:00"
+    },
+    {
+     "title": "하남교산에 청년특화주택 208세대 들어선다…국토부 공모 최종 선정",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yOUM1eGxVWXlIbHg5MExrYzFVMnBGZVRVUU1WVndKQURvU19aQVVxS2Z1Y0pqSnhBSnZNd0RMYTluMko1MjY3SFNTZDBzaEQ0UjV2V191YlplWC0wNmxqX2RuU3FPOXc?oc=5",
+     "source": "이로운넷",
+     "published": "2026-12-31T09:25:33+00:00"
+    },
+    {
+     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZmdZSkhiVVJuUG9qSWhXcVBjS3p2SmgwR2NkQ3RaeWd3LXZpZVozV0JNQ1ZpbmNwM0pCYWdOS3ZGdmVJN0pFaEpjbnVVcmlmVmpCcHgzTW1Icm5lMW9ORw?oc=5",
+     "source": "https://www.newsgb.co.kr/",
+     "published": "2026-12-31T09:50:10+00:00"
+    },
+    {
+     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44Sm5PM09oYWNBdmtwWGFPeGNRczUtRkJSbFl5WWxJZXNicFZIaEJsb1dBdDdKd3FiWUdpc0dSOExMR3BvSVRLRTlET0Rxb1lHS1Z1Ng?oc=5",
+     "source": "타임뉴스",
+     "published": "2026-12-31T10:02:00+00:00"
+    },
+    {
+     "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
+     "link": "https://www.yna.co.kr/view/AKR20261231103900052",
+     "source": "연합뉴스",
+     "published": "2026-12-31T23:35:00+00:00"
+    },
+    {
+     "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zWnRTbG1Wck1oOTNYQm51OW9sZjhCVy01YnFLMElEN0lvMkpQeHFvOUtwbkNBeEFaVldDVklHTEhXSXRWN1VTWlVjb2Q0SEs0Q3dXT0tja3o?oc=5",
+     "source": "TV서울",
+     "published": "2027-01-01T13:14:36+00:00"
+    }
+   ],
+   "source_count": 9,
+   "summary": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
+   "created_at": "2026-12-30T23:56:22.601024+00:00",
+   "updated_at": "2027-01-01T19:04:33.870393+00:00",
+   "score": 5
+  },
+  {
+   "id": "c0a6df41e586e1c9",
+   "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261230137700053",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261230137700053",
+     "source": "연합뉴스",
+     "published": "2026-12-31T01:01:03+00:00"
+    },
+    {
+     "title": "익산시, 청년·신중년 신규 채용기업 지원 확대…1인당 최대 840만 원",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOGYwZjN4dnBfWVRGOFJBZXc1ZWtDWG1yQTFWbWtNdXI1bXdyZTNCUFkyeTM4a3kwVVFYSG5iMFhKWjBnZGNZM080cUZyZW5ycUJnWVhMU1N0OTQ4?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-31T04:50:00+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bTJwaVVPazRrTGVqRmpBS1I5TVhabmZLMzVaZE45Q3BScFFITDBKMEJqenhNT29DcG56V3ZlQk5RbHI4b1dYWWFDZXlweE5HekFWbFRKa3RfbDROV1Rsam5aTXA2SFZ5LVQ4VUtVUQ?oc=5",
+     "source": "뉴스파이어",
+     "published": "2027-01-01T04:40:42+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9na3E4ekVhWkd5YkhhSjNvandXTC1HX2QtLXBIX1dYRENkbEh0Z2dXeGVWRDV6WlNzVUd0eE9qRTFza0Z3d3BiNjlyQnpvbGpxZGJUTXZudkpOTVU5aGkwSDk1dmJVVENzb0NfeGhKZTlKRnRj?oc=5",
+     "source": "글로벌뉴스통신GNA",
+     "published": "2027-01-01T06:18:02+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원 > 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40UzhVUXc2dVVDbGZSODQycmFYcUpkQkIzTTJaUkNkNGxrT0h0cGFDX0d6aS11c2VqS011MXRMOVVnRFUxSXpSQXp4RQ?oc=5",
+     "source": "더코리아",
+     "published": "2027-01-01T08:59:57+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82TFFBNTlmVWFBclF2M0dsOWkyOEFBYU5aQTFHWWdPWUhqV3h0NGpWOVprSjhxLW1seFJFWU5Sa0pYM2tuUG1oN0dwWFpsbEtUTy1SczdFY1N1TzRKMk9lY0RJYnMzdw?oc=5",
+     "source": "화성저널",
+     "published": "2027-01-01T08:45:11+00:00"
+    },
+    {
+     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mTHFMVWs5RnFFUFhFaVlfcV80X1BuUmUyTzVoTzhCNE1LR2VBb3l4NndTWVQ2T2Fhcm5xclBXVF9ZbDJYc1FVLUxLcHlGN21xZzQxU2dkMnFtZlFta01WamdzbWt4elU?oc=5",
+     "source": "경기핫타임뉴스",
+     "published": "2027-01-01T12:50:04+00:00"
+    }
+   ],
+   "source_count": 7,
+   "summary": "(대구=연합뉴스) 이강일 기자 = 내년부터 대구에 주민등록을 둔 미취업 청년은 각종 자격증이나 어학시험 준비에 필요한 응시료를 1인당 최대 12...",
+   "created_at": "2026-12-31T01:19:18.789326+00:00",
+   "updated_at": "2027-01-01T19:04:33.868937+00:00",
+   "score": 4
+  },
+  {
+   "id": "9f9a617c1af1cbb6",
+   "title": "한우고기 보관 상태 확인 '스마트 푸드박스' 개발",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkpvaVNqNXBuQV9pd0hXVm9pTEZpdEhZZlI5MGdvMTE0YTB1ei13WnRqci1QWWFhdlExckNNRHF1R3BrWVUyY3hPa0FIN05XWFVmN25UVERhOXlFdEpYSVplbjZqd2RfUS0zT2oxaUJVVVhsUkp5ZmhscDJrcjZPMEh0QjcwLVA3cmFGNlVLMGJzRHdfNHFKS3czRFZYVjlIbzR3czFrY3RaM1lhZWI0YzItMTdJVnFhcVhFMmpWMDdocTRhVUVEbVdrWFRlSE1SY1dlMXFrMm0?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "한우고기 보관 상태 확인 '스마트 푸드박스' 개발",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkpvaVNqNXBuQV9pd0hXVm9pTEZpdEhZZlI5MGdvMTE0YTB1ei13WnRqci1QWWFhdlExckNNRHF1R3BrWVUyY3hPa0FIN05XWFVmN25UVERhOXlFdEpYSVplbjZqd2RfUS0zT2oxaUJVVVhsUkp5ZmhscDJrcjZPMEh0QjcwLVA3cmFGNlVLMGJzRHdfNHFKS3czRFZYVjlIbzR3czFrY3RaM1lhZWI0YzItMTdJVnFhcVhFMmpWMDdocTRhVUVEbVdrWFRlSE1SY1dlMXFrMm0?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T11:08:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "한우고기 보관 상태 확인 '스마트 푸드박스' 개발",
+   "created_at": "2027-01-01T19:04:33.855814+00:00",
+   "updated_at": "2027-01-01T19:04:33.855814+00:00",
+   "score": 1
+  },
+  {
+   "id": "bdb62c7d44860ee8",
+   "title": "청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50aE9PdXNaVTctOEhtR3lKbjJFRWEyTVRnLVU3a1I0cGNtRzhZSHBIc0JtcXpMRVM4d1pYckRKX0EtQ2JLbVNGbEIzNkE1Q3lwMUtTbW4tbmNGcXl4SlFtUldkQlNEQ0dKMGxSYkFrQmpTNVJj?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "미디어"
+   ],
+   "articles": [
+    {
+     "title": "청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50aE9PdXNaVTctOEhtR3lKbjJFRWEyTVRnLVU3a1I0cGNtRzhZSHBIc0JtcXpMRVM4d1pYckRKX0EtQ2JLbVNGbEIzNkE1Q3lwMUtTbW4tbmNGcXl4SlFtUldkQlNEQ0dKMGxSYkFrQmpTNVJj?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T10:18:14+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다",
+   "created_at": "2027-01-01T19:04:33.842525+00:00",
+   "updated_at": "2027-01-01T19:04:33.842525+00:00",
+   "score": 1
+  },
+  {
+   "id": "9228959a6e89d6c8",
+   "title": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "개인정보",
+    "보안",
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-30T14:21:21+00:00"
+    },
+    {
+     "title": "AI발 해킹 경보 속 AI 기술 도둑질도 속출… 글로벌 사이버 안보 비상",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43V3hCZXFMTEhUNGdDQWRHakxvMnlDLVVoa21BVVRhVEhsN1NoWTZqcl93V21FdjRMZjVYc0V3aG80QTJ0MnZ4Y2MwaEk3bjJ5NEYxUnUxeFJsZlZwN2pZSnRxYi1WTzBSdWpUMVY3dU9uUkXSAXNBVV95cUxON1d4QmVxTExIVDRnQ0FkR2pMbzJ5Qy1VaGttQVVUYVRIbDdTaFk2anJfd1dtRXY0TGY1WHNFd2hvNEEydDJ2eGNjMGhJN24yeTRGMVJ1MXhSbGZWcDdqWUp0cWItVk8wUnVqVDFWN3VPblJF?oc=5",
+     "source": "한국일보",
+     "published": "2026-12-31T05:41:00+00:00"
+    },
+    {
+     "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
+     "source": "데일리시큐",
+     "published": "2026-12-31T07:10:52+00:00"
+    },
+    {
+     "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5",
+     "source": "한국경제",
+     "published": "2027-01-01T01:33:59+00:00"
+    },
+    {
+     "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상'",
+     "link": "https://www.yna.co.kr/view/AKR20270101035300004",
+     "source": "연합뉴스",
+     "published": "2027-01-01T02:20:54+00:00"
+    },
+    {
+     "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+     "link": "https://www.etnews.com/20270101000088",
+     "source": "전자신문",
+     "published": "2027-01-01T05:38:34+00:00"
+    },
+    {
+     "title": "서울대 또 개인정보 유출... 이메일 서비스 유지보수 업체 해킹",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96YjY2b1JvQ2RtRld0MDhMMWNKMTNCNU1acW5VRXNiTDRhTlQtU3JLYW1vSGNaZzhqcHpQQ1VWWW9laTBENG1Od2pnQQ?oc=5",
+     "source": "민중의소리",
+     "published": "2027-01-01T05:18:18+00:00"
+    },
+    {
+     "title": "지자체 개인정보 유출 속출…복지·행정망 보안 비상",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qcFJPa0NIVTFaTi1VY0FYX0NqZTQ4VVdoZUUzd2NMa255SThzb0tobmVIemRZOUhDTzR3bUZOdW10VTYtVkZHMV9RUjlQS2haT1ltRjVINzFyeDNFRjVuZnROcC3SAWhBVV95cUxOaGthdGNqMmY2YlVVSXdqVVR2NEFjTzNtRGNiZ2V1UWNBcHVzcHozWjY0cTVDTC1UT05YdUxqVUdZTWxqZ1dxcElTM25Lblp6cHgtamRfRnluRnl6QVVDRzk1VGFCX1dlcQ?oc=5",
+     "source": "법치뉴스",
+     "published": "2027-01-01T09:34:12+00:00"
+    }
+   ],
+   "source_count": 8,
+   "summary": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
+   "created_at": "2026-12-30T22:26:15.994316+00:00",
+   "updated_at": "2027-01-01T19:04:33.842042+00:00",
+   "score": 5
+  },
+  {
+   "id": "1a9fda1a2134e2a8",
+   "title": "관세청, 부총리배 인공지능(AI) 경연대회 대상·최우수상 수상",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ydDRSUFlmemM3clNqSHNGMmNBMWpMWWxqcFo2bzEwUlNqZ0d0N3JmbElBMkhrTGxNSTRhZ3lyTGU1ektYSzF4U283bHBOdUhtV19KdE1MYmYtY2ZMNEhDMGJDa2tDNW5vVmRyc25SNGtpdHNh?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "관세청, 부총리배 인공지능(AI) 경연대회 대상·최우수상 수상",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ydDRSUFlmemM3clNqSHNGMmNBMWpMWWxqcFo2bzEwUlNqZ0d0N3JmbElBMkhrTGxNSTRhZ3lyTGU1ektYSzF4U283bHBOdUhtV19KdE1MYmYtY2ZMNEhDMGJDa2tDNW5vVmRyc25SNGtpdHNh?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T08:52:30+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "관세청, 부총리배 인공지능(AI) 경연대회 대상·최우수상 수상",
+   "created_at": "2027-01-01T19:04:33.829877+00:00",
+   "updated_at": "2027-01-01T19:04:33.829877+00:00",
+   "score": 2
+  },
+  {
+   "id": "c1e66eda29bac942",
+   "title": "조직·인력 보강으로 정책 실행력을 높입니다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFOWUxLTZ4OGFaN2I5SGxQcGxIbzlTZU95bmtvUGxwQ0VhT2xBR2UwVDdkc3RzRXFrR3d5aWFnOGJ5YnFROXRJMms5dkQ0SnJveExmNE8tOGpFM2JPUnp0Nl91Nnh5THpGWFY3amxB?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "조직·인력 보강으로 정책 실행력을 높입니다",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFOWUxLTZ4OGFaN2I5SGxQcGxIbzlTZU95bmtvUGxwQ0VhT2xBR2UwVDdkc3RzRXFrR3d5aWFnOGJ5YnFROXRJMms5dkQ0SnJveExmNE8tOGpFM2JPUnp0Nl91Nnh5THpGWFY3amxB?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T06:43:44+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "조직·인력 보강으로 정책 실행력을 높입니다",
+   "created_at": "2027-01-01T19:04:33.817205+00:00",
+   "updated_at": "2027-01-01T19:04:33.817205+00:00",
+   "score": 1
+  },
+  {
+   "id": "c4c80158d60d0e06",
+   "title": "전라도청년 자연방사 유정란, 난각번호 1번, 40구, 1개",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDck9Bd0t2NDN6MUxwN3VOUWRUZUVDcFpOX2c2YmdxQVpnekd1ajZDdTBvdW9ZSzdwaE00RDRMT3Q?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "전라도청년 자연방사 유정란, 난각번호 1번, 40구, 1개",
+     "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDck9Bd0t2NDN6MUxwN3VOUWRUZUVDcFpOX2c2YmdxQVpnekd1ajZDdTBvdW9ZSzdwaE00RDRMT3Q?oc=5",
+     "source": "toss.im",
+     "published": "2027-01-01T06:24:22+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "전라도청년 자연방사 유정란, 난각번호 1번, 40구, 1개",
+   "created_at": "2027-01-01T19:04:33.805019+00:00",
+   "updated_at": "2027-01-01T19:04:33.805019+00:00",
+   "score": 1
+  },
+  {
+   "id": "c3080aa8390e32fe",
+   "title": "약가제도 개편 비대위, '제약바이오 혁신협의체’ 전환",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHd6N3hZNFN5NlRkdkNnNFhrUm1JTDN4UW1FSXpaankwVFhNcC04bUdMS21DU3laRFF1RVo1RUJfUGpZbEJKX3czSVBFcmFTWXZaVjBwX2xVRTRiMTVvWmR2X18tVnMwV2RLclFxVGJUdmxsWGg3MVlLa1ZVUjBZZm9ISklSVUNHQnBtbHBEWXVLaTBqdnhBd2xxN01NbkE?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "제도"
+   ],
+   "articles": [
+    {
+     "title": "약가제도 개편 비대위, '제약바이오 혁신협의체’ 전환",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHd6N3hZNFN5NlRkdkNnNFhrUm1JTDN4UW1FSXpaankwVFhNcC04bUdMS21DU3laRFF1RVo1RUJfUGpZbEJKX3czSVBFcmFTWXZaVjBwX2xVRTRiMTVvWmR2X18tVnMwV2RLclFxVGJUdmxsWGg3MVlLa1ZVUjBZZm9ISklSVUNHQnBtbHBEWXVLaTBqdnhBd2xxN01NbkE?oc=5",
+     "source": "약업닷컴",
+     "published": "2027-01-01T03:19:13+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "약가제도 개편 비대위, '제약바이오 혁신협의체’ 전환",
+   "created_at": "2027-01-01T19:04:33.792815+00:00",
+   "updated_at": "2027-01-01T19:04:33.792815+00:00",
+   "score": 1
+  },
+  {
+   "id": "c548258fe9f88ed4",
+   "title": "[한국노총] 2027년 노사관계 전망과 과제",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUstbEtMYk9HaW92d3gwY3VkTWZjZjNRRGdxQlhZc0pLN3AxWGs5dXFINlV6U3Q3d1AtRkl5SkhOdjEwT2Z5RkhETGw2ME9NSG1qLWJKd3lkT2dJYV9Yb2d3NFNlZXFybm5GWWFGdG84clAtSi1mbWtuQlVNUWVaNFhBSjRQSEppR2dTX3NR?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[한국노총] 2027년 노사관계 전망과 과제",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUstbEtMYk9HaW92d3gwY3VkTWZjZjNRRGdxQlhZc0pLN3AxWGs5dXFINlV6U3Q3d1AtRkl5SkhOdjEwT2Z5RkhETGw2ME9NSG1qLWJKd3lkT2dJYV9Yb2d3NFNlZXFybm5GWWFGdG84clAtSi1mbWtuQlVNUWVaNFhBSjRQSEppR2dTX3NR?oc=5",
+     "source": "월간노동법률",
+     "published": "2027-01-01T00:38:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[한국노총] 2027년 노사관계 전망과 과제",
+   "created_at": "2027-01-01T19:04:33.780014+00:00",
+   "updated_at": "2027-01-01T19:04:33.780014+00:00",
+   "score": 1
+  },
   {
    "id": "8ab3a6e5005b356e",
    "title": "[그림책 한조각]보들포들 뜨개방",
@@ -587,26 +1739,6 @@
    "summary": "위성은 고요히 떠 있지 않다. 초속 7∼8km로 날면서 미세하게 떤다.",
    "created_at": "2027-01-01T16:58:33.344462+00:00",
    "updated_at": "2027-01-01T16:58:33.344462+00:00",
-   "score": 1
-  },
-  {
-   "id": "f57f78f85dd24f17",
-   "title": "충남 태안·홍성서부에 대설경보",
-   "link": "https://www.yna.co.kr/view/AKR20270102001300527",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "충남 태안·홍성서부에 대설경보",
-     "link": "https://www.yna.co.kr/view/AKR20270102001300527",
-     "source": "연합뉴스",
-     "published": "2027-01-01T16:23:08+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(대전=연합뉴스) 기상청은 2일 오전 1시 20분을 기해 태안·홍성서부에 대설경보를 발효한다고 밝혔다.",
-   "created_at": "2027-01-01T16:58:33.322104+00:00",
-   "updated_at": "2027-01-01T16:58:33.322104+00:00",
    "score": 1
   },
   {
@@ -1348,254 +2480,6 @@
    "created_at": "2027-01-01T16:58:32.771418+00:00",
    "updated_at": "2027-01-01T16:58:32.771418+00:00",
    "score": 1
-  },
-  {
-   "id": "e3b6e61a0c155fd2",
-   "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "개인정보",
-    "건강",
-    "보안",
-    "플랫폼"
-   ],
-   "articles": [
-    {
-     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-30T18:50:22+00:00"
-    },
-    {
-     "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uV2F3NGZlTFlmUEsySzJjZ1Q3MlhDcnhRa2FtQVdleVU5UzY3TTd3eXZvV2ktSGtnQTNOc3dWRXg0X2VKMUIzdG9QQ1dDNlNwd2pGaXNRVG5MTGxmU1RXVHo1dWplS2dkeWM3cw?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-30T21:21:13+00:00"
-    },
-    {
-     "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOOGZNOW05ZTBPS0E1SHFicU9CVFNqTWlvWkE5eDFpaWprUWFUbGNYcVk5Z2s2Si1IOXplQkVLUzh1WThPUlItRVR0Q1RMMEszZlE4cndFYWhsM29Fd2w1UXZTSHA3NW9WY09hdA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-31T00:05:50+00:00"
-    },
-    {
-     "title": "삼진제약, 사이버 공격에 개인정보 유출 정황…피해 범위 조사",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbmt1cW42NUtuWkc3d0o3MWZRZjhQM1NFZFd4MHpsVjlTSFo2NFNhaVdFOUgwMnYwMFMxSDl0LVdjcHVhbGpxYl9IelpMRkl2VXRacWlkZ0YwSXRk?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T00:12:00+00:00"
-    },
-    {
-     "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGSUkxd3U4a0Z0UFVMMlFGUE5NUzJPWVotNGR1ZkRGNDFmd1ZhQi1BZUEtMTViR0gtcmZiaWdWQVIxdlY2N2R4ZWhBRUp0Sm55RmpyajI5b29iNWFoMkcxY1JKX0RVeVQ3U3ZR?oc=5",
-     "source": "보안뉴스",
-     "published": "2026-12-31T03:22:01+00:00"
-    },
-    {
-     "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFd3TXpPQ3NVTV9YUHBGNVNiTEFJbEF2dHBKWE9nVUI4Z2tjQkRkSGRzanVTQVlfek5BWFVESnZFUTRlM0FqVlZPT1hmR2wyWFlVUHlMMXJRWjJvRlAzd0psZHI1LXNaRGl2cA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-31T07:18:11+00:00"
-    },
-    {
-     "title": "KFC코리아, 외부 해킹에 개인정보 유출.. 전·현직 임직원 정보 털려",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERG5Cem1DREJvYVdjamNzUS1tY1VsRzBXRU4wMEo3UE9oTHhLRGZ1ODlJZV9SQ0RTcG9uM01YdVEySzluMkFtZVoxWFFYVFhRYUlEd0N0RUN1Zw?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": "2026-12-31T08:05:34+00:00"
-    },
-    {
-     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231146551030",
-     "source": "연합뉴스",
-     "published": "2026-12-31T09:27:34+00:00"
-    },
-    {
-     "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
-     "source": "보안뉴스",
-     "published": "2026-12-31T09:37:30+00:00"
-    },
-    {
-     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xcjFabXJQUlZ6QjdaT1RsVTdYRmRrREVtYlo2QWptOXVRc0F1X3ltWmNLZkVPeC02UHEwb3VWVmNGbENMYjVndzJuUGc1QTdjamVhbHhNVlJxRkVhbkpvOHcxRE5zQTdXbmc?oc=5",
-     "source": "SBS 뉴스",
-     "published": "2026-12-31T09:47:49+00:00"
-    },
-    {
-     "title": "경기도 장애인기회소득 참여자 개인정보 유출…추미애 지사, 추가 피해 차단·위탁기관 긴급 점검 지시",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFpSd3pGRnQ0V091R0QtdktpclEybjQ3Wktmbjh5ellMX1pQckZ4aWhMemZ5eVZTdk1GVWVSLU0xTUZyNUJsYms2eXhhOFRmeW1aRG9NMjdVWmswTFFhclpMTGpKQmF1SHY5eTZ0LTNmVzJrME1oTlZDck83RmNDWnB3eDVWOWEwNU1mSWhPazJXY3c?oc=5",
-     "source": "성남포커스",
-     "published": "2026-12-31T10:30:00+00:00"
-    },
-    {
-     "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
-     "source": "동아일보",
-     "published": "2026-12-31T11:52:00+00:00"
-    },
-    {
-     "title": "[단독]LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KY0x2REpiOEdZek0zX1YtdUFGLUowYUNsZmJBWUphRjktc25aUUdRRF9pR2pMYUZKUFhnUDFYXzZLbTNlR3kwaGdqZ3NoakJJb1ctbk16Q3ZfbVJsTmhhTHNOSHlUVDl0bzV2ay1SNnY0S2FUYXfSAWZBVV95cUxPVFMydGstUm1FSjhuUTcxZE41Y1gwU0xiMVJuV3lvNFc0by16c3B0Z2V1NTZVRVRYbWY5UTFHRlBaZHFkTEMtYjIzM1dlR3FmUXYtcUFBMklDU3c2WWlGUUdpa3lQcVE?oc=5",
-     "source": "동아일보",
-     "published": "2026-12-31T11:52:00+00:00"
-    },
-    {
-     "title": "프랑스 정부 신분증 발급 시스템 해킹…개인정보 유출 정황",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rZndVOGxRS3o2LTZRbWV0MkFNNk9UUWstVVhoV1lLWG1hMVpQbzgwMXRsM2w0NS1QQ0k0dHVSb1VEQnBwdGI2T1htMlEzTHhFLVNneHNIeDF4enIzN3labtIBeEFVX3lxTE5YZGpockUtdUw3M0l2enJyRHljS3R2U1BrQ2pPWUgtTFVUM2tLcGhGSmtVRndhUHVTMXhKYVI4RWg3aHFtOXRGX19EaGVydlJ0eUNsNWdnQWltQnRsRy1OY1V1Yjh2Q0p6dnlrRXZDTG90SEJPSXBhaA?oc=5",
-     "source": "뉴시스",
-     "published": "2026-12-31T19:54:32+00:00"
-    },
-    {
-     "title": "AI 해킹에 금융권 무방비…개인정보 유출 넘어 자금 탈취까지",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00MDQ4QXlXV1NHczVZWTRRaUdKaGJ1UkpRalZRSE1MY3BwLTd0TkowUjRWUUZXZFBua1h5ZW5KS2hMUXd5LTR4VHZjS0xhdGIzMmJxSF9NOUFHZjYtc1FHN1dYeFJpSzMwbWc4dDFYbWbSAXRBVV95cUxQMUFCM2FmZ3VhN3JQTE9kbkx6NUdxN2ZySkJyVDFudEJENHE5MEFWOU1ZZ1BtdUl1MHBwS1l3cU5kY2FlWDVZY05pT0d5Vk5kM2ZUci1LQVA2eGdDYVFMeHlkU0JtS0ZSQzljaHVzay1abzYtRA?oc=5",
-     "source": "산경투데이",
-     "published": "2027-01-01T02:02:15+00:00"
-    },
-    {
-     "title": "서울대 구글 이메일 해킹…이름·소속학과 등 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UeE5ESmZvSFdOdDdsMjlMeWZNZ2Y5cThsYVNKUnVYbHVrS3g0MDJ5NGNJSmtOTGpLSU5oX0JjOEpQMmlPc1JhWFM5a0JiZ0hhdkE4cVRTMUpiX3VqR3pJbg?oc=5",
-     "source": "뉴시스",
-     "published": "2027-01-01T02:19:41+00:00"
-    },
-    {
-     "title": "서울대 메일 유지보수 업체 해킹…이름·소속 등 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vMVhoTnNIcXR4c1JjMnNQOVJLRFpIVUpDRjlHelJyYzNYWXR6VUhySDNjeEIzOHpNT3BlMkdEcEdHa2ZldXNnLVAyeHVMZTJRUV80b1RNZkNNYmwtUEhQOHRXN3dpNVdNUGVDS29wWmtEVDE0SUHSAWZBVV95cUxOUVlsbDZhQ2twalZha3hiVXQtWEZpN2t6TkdUTWJ5WEJ1OFE5UmpBVG9lOW8xRllGXzFXTlY1akk5SVZRNVdNRERkWmVVOEhVaWN1UERrQmtId1REbVU0S0dMTVU2TEE?oc=5",
-     "source": "동아일보",
-     "published": "2027-01-01T02:23:02+00:00"
-    },
-    {
-     "title": "hy 전자서명 시스템 해킹…임직원·프레시 매니저 약 24,000명 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04bmo0NEhya2FiWmJfQlowRUVhWjBJUHFGTkNXYkhuWWl4SklpcmRqQjdIZzU1c3p2TzRuWWt6b2FkZktKcHVpMkIxRm9TZERjcS1fM2phSXdYYWswV2F2aUJJbTB1dEE5enhaSA?oc=5",
-     "source": "데일리시큐",
-     "published": "2027-01-01T02:42:30+00:00"
-    },
-    {
-     "title": "서울대 또 개인정보 유출… 도서관 해킹 한 달여 만",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVFCMk0xOXdSZWtUMWxzdE1UaUhaZnNYX2RySGp1Q194MXhuX3VnbEpXZ1lna1dXakd2VDFnYkl4MWhTTmhQalhFSkRoTU5EcHExZmpUR0Q5MHRDSFF6MTAxVHZ4T1g1NFctMXBXWFpNYmR1X1FBUUNlQ1R0cmhGTGZWSG1HdFlPdnfSAZ4BQVVfeXFMTzdfeGRZV3ZJOXAwdDF1OEFQa3c5UHpkeHJOTlRQY01MZ2g3c0xPTTJ3bDJRNEo0WVhJSzRLOXVFZGhVUkJWYnlONTRrRTlOdXJNcUh3R2Q3VVE4cDRTR3FxNHI0WnRxdFd2UzlmUFFCTW5fc0RtdEdSWHo5WHJGTGNITGJCWXRUZEhHZW5TQkpSanNkWF9aMFpfOEVPUWc?oc=5",
-     "source": "Chosunbiz",
-     "published": "2027-01-01T02:47:00+00:00"
-    },
-    {
-     "title": "서울대 구글메일 개인정보 유출…도서관 해킹 한 달여 만",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUmdnbWlkTnhIX2pXbVkzXzFzaC10alZJOVF1SF91dnVOVGxNazUtUUJGY1gxdEZXLTAyWTMtb1NnLWVMbk1fQ3lWSUZZZHRYYlFld1lyb0JGdw?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": "2027-01-01T03:15:08+00:00"
-    },
-    {
-     "title": "[단독] 누적회원 124만 명 디지털 상품거래 플랫폼 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96R1F0T3lYMzhWNXd6VVAzOHdJN3pkWnBRZWJIZXpLbWNKYUVLenFNYzM2cUFnUTVyemRacEZ3UENYUEw2RUY2OWhJQXVrZ1B3d1pZX1BfdFZrS19FZzFyWXhwejVXRzA3c2hFZg?oc=5",
-     "source": "데일리시큐",
-     "published": "2027-01-01T04:07:11+00:00"
-    },
-    {
-     "title": "서울대 구글 이메일 해킹... 이름·소속 등 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWIxODFTMzVMcUF3bjdyVGg3dGFHUlVvYUROZldCVVVfVG5selFybklmbXhacWw5ZkNsajU1TV80dEdXQ0Y2VldvT2sxOEZwdk00VmdubXZid1ZieTlNanFBTVlLcnVKMHJ2OEd5cVVFN3VsSER1NktpdDdYQ2xUdWUtN0lISTVYY2h6NnRFSV8?oc=5",
-     "source": "조선일보",
-     "published": "2027-01-01T04:18:00+00:00"
-    },
-    {
-     "title": "서울대 구글 메일 개인정보 유출…한달여 만에 또 해킹",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSV85MnV6bVd5ci04d3VOcjVibGJEc0hYZFh0akI5VTRzcXFqakxjVzdCNXZQMVhhZG5Bb1IxTHlvaWU5N2dSOW5LQ3M5ZC1RQzYxeHFjU0NFTjZnMkFETA?oc=5",
-     "source": "아시아경제",
-     "published": "2027-01-01T04:36:18+00:00"
-    },
-    {
-     "title": "대학가 잇단 해킹 사고…서울대 구글메일 개인정보도 유출",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXFfemxUT0lJcHhwZWZfM3gyV09YQlpvb0NraDFrS3pXZmdiWkxod1FjWmxpZGRfN2hPQ0JUd3hjWENUSWMyZzYtanNXSGVGSms2NzZNbjlZb1p6cDVYeXpmTQ?oc=5",
-     "source": "쿠키뉴스",
-     "published": "2027-01-01T06:19:46+00:00"
-    },
-    {
-     "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jdWc5QVh4enpxTk8xN3NVTnlGZEJyWml3VTNVZmZ5cTA1WnB1cmM1TWRHNWFkSC0yUzc5ZzJSX1VFWldNSXFkdFB5cTZxS1o0SVltWQ?oc=5",
-     "source": "이투데이",
-     "published": "2027-01-01T09:44:00+00:00"
-    },
-    {
-     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101064500003",
-     "source": "연합뉴스",
-     "published": "2027-01-01T10:24:37+00:00"
-    },
-    {
-     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzcG05aEgzQnNRVDBXY2F2UWgxSmdEbXlwUk5XU2J5ZFM3cERYdXlzaXNpN2d5dzgtZG9nbHJVMGdicmVSYTc1aUdQUUo3eDNJUWc?oc=5",
-     "source": "매일경제 마켓",
-     "published": "2027-01-01T10:24:37+00:00"
-    },
-    {
-     "title": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 우려",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DVmdseXZNWnVqcnFDeWFaLTIzUzBNR29uaXRxNldsMERRTmc2S2NHSFpDSnF2Uy13V0tvR05FaHZxUTNnSUVSS1VOajdqQzdSV3ViTHVsTEd6aDlBMmNnVg?oc=5",
-     "source": "아시아경제",
-     "published": "2027-01-01T10:39:35+00:00"
-    },
-    {
-     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성‥\"유출 여부·피해 규모 조사 중\"",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUU1jMzYyTlBOU0IzdVcyZlBsTVdKWHM2bkxPSFQzSU9WWXdZTVJweHh1d21EYjZrc0JRTFo3VmcwdnM2VnliWWo4Tk9VRG50Wmx1Q2xaVWZxaXdwLXZPa0VzaV8yNGhSQm11MldXVDRJNXRhbnfSAXZBVV95cUxNZUxfdUFEVEdvZ2xfdkVkdm9qbVFOVFBtaHQzVFo5QmNSeDhKUlR2X1dtbS1lUXZMYmpZYkszRGxuSWd3R0VzSlBEUktIUThIMERjdHhnbExScy1iNHdJTDh0Z2dlTVJQLWlKWFh5RlZfMms0ZnVR?oc=5",
-     "source": "MBC 뉴스",
-     "published": "2027-01-01T10:40:26+00:00"
-    },
-    {
-     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOE4waWJpbXptVmVkN1Jkajl1dC15S25wTUdjMENnNWdQMHNkcTViNGQwWC11dGVselR1eUFiN2xrWFpDYlEtX2R6R2U0MFRnbWxMZ0pCVllIbmNwRU5oNDVtZDE1UGtkYl9CdlVQeGN4MURjWHdzd1Y1all3cGI3VXVKUGpQMk5GRmNhcmNBV2LSAXNBVV95cUxNdGJjRktHLTJNWEtIRmQ4eGFlWGx3VmJ2dnRjZXo4M3NuVU9WOGNvMVpYS3FlM3djXzVuekdzdFhmNWk0bWtTeWVzSVBBbi14bThpSnFWYmFva0xrcU9wSlllU2lsUmh4MkdLOVJFemNWbl9R?oc=5",
-     "source": "한국일보",
-     "published": "2027-01-01T10:59:00+00:00"
-    },
-    {
-     "title": "볼보자동차코리아도 해킹… 개인정보 유출 가능성",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZUUwM3N1REc4aDF1cHpRakFqcXd1NVpKSVhxWi1hNTZQeHp0VWZENU0xeENKSjJHSENrTVB3QjdFTjhJYWhEVGtaSjBzVjdTd0ZoTThFUWtQcXdzZmI5ZGt4cDBYWG9OSFE?oc=5",
-     "source": "천지일보",
-     "published": "2027-01-01T11:22:10+00:00"
-    },
-    {
-     "title": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSmdmMURoS1NVU3RweHBpaVU4eG1BWGxqcDFNTXR0M0trQnFQemx4aVExWDZCVDg2YlZ5RUM1T3F1QjNCNWVCSUNSTEl5bWVHdzBEcXB1UEppeW8?oc=5",
-     "source": "에너지경제신문",
-     "published": "2027-01-01T11:28:23+00:00"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 사고…대학가 해킹 잇따라",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50R3hyWjlEVnZUVE1hMGNkUnR0Wml2QjNvc05CSG4zVDVaNVg1clNjdkRDM0RwYlljQmNwTkgyUU1kQm1VejVsdnBlYXJuRlp2SDRCN1RPdnNTcDZWMmJ4R0g2dzI3NXMwd21DTUhB?oc=5",
-     "source": "아시아투데이",
-     "published": "2027-01-01T11:40:16+00:00"
-    },
-    {
-     "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FbHBFTkpkOTdFbkh4SXRVcmtES2tpX2swRmdRc20yX3N4ZlZESERXNi0wc2NxM0lpZlNfWXhUNi1nYUVEeDZENGw3YmJsbmNBYXRwTW1saXdzY0p0X1JDZWFaLTJUV2VxRXcwOVZnNndMVnZ3dUtwTFhqSGtqczTSAZMBQVVfeXFMTjBvYXVHQl9MYjRHaUJxYXhvZDBUT2JtY1hOS1FjbjlOSnVhQ2dzbWlOcm5qVDRLZGlXQzJ4ekxRcTJkMDVQSHdwRUkxamZWQjNOVjRiRWg1V2hLVU1faUhMX3lXdlJiNlA5LU1sVmFXT00xWmhQNmJ1YUxiVk15NmN0Vk5GSE1vc2VRVks2OEp4R0xv?oc=5",
-     "source": "Chosunbiz",
-     "published": "2027-01-01T11:41:00+00:00"
-    },
-    {
-     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1V1pvZzVsRWIxbHlpRWZuSEdwRDBHazFfb09yNmRZVEJmVnQzbzJ4RWVfQ0tvNl8zZGRIS1c0cG9OY0wxQlJfblZISHJnRE9vMG90ZXFhb0RrSERETWdBdXdR?oc=5",
-     "source": "에너지경제신문",
-     "published": "2027-01-01T11:44:55+00:00"
-    },
-    {
-     "title": "개인정보 유출 신고포상금 도입…\"과징금 최대 30% 검토\"(종합2보)",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0T3ExazF0VklQOFdYX0JKcWpKd0MtZk5MQXJBN2tHVHJ4bTJJeEllbVNyOGlhQ3FsWm5UM0VKemlaODlIRWM4N1BRZEwtUzZhSFE?oc=5",
-     "source": "매일경제 마켓",
-     "published": "2027-01-01T07:54:12+00:00"
-    },
-    {
-     "title": "대학가 해킹 쓰나미…서울대·연세대 등 연쇄 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6eXpDdUE3MDJFdU1DX2dZOHRiRVVYOU9ZdmdXMVVQMGU2QzRmNGFPNUJNV2Z5QUp6NmVfdTVkazZSRTlWWmxGRnVYUm5oYVR2N3RaaVU2Q3RaMEdzSVR4TXJ0VUPSAWhBVV95cUxQbkFNM0NERFFhRE4xSTRMUHNzWWhMUzJIelFvbV9sVGpXZ3lSUy1EUXZrY2xYdVo1QzNvRHR3bTNqRGRrSFBZYmZGUE8yUDlPLUlCT2ZseFFuMFJPSjJhXzQyUWdpYkxocA?oc=5",
-     "source": "법치뉴스",
-     "published": "2027-01-01T09:14:51+00:00"
-    },
-    {
-     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GdC1EYlB0QXc1VGpZdVVJU2lQSThTbGgteGtoSEUxOU9VSnJXeXhLNmFYZjFpVkRyQWFFQmRGWkExbjAtY3FiY2JJeDJIWUhoNzAxbDhNMEVCQWZXMlZyNDJjUQ?oc=5",
-     "source": "데일리환경",
-     "published": "2027-01-01T11:58:16+00:00"
-    }
-   ],
-   "source_count": 38,
-   "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-   "created_at": "2026-12-30T22:26:16.078790+00:00",
-   "updated_at": "2027-01-01T16:58:32.770520+00:00",
-   "score": 5
   },
   {
    "id": "98315afa0373e0ff",
@@ -2752,100 +3636,6 @@
    "score": 1
   },
   {
-   "id": "b253d53dd86b0e37",
-   "title": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNzhvRk1SRjZfdF9wQVN1OGdWRVFWVzNkTFc2MXc1QkU3czZhVlk0VzJRZ1V0VXVHV3hGRkdiR2w0MGJWN0ZobVVoOUNOelVlV2VZ0gFYQVVfeXFMTXRKRmRFdFRMbHRyc2NqLUJDUlJvMzZvNzI5cGFuQ3lpYzZlNTN0d1VmbUxQRHlReWhvaFloQ25NQ0EzZ3o4bXBBTGNUNUl3cnJCbkJqNjgyWA?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "개인정보"
-   ],
-   "articles": [
-    {
-     "title": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pNzhvRk1SRjZfdF9wQVN1OGdWRVFWVzNkTFc2MXc1QkU3czZhVlk0VzJRZ1V0VXVHV3hGRkdiR2w0MGJWN0ZobVVoOUNOelVlV2VZ0gFYQVVfeXFMTXRKRmRFdFRMbHRyc2NqLUJDUlJvMzZvNzI5cGFuQ3lpYzZlNTN0d1VmbUxQRHlReWhvaFloQ25NQ0EzZ3o4bXBBTGNUNUl3cnJCbkJqNjgyWA?oc=5",
-     "source": "SBS Biz",
-     "published": "2027-01-01T02:27:00+00:00"
-    },
-    {
-     "title": "서울대 이메일 이용자 개인정보 유출…유지보수 업체 침해사고",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZVpKYmZLZXFUeVBrMG5aTVNLMEVPNHNOaHVucDlOOGkwT2xuU00zRkE1RW5RZmplRzFrb2xQd0tCOEljSW9jWnVWVU5JMkVLYk04Y2NaaVJ6d9IBX0FVX3lxTE9tNWxULV9nbEhuMHBCc205a0l5V0htX1VIVEJzMTEyRDVUNTIyb0NtMG9GZ3dhZk51VVZROXF4U3ZqVFNPSVpxZTU1c1lhZ3V6d1VjVWtuS0dQa0N3cjVz?oc=5",
-     "source": "경향신문",
-     "published": "2027-01-01T02:28:00+00:00"
-    },
-    {
-     "title": "서울대 이메일도 뚫렸다…이름·소속 등 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HdmJVR2FxVWF6X2U4bUZwS180Rm1pRGNLOU5ESmljazQ5ZFhmVW1qRVVrWXRpTUIxZ0p1WGhnTWlfbWxJWVFWaElXSjBMQm1VNWfSAVNBVV95cUxQeXY0eV9fQmh4RkNNRjlwUjdLNm5PR3lRQ0Z6TDZscTh3WFc3ZVNuTjFoZmlWbjl0VVpxemRwcFJJUjVRMHVYSmY4dlFqU3dfZEVoZw?oc=5",
-     "source": "서울경제",
-     "published": "2027-01-01T02:41:49+00:00"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPRnRWR3lZczhvVlB2SnEycS1SMGNrRmpyMjNkb0I5aVB5SThWQkpSSEJiUUZLRFdSR0ZUbW5ETC1tRU1CcmFib21iQTVfMm1QbkNLZ19qZ2hnVWNUOVdHZjBfcm9KZw?oc=5",
-     "source": "비건뉴스",
-     "published": "2027-01-01T06:54:53+00:00"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 이름·소속 학과 등 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UcXp6UlBUeDREUEktM0FUOWR6cHF2SEo1YTd4WFFFZmczb1pQMWZ2cGpESHBhNEgwRm5QbzZBR2ZHaVFhSUc5c3dYcjZiS0VHMHFRNkM3Vll5ZWxpNGpFVmVieFg4c01EUjVGYVZvUm85TWI0NzNNWNIBeEFVX3lxTE41TWFnS0F4aHNVNkJmY0NscWJYUEVBTkRPUlJKYk1QSzZ5MElUUTdyZVExNHk2RlNnZnlFeGtuZFRRYWlyV2N4VUl4RkZ2ODdYZEtwOUl4U1QwOGJsY1ZKWkVCTFg5VnFPbkF2bVozWjlGM0FKNHRNdA?oc=5",
-     "source": "MBC 뉴스",
-     "published": "2027-01-01T04:05:53+00:00"
-    },
-    {
-     "title": "서울대 구글메일 이용자 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRkxVdEdKUkdJTF9TZkd4anVnYUw3dElTVnFrdEpJRExDUk9Jd2gzbDdIOUY3NFJmU2hkUWxoZFlQNFhkbTV0cXFrS1Q0bHNEbjdBaVFmaXBlYm9lQ21aeUtvelQzSWN6LUgwNEJMUVZVWHdJZ1hvSzZmRWRpNmItTzIzUU1IU3h1ZlgyVjd3?oc=5",
-     "source": "국제신문",
-     "published": "2027-01-01T09:17:00+00:00"
-    },
-    {
-     "title": "서울대 구글 연동 이메일 이용자 개인정보 유출 [자막뉴스]",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INGJKei1pa3VBdzBETnZPdnhrdnhqd3hXN0ZpdnVfSTQxMG5WSkRGYUszaEh4WnNKQkhwaGVhbC1MR3RrWGdqdUNqVk91NW9jd0UtZEZJS0RwWFo3OEHSAWNBVV95cUxPR04tUHYxTTFscmtHcHFQS1NFT2x0QzVzZDUwcXhsTjQyMEI1S2hyODNCZU83bVpMLWR3STdQT0tEVXQtazF4V2ZJQTJnQVpEOFdEREVvQzJBZklhcU10OEtrS3M?oc=5",
-     "source": "채널A",
-     "published": "2027-01-01T09:23:00+00:00"
-    },
-    {
-     "title": "서울대 잇단 개인정보 유출…자유전공학부 1974명 정보 2년 가까이 노출(종합)",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52a01VTGJkV2M1TnEwSVhteUU1NXJIQW1BSUJFcjYwMjRfU0YxUG1nd1hwU0ZzSEE2TEl2RTJVMnBqd0hxNV9zRTZzY2RMTDhRM2lvbDNOSHUwajFsLXpaMGVfTkE?oc=5",
-     "source": "뉴스1",
-     "published": "2027-01-01T09:28:58+00:00"
-    },
-    {
-     "title": "서울대, 한달만 또 개인정보 유출…구글 메일·깃허브 잇단 구멍",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JNU5TWVI5WC0waDktcHVKQTBLODVTQVpicjdhUTdjU3ppNXc0VDgybVJoSXVUWVI2bTJMeUdNM0FGWHlEMXBQME4tUkhDNDF2QllIb1dPTjBPSXRhZjdMQWdnSGthNGQwc00tekFmWQ?oc=5",
-     "source": "전남일보|진일보",
-     "published": "2027-01-01T09:38:39+00:00"
-    },
-    {
-     "title": "서울대 또 개인정보 유출…학생 1,974명 학적정보도 2년 가까이 노출",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Jd3pmd3RVdnlyVC1uNmlyZVUwSEFZQ0FKd256SDkzMmVNbTFEZUpQMEVnRGprcnYwbmc0Z1plYlc2aWFWOGtORU1saERhN2dqTjd4Y2tzZ2dJZFZQeU4wRw?oc=5",
-     "source": "KBC광주방송",
-     "published": "2027-01-01T10:33:04+00:00"
-    },
-    {
-     "title": "서울대 또 개인정보 유출… 이름·소속·이메일 등 유출",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUUVBd1pQMHBaOFJnb2xKeVNjQVZTeUFGZ1hQbV9qTmpaNDJTT2x6NTBtQzZkQ1pGeUl2MzRwWWhyVm8wS1VCN2Z5MHdOcFRNeW1CeGFlVTVvQ19vWnIySEplcXkwcTdHemc?oc=5",
-     "source": "천지일보",
-     "published": "2027-01-01T10:39:38+00:00"
-    },
-    {
-     "title": "9개월 전 경고 놓친 서울대…개인정보 줄줄이 유출, 관리 책임 도마",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xbllxa0pJemJMR09TTy1vMWYtT0hKUGRma1o4T2MzcWI5cTJYdlRqZllobHBSSnVwMFNnd09pSGRhQ1F5a0JIVDlwSDZKeHZfMnJpUGVKb045Zw?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": "2027-01-01T11:00:12+00:00"
-    },
-    {
-     "title": "서울대 구글 이메일 이용자 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cUtxQUhyaHA3ekl0UkJldTRGZjZfM0ZRUUNuVkZsOF9YdWJHZ3gzUDhKRmVqM1k1NGFiWVdveWFJRm1ScmViNngxU0otaVBmWVBBTk9rSVNfeE5GN29IUGU4UXdZdw?oc=5",
-     "source": "KBS 뉴스",
-     "published": "2027-01-01T08:06:00+00:00"
-    }
-   ],
-   "source_count": 13,
-   "summary": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
-   "created_at": "2027-01-01T03:03:40.832379+00:00",
-   "updated_at": "2027-01-01T15:03:03.782469+00:00",
-   "score": 4
-  },
-  {
    "id": "18d00a0db4ae2b8b",
    "title": "지금까지 잘못 알고 있었다?! 식물 이름의 대반전!",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qc2xtc2tDd2k5U2tQd1lyR2RzRzRsTjJPblJEeXNTTEFPYzdKWlYtOGdwdmZ2RVUwbWFhd2tKdjNUNFNoNE4tVm9jcFZZT0x6YTF2UWVnaWlsSk1HTmVqZi1QWmxpZVlzMHgwTQ?oc=5",
@@ -3268,26 +4058,6 @@
    "score": 1
   },
   {
-   "id": "13aac6eda7e66028",
-   "title": "충남 서산에 대설주의보",
-   "link": "https://www.yna.co.kr/view/AKR20270101069300527",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "충남 서산에 대설주의보",
-     "link": "https://www.yna.co.kr/view/AKR20270101069300527",
-     "source": "연합뉴스",
-     "published": "2027-01-01T12:33:51+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "(대전=연합뉴스) 기상청은 1일 오후 9시 30분을 기해 서산에 대설주의보를 발효한다고 밝혔다.",
-   "created_at": "2027-01-01T13:14:01.377490+00:00",
-   "updated_at": "2027-01-01T13:14:01.377490+00:00",
-   "score": 1
-  },
-  {
    "id": "9ba12da4695bb7bf",
    "title": "2027년, MBC 청년 기자들이 청년들의 얘기를 전합니다.",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WWnFwOFNKVjgxaWpXaGZfSElnQ1Q0NVNpalZLLWNqWTJ6ai1hVm04b2NJaFJGeDlTRjBZaWMtLTQyNURXdEpMZm9zMUhSLTBDNS1VRFhqN1E3OFRTOHBnUXg2dDBSN1BkVTFrT0VFdnVmYmRudzMzcWh30gF6QVVfeXFMTVpISGx2ZXNwUjEtaURHVFB3RjdFY0FVbUtDcW1VTEJGcDdxaW1kNXpzYWJkbUZfWHlYMHV2RGRmck82cFJSYmJNbmQtbjZCcDJ0OHltZFBrZXBPM1h5V0JSdkxhaDJPd0EtZTh5aE0xWjg3MTk2ZUF4dkE?oc=5",
@@ -3545,32 +4315,6 @@
    "created_at": "2027-01-01T13:14:01.177908+00:00",
    "updated_at": "2027-01-01T13:14:01.177908+00:00",
    "score": 1
-  },
-  {
-   "id": "d039577a1074f8f0",
-   "title": "경북 울릉도·독도에 대설경보…포항 등 3곳 건조주의보",
-   "link": "https://www.yna.co.kr/view/AKR20270101034800527",
-   "category": "사회_정책제도",
-   "keywords": [],
-   "articles": [
-    {
-     "title": "경북 울릉도·독도에 대설경보…포항 등 3곳 건조주의보",
-     "link": "https://www.yna.co.kr/view/AKR20270101034800527",
-     "source": "연합뉴스",
-     "published": "2027-01-01T01:58:03+00:00"
-    },
-    {
-     "title": "경북 울릉도·독도에 대설주의보 해제",
-     "link": "https://www.yna.co.kr/view/AKR20270101068200527",
-     "source": "연합뉴스",
-     "published": "2027-01-01T12:03:30+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "(대구=연합뉴스) 기상청은 1일 오전 11시를 기해 울릉도·독도에 대설경보를 발효한다고 밝혔다.",
-   "created_at": "2027-01-01T03:03:40.284494+00:00",
-   "updated_at": "2027-01-01T13:14:01.158188+00:00",
-   "score": 2
   },
   {
    "id": "d59fc67c7f9a3519",
@@ -4689,67 +5433,6 @@
    "score": 5
   },
   {
-   "id": "9228959a6e89d6c8",
-   "title": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "개인정보",
-    "보안",
-    "플랫폼"
-   ],
-   "articles": [
-    {
-     "title": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OY0tMT1lqQzhiN3lhdXpjcmxDS1lzaERNVHBPaTRWdVpSVW0wQ0lUQXItNkE1enZVZ2hxRUlYMWtZNjd4NGpaM3pEMm1pdFVzeE03aHJFTmZoOTZZMmNjMjFGVGRVMmMybHlRSA?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-30T14:21:21+00:00"
-    },
-    {
-     "title": "AI발 해킹 경보 속 AI 기술 도둑질도 속출… 글로벌 사이버 안보 비상",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43V3hCZXFMTEhUNGdDQWRHakxvMnlDLVVoa21BVVRhVEhsN1NoWTZqcl93V21FdjRMZjVYc0V3aG80QTJ0MnZ4Y2MwaEk3bjJ5NEYxUnUxeFJsZlZwN2pZSnRxYi1WTzBSdWpUMVY3dU9uUkXSAXNBVV95cUxON1d4QmVxTExIVDRnQ0FkR2pMbzJ5Qy1VaGttQVVUYVRIbDdTaFk2anJfd1dtRXY0TGY1WHNFd2hvNEEydDJ2eGNjMGhJN24yeTRGMVJ1MXhSbGZWcDdqWUp0cWItVk8wUnVqVDFWN3VPblJF?oc=5",
-     "source": "한국일보",
-     "published": "2026-12-31T05:41:00+00:00"
-    },
-    {
-     "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
-     "source": "데일리시큐",
-     "published": "2026-12-31T07:10:52+00:00"
-    },
-    {
-     "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5",
-     "source": "한국경제",
-     "published": "2027-01-01T01:33:59+00:00"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상'",
-     "link": "https://www.yna.co.kr/view/AKR20270101035300004",
-     "source": "연합뉴스",
-     "published": "2027-01-01T02:20:54+00:00"
-    },
-    {
-     "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
-     "link": "https://www.etnews.com/20270101000088",
-     "source": "전자신문",
-     "published": "2027-01-01T05:38:34+00:00"
-    },
-    {
-     "title": "서울대 또 개인정보 유출... 이메일 서비스 유지보수 업체 해킹",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96YjY2b1JvQ2RtRld0MDhMMWNKMTNCNU1acW5VRXNiTDRhTlQtU3JLYW1vSGNaZzhqcHpQQ1VWWW9laTBENG1Od2pnQQ?oc=5",
-     "source": "민중의소리",
-     "published": "2027-01-01T05:18:18+00:00"
-    }
-   ],
-   "source_count": 7,
-   "summary": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
-   "created_at": "2026-12-30T22:26:15.994316+00:00",
-   "updated_at": "2027-01-01T13:14:00.627513+00:00",
-   "score": 5
-  },
-  {
    "id": "d920bad6a66b63e6",
    "title": "2026년 수소발전 입찰시장 개설",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdVowOXpkN1R2SmxjQmhfb0YtdC1nbUVYaDMxcGN3bjNlTkNQZnNTRktkenpNY2lvdEdjQUpEdnJjN1VZZnF0eG5CTi15akdwdlByNFJES2dTSEtlbnNkLUtPWnk3X29vT3hxZFJaV2puY2RfV3ZxOHB0TlZNVEV6amZiOTJ5NUdXVW9ldU02UlRMcFhYNGExMzN6cVJqcTU3czVocjgwR2ZKRXlqSnFLVmh6eDZtVXFxeFJlMzk0S0xrYzhubEZtZTFtTFo4QQ?oc=5",
@@ -5047,58 +5730,6 @@
    "created_at": "2027-01-01T10:59:35.077040+00:00",
    "updated_at": "2027-01-01T10:59:35.077040+00:00",
    "score": 1
-  },
-  {
-   "id": "c0a6df41e586e1c9",
-   "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
-   "link": "https://www.yna.co.kr/view/AKR20261230137700053",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "[새해 달라지는 것] 대구시, 청년 자격증 응시료 최대 12만원 지원",
-     "link": "https://www.yna.co.kr/view/AKR20261230137700053",
-     "source": "연합뉴스",
-     "published": "2026-12-31T01:01:03+00:00"
-    },
-    {
-     "title": "익산시, 청년·신중년 신규 채용기업 지원 확대…1인당 최대 840만 원",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNOGYwZjN4dnBfWVRGOFJBZXc1ZWtDWG1yQTFWbWtNdXI1bXdyZTNCUFkyeTM4a3kwVVFYSG5iMFhKWjBnZGNZM080cUZyZW5ycUJnWVhMU1N0OTQ4?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-31T04:50:00+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2bTJwaVVPazRrTGVqRmpBS1I5TVhabmZLMzVaZE45Q3BScFFITDBKMEJqenhNT29DcG56V3ZlQk5RbHI4b1dYWWFDZXlweE5HekFWbFRKa3RfbDROV1Rsam5aTXA2SFZ5LVQ4VUtVUQ?oc=5",
-     "source": "뉴스파이어",
-     "published": "2027-01-01T04:40:42+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9na3E4ekVhWkd5YkhhSjNvandXTC1HX2QtLXBIX1dYRENkbEh0Z2dXeGVWRDV6WlNzVUd0eE9qRTFza0Z3d3BiNjlyQnpvbGpxZGJUTXZudkpOTVU5aGkwSDk1dmJVVENzb0NfeGhKZTlKRnRj?oc=5",
-     "source": "글로벌뉴스통신GNA",
-     "published": "2027-01-01T06:18:02+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원 > 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40UzhVUXc2dVVDbGZSODQycmFYcUpkQkIzTTJaUkNkNGxrT0h0cGFDX0d6aS11c2VqS011MXRMOVVnRFUxSXpSQXp4RQ?oc=5",
-     "source": "더코리아",
-     "published": "2027-01-01T08:59:57+00:00"
-    },
-    {
-     "title": "안산시, 미취업 청년 20명에 ‘드론 1종 자격증’ 무상 교육 지원",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82TFFBNTlmVWFBclF2M0dsOWkyOEFBYU5aQTFHWWdPWUhqV3h0NGpWOVprSjhxLW1seFJFWU5Sa0pYM2tuUG1oN0dwWFpsbEtUTy1SczdFY1N1TzRKMk9lY0RJYnMzdw?oc=5",
-     "source": "화성저널",
-     "published": "2027-01-01T08:45:11+00:00"
-    }
-   ],
-   "source_count": 6,
-   "summary": "(대구=연합뉴스) 이강일 기자 = 내년부터 대구에 주민등록을 둔 미취업 청년은 각종 자격증이나 어학시험 준비에 필요한 응시료를 1인당 최대 12...",
-   "created_at": "2026-12-31T01:19:18.789326+00:00",
-   "updated_at": "2027-01-01T10:59:35.073577+00:00",
-   "score": 4
   },
   {
    "id": "bfa3a78e1b6faac4",
@@ -7937,29 +8568,6 @@
    "score": 1
   },
   {
-   "id": "a8d8b91ace976b05",
-   "title": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpX3VTamJOMTVwcFhMOTdNdzN1Qkc0LThxdHZNU09IY2pLYnZGQkR1aUQ4cFJKdXFDWUFienR2cVlKbUUtWVp5YkJJTTQ4MXlyVW1GVmtBTEFrY1NTYUl0Tl93TFZkdw?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "건강",
-    "가족"
-   ],
-   "articles": [
-    {
-     "title": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpX3VTamJOMTVwcFhMOTdNdzN1Qkc0LThxdHZNU09IY2pLYnZGQkR1aUQ4cFJKdXFDWUFienR2cVlKbUUtWVp5YkJJTTQ4MXlyVW1GVmtBTEFrY1NTYUl0Tl93TFZkdw?oc=5",
-     "source": "데일리대구경북뉴스",
-     "published": "2027-01-01T06:04:08+00:00"
-    }
-   ],
-   "source_count": 1,
-   "summary": "문경시, 새해의 희망 나누고 가족과 이웃의 건강과 소망 성취 기원!",
-   "created_at": "2027-01-01T07:31:51.273089+00:00",
-   "updated_at": "2027-01-01T07:31:51.273089+00:00",
-   "score": 2
-  },
-  {
    "id": "1a1d1f018f395a5d",
    "title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹에 유럽 일상 마비",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmliQlRaQmN6ZC1NZlFOX0MyTUduRzdmVTZDeGxYUm5McHJGdFctX0h5T1JRVHhZWUFvUnJzc0lIR0prejllZEs5RW5FUW1yRzNsRVRSYkZ5a05VRlc4algxQUZINEhrSjVZWEVva2pnUmVEOFRJNV9qWVNDSlVCcFRkd2ljaXFuNDB1N3dzdHBlUHgxTU02d1NJZFhidw?oc=5",
@@ -8337,34 +8945,6 @@
    "created_at": "2027-01-01T07:31:50.631929+00:00",
    "updated_at": "2027-01-01T07:31:50.631929+00:00",
    "score": 2
-  },
-  {
-   "id": "31f014a370c1792e",
-   "title": "청년 임대주택 청약도 AI 시대…11건 중 1건 '집지켜' 이용",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvRm5EN29idnUxdzMwSElSWllTeHBHRV9RS19wZGVrZXpqR1lERF9ILTVfMFpqX1ZCQ0hSWnVINFBaMEJ4Q1JBNTRTbU1kVnFEdGtHc05JOFRmNVZRRjlsSXpDT0JycFJXeGfSAW9BVV95cUxOVnUxdnUxOU9wZEZnYnIzTXBMNXBvUnN6YnhIckdtc1AxS0RqcDgxUWRWZWg1V2N1Skw5TXFrYy04UDU3QTJCUWk4bFFTZ1p0QVpSREZLT2pYcHljY0dMaE00cng1OW5GX1ZCbTN4REE?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "청년 임대주택 청약도 AI 시대…11건 중 1건 '집지켜' 이용",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvRm5EN29idnUxdzMwSElSWllTeHBHRV9RS19wZGVrZXpqR1lERF9ILTVfMFpqX1ZCQ0hSWnVINFBaMEJ4Q1JBNTRTbU1kVnFEdGtHc05JOFRmNVZRRjlsSXpDT0JycFJXeGfSAW9BVV95cUxOVnUxdnUxOU9wZEZnYnIzTXBMNXBvUnN6YnhIckdtc1AxS0RqcDgxUWRWZWg1V2N1Skw5TXFrYy04UDU3QTJCUWk4bFFTZ1p0QVpSREZLT2pYcHljY0dMaE00cng1OW5GX1ZCbTN4REE?oc=5",
-     "source": "머니투데이",
-     "published": "2026-12-31T10:00:00+00:00"
-    },
-    {
-     "title": "청년 임대주택 신청도 AI로…집지켜, LH 서울 청약 9% 지원",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LdTN3VHBLcWhUbEpXd3ViWWtod1Bmcl9JbnRoQ2ZoYXhsY25LcU9odUZGRGF4WEFlZ2xlejdrSXdESHNxZXhmRmVodzhnSjRBVnhKLWg2QkVWTXZWTzhyQlh5N3IzVTJ3clZv0gFvQVVfeXFMT2VzRFpVMjNSdEh6eDdXS2xjX3UwYnRKa29CaVRXOWlwRkpzZVV5SE1Md3N0aG10aVR1ejNmQnRFeWgtRzhEc05lcGk5allZQUxmUzZXdzlOVFExVlFvc3hhVHk4N1JFR1BwOVNtRmxJ?oc=5",
-     "source": "한스경제",
-     "published": "2027-01-01T05:15:00+00:00"
-    }
-   ],
-   "source_count": 2,
-   "summary": "청년 임대주택 청약도 AI 시대…11건 중 1건 '집지켜' 이용",
-   "created_at": "2026-12-31T13:13:46.458271+00:00",
-   "updated_at": "2027-01-01T07:31:50.608747+00:00",
-   "score": 3
   },
   {
    "id": "62f9fe437e0b670f",
@@ -14424,73 +15004,6 @@
    "created_at": "2027-01-01T01:27:46.664427+00:00",
    "updated_at": "2027-01-01T01:27:46.664427+00:00",
    "score": 1
-  },
-  {
-   "id": "9892878670a00b8d",
-   "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
-   "category": "사회_생활문화",
-   "keywords": [
-    "가족",
-    "교통",
-    "주거",
-    "청년"
-   ],
-   "articles": [
-    {
-     "title": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BZGZNVzRqWDFYM1NWVWtXaWZZV3lIcDZ4d0p2TVNrdld1Y0YzazFoZ0Uxc0tWLW8xU0FGYXd5MV9fc21hZExJ?oc=5",
-     "source": "www.pinenews.co.kr",
-     "published": "2026-12-30T23:08:00+00:00"
-    },
-    {
-     "title": "강원 고성군, 청년 공공임대주택 공모 선정…국비 49억원 확보",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVExtLUtfNmNIbnhwTVV4TFkxeUpWanRRSFdxem1rWHpsZGhOdXBJa0s3MlE0djVXU3JwQWY0ZmxOdWVGN19ZemVDSGVwS2JkOVJQVGlFOXNQcDTSAWBBVV95cUxQTTBVdFc4d0wyeGlBUXFIOWs4d3BpM3RXWVBCQnYyRWh5UmVzMW5YVFd3SDM4dTBGM1htMXNLNHRqM3FVVzgtTjVlLThpWGFlZDVkMVVFN3Y2RzJJbDNLZGw?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-31T00:21:19+00:00"
-    },
-    {
-     "title": "경남도, 청년특화주택 공모 선정…신진주역세권에 124가구 공급",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BVnlPM1ZDM2lnWVVRSlh5M1JmMG50UW5ncFFGRkNqcGFQUU9Sb3BfSHVoZ1ZZTTEtS3J0VWk0aHJUQjFEa2ZtNEdqbDJKbC1zZ3YxN0pQbGpRVWJ5TU5jbnZLLW1ZcWJKU1FN?oc=5",
-     "source": "CNB뉴스",
-     "published": "2026-12-31T00:32:33+00:00"
-    },
-    {
-     "title": "고창군 해리면, 지역제안형 특화주택 공모 선정…청년·농촌유학 가족 정착 기반 마련",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sYzhCcTNMYUtYT0VZSmxuemVkZU10elNRaFBCQkxBMUdybkItbVBNYVhQb2RRbjZxWnJhTVdMYVg4c3BYQVJfY0s2Qlg5ODJ6ZW95R1VLOF9WX1VLX21aRUFWdTFONjA?oc=5",
-     "source": "이로운넷",
-     "published": "2026-12-31T01:14:15+00:00"
-    },
-    {
-     "title": "하남교산에 청년특화주택 208세대 들어선다…국토부 공모 최종 선정",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yOUM1eGxVWXlIbHg5MExrYzFVMnBGZVRVUU1WVndKQURvU19aQVVxS2Z1Y0pqSnhBSnZNd0RMYTluMko1MjY3SFNTZDBzaEQ0UjV2V191YlplWC0wNmxqX2RuU3FPOXc?oc=5",
-     "source": "이로운넷",
-     "published": "2026-12-31T09:25:33+00:00"
-    },
-    {
-     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZmdZSkhiVVJuUG9qSWhXcVBjS3p2SmgwR2NkQ3RaeWd3LXZpZVozV0JNQ1ZpbmNwM0pCYWdOS3ZGdmVJN0pFaEpjbnVVcmlmVmpCcHgzTW1Icm5lMW9ORw?oc=5",
-     "source": "https://www.newsgb.co.kr/",
-     "published": "2026-12-31T09:50:10+00:00"
-    },
-    {
-     "title": "고성군, 거진읍 일원 ‘청년 공공임대주택’건립 국비 공모 최종 선정",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44Sm5PM09oYWNBdmtwWGFPeGNRczUtRkJSbFl5WWxJZXNicFZIaEJsb1dBdDdKd3FiWUdpc0dSOExMR3BvSVRLRTlET0Rxb1lHS1Z1Ng?oc=5",
-     "source": "타임뉴스",
-     "published": "2026-12-31T10:02:00+00:00"
-    },
-    {
-     "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
-     "link": "https://www.yna.co.kr/view/AKR20261231103900052",
-     "source": "연합뉴스",
-     "published": "2026-12-31T23:35:00+00:00"
-    }
-   ],
-   "source_count": 8,
-   "summary": "“대학·산업단지·혁신도시를 연결하는 청년 정주거점 마련”... 경남도, 국토부 특화 공공임대주택 공모 선정",
-   "created_at": "2026-12-30T23:56:22.601024+00:00",
-   "updated_at": "2027-01-01T01:27:46.654816+00:00",
-   "score": 5
   },
   {
    "id": "872add1f5e7a621a",
@@ -28361,41 +28874,6 @@
    "created_at": "2026-12-31T07:30:31.507220+00:00",
    "updated_at": "2026-12-31T07:30:31.507220+00:00",
    "score": 1
-  },
-  {
-   "id": "82291fbe27f8cc84",
-   "title": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVWhpZ3pGYWhzeHpCOF9aUmh5aVdTZG55T01WalJBUmw4OHJLLWpqVm5XRUt0cFd2Sm5xOG5RRWw3VFJ5THVVUWNfMUNDa2RfX1FRdm94TUFaZDMzNnZlblREZHU?oc=5",
-   "category": "사회_기술미디어",
-   "keywords": [
-    "AI",
-    "인공지능"
-   ],
-   "articles": [
-    {
-     "title": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVWhpZ3pGYWhzeHpCOF9aUmh5aVdTZG55T01WalJBUmw4OHJLLWpqVm5XRUt0cFd2Sm5xOG5RRWw3VFJ5THVVUWNfMUNDa2RfX1FRdm94TUFaZDMzNnZlblREZHU?oc=5",
-     "source": "주간동아",
-     "published": "2026-12-30T22:00:02+00:00"
-    },
-    {
-     "title": "카카오 AI 비서 ‘하츠’ 수익 모델은… 선물하기와 카카오페이 연동?",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OM2haN3dZR0VtS1NGaktzSk51X2VOdzMxc2djTHRWNVF0TXNibUtpcVVnQTZVcHM1S05nbzQtNWhEVy1BSVVsLUFyMmFxUVRqVTNINkY0WHhjOG00d1ZuZzVUaHNfVkdYV2tWVGdn?oc=5",
-     "source": "이코노미톡뉴스",
-     "published": "2026-12-30T23:02:07+00:00"
-    },
-    {
-     "title": "'AI 국가유산 해설사'와 함께 만나는 경복궁…해설 시범 운영",
-     "link": "https://www.yna.co.kr/view/AKR20261231098700005",
-     "source": "연합뉴스",
-     "published": "2026-12-31T05:18:55+00:00"
-    }
-   ],
-   "source_count": 3,
-   "summary": "카카오, AI 비서 ‘하츠’ 시범 운영… 카카오톡 중심 AI 사업 확대",
-   "created_at": "2026-12-30T22:26:16.623470+00:00",
-   "updated_at": "2026-12-31T07:30:31.465915+00:00",
-   "score": 4
   },
   {
    "id": "3ca6ad12521c82b6",
