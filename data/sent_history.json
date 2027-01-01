@@ -5451,7 +5451,155 @@
   "ccd184d85fd5d3bb": "2027-01-01T15:03:04.082106+00:00",
   "2914a03b8f0a0ca6": "2027-01-01T15:03:04.082106+00:00",
   "6b1ef0bd5a151343": "2027-01-01T15:03:04.098395+00:00",
-  "54aef9a529646291": "2027-01-01T15:03:04.098395+00:00"
+  "54aef9a529646291": "2027-01-01T15:03:04.098395+00:00",
+  "9c1a81f68e67a51c": "2027-01-01T16:58:32.415293+00:00",
+  "aef52af98dacd7d9": "2027-01-01T16:58:32.415293+00:00",
+  "9f3131e7f4b0dcb2": "2027-01-01T16:58:32.439071+00:00",
+  "b95e800ee876ae57": "2027-01-01T16:58:32.439071+00:00",
+  "8706510aea4b3444": "2027-01-01T16:58:32.461445+00:00",
+  "9f4cbb9851aafb32": "2027-01-01T16:58:32.461445+00:00",
+  "4eae5e7b5852e029": "2027-01-01T16:58:32.483800+00:00",
+  "3e39ffafcfd79922": "2027-01-01T16:58:32.483800+00:00",
+  "081813505d8c5c7f": "2027-01-01T16:58:32.505805+00:00",
+  "cb1a270e712f2237": "2027-01-01T16:58:32.505805+00:00",
+  "54e0018a22685fa6": "2027-01-01T16:58:32.527879+00:00",
+  "7f4e2af1fc48f0f2": "2027-01-01T16:58:32.527879+00:00",
+  "5f23849e595c2404": "2027-01-01T16:58:32.550129+00:00",
+  "42dedb46db97ce3f": "2027-01-01T16:58:32.550129+00:00",
+  "1853292fb1b281c5": "2027-01-01T16:58:32.552561+00:00",
+  "fd9c29f856bc8efd": "2027-01-01T16:58:32.552561+00:00",
+  "ae5cdced83c13cd1": "2027-01-01T16:58:32.571681+00:00",
+  "9612cf7dfedf99c1": "2027-01-01T16:58:32.571681+00:00",
+  "6f87ac5816445304": "2027-01-01T16:58:32.583303+00:00",
+  "b21ac8801672d2d2": "2027-01-01T16:58:32.583303+00:00",
+  "3a00c1bd1359b6cf": "2027-01-01T16:58:32.605724+00:00",
+  "2e3f425f3c421c84": "2027-01-01T16:58:32.605724+00:00",
+  "2cfcdd2e017fee31": "2027-01-01T16:58:32.608563+00:00",
+  "b2efefa73deb8f50": "2027-01-01T16:58:32.608563+00:00",
+  "a2ece9532564d438": "2027-01-01T16:58:32.630647+00:00",
+  "41f9dee8ef59c48b": "2027-01-01T16:58:32.630647+00:00",
+  "85665c45f0719b9f": "2027-01-01T16:58:32.643578+00:00",
+  "71fda1315168ea05": "2027-01-01T16:58:32.643578+00:00",
+  "e8d305d9123ee3b8": "2027-01-01T16:58:32.644640+00:00",
+  "7d1ec8b1f9071c0a": "2027-01-01T16:58:32.644640+00:00",
+  "320a40051bcf62c1": "2027-01-01T16:58:32.666867+00:00",
+  "e5a89706acfe2db6": "2027-01-01T16:58:32.666867+00:00",
+  "5c67ace5761bae18": "2027-01-01T16:58:32.667779+00:00",
+  "c6f05635dbe98365": "2027-01-01T16:58:32.667779+00:00",
+  "dbd715ee949a9c88": "2027-01-01T16:58:32.690099+00:00",
+  "e5535d4a76847996": "2027-01-01T16:58:32.690099+00:00",
+  "648c1588185a634e": "2027-01-01T16:58:32.690474+00:00",
+  "0bf87716ce9ad03a": "2027-01-01T16:58:32.690474+00:00",
+  "aa55dc1fc58e360f": "2027-01-01T16:58:32.713063+00:00",
+  "6f11f6b5a3eadb05": "2027-01-01T16:58:32.713063+00:00",
+  "10666325faf0201d": "2027-01-01T16:58:32.731462+00:00",
+  "59eb1407943fbbff": "2027-01-01T16:58:32.731462+00:00",
+  "98315afa0373e0ff": "2027-01-01T16:58:32.748187+00:00",
+  "ebdf59dc49175a01": "2027-01-01T16:58:32.748187+00:00",
+  "cc78d81f63ac504d": "2027-01-01T16:58:32.770520+00:00",
+  "a4cc23292b66e9de": "2027-01-01T16:58:32.770520+00:00",
+  "c9886a94ee1cf062": "2027-01-01T16:58:32.771418+00:00",
+  "dcba69843facd8e3": "2027-01-01T16:58:32.771418+00:00",
+  "4e298caddfcf4cc3": "2027-01-01T16:58:32.793699+00:00",
+  "ac1797a47fc76494": "2027-01-01T16:58:32.793699+00:00",
+  "a022209fb92b03c9": "2027-01-01T16:58:32.805358+00:00",
+  "d4238021e5d2e761": "2027-01-01T16:58:32.805358+00:00",
+  "8ad4d9b0727bad98": "2027-01-01T16:58:32.827727+00:00",
+  "8b765fd110ae5e3e": "2027-01-01T16:58:32.827727+00:00",
+  "6b3b1768314bbcc8": "2027-01-01T16:58:32.850126+00:00",
+  "0b11879b03e4d189": "2027-01-01T16:58:32.850126+00:00",
+  "b1fa2a1a223c9fc6": "2027-01-01T16:58:32.872277+00:00",
+  "706f04d354e1109a": "2027-01-01T16:58:32.872277+00:00",
+  "7718c7312571c7b2": "2027-01-01T16:58:32.894373+00:00",
+  "4ddbeb5093750f77": "2027-01-01T16:58:32.894373+00:00",
+  "2272ed24ea91c8c3": "2027-01-01T16:58:32.916779+00:00",
+  "6c6a57fa7f13f95e": "2027-01-01T16:58:32.916779+00:00",
+  "99244f1ba1ca8f86": "2027-01-01T16:58:32.939188+00:00",
+  "f90de91a6d711e09": "2027-01-01T16:58:32.939188+00:00",
+  "a6d0a4090f7ce89b": "2027-01-01T16:58:32.961774+00:00",
+  "77078b9ed3f03539": "2027-01-01T16:58:32.961774+00:00",
+  "f5ce7cb5efdeb368": "2027-01-01T16:58:32.984230+00:00",
+  "480a4cadd373379c": "2027-01-01T16:58:32.984230+00:00",
+  "fd2891030cde1b56": "2027-01-01T16:58:33.006683+00:00",
+  "bfdbc2ff7c48bd58": "2027-01-01T16:58:33.006683+00:00",
+  "1e74198330b7c021": "2027-01-01T16:58:33.029009+00:00",
+  "04eadc31cceaca85": "2027-01-01T16:58:33.029009+00:00",
+  "0f135bddb6026d0e": "2027-01-01T16:58:33.029261+00:00",
+  "81577113da81d98c": "2027-01-01T16:58:33.029261+00:00",
+  "2b5e44cd4249562d": "2027-01-01T16:58:33.051802+00:00",
+  "9e9eaa14902b0490": "2027-01-01T16:58:33.051802+00:00",
+  "08b02f790c1a3207": "2027-01-01T16:58:33.074207+00:00",
+  "d0996edf7e7f375a": "2027-01-01T16:58:33.074207+00:00",
+  "5b85aee7d270f38c": "2027-01-01T16:58:33.096577+00:00",
+  "7d9e312b04d8251c": "2027-01-01T16:58:33.096577+00:00",
+  "e4e39bd7ed84007f": "2027-01-01T16:58:33.118801+00:00",
+  "f92c199314d18304": "2027-01-01T16:58:33.118801+00:00",
+  "ce65b7caaa79fee3": "2027-01-01T16:58:33.141195+00:00",
+  "ad7e20db6ae9787a": "2027-01-01T16:58:33.141195+00:00",
+  "767b99ea1adccdb8": "2027-01-01T16:58:33.163578+00:00",
+  "0d77636b4ed9fdab": "2027-01-01T16:58:33.163578+00:00",
+  "90ce86e6ba806d0b": "2027-01-01T16:58:33.186115+00:00",
+  "41d2e7662987564d": "2027-01-01T16:58:33.186115+00:00",
+  "5c35ec1a0337b685": "2027-01-01T16:58:33.208694+00:00",
+  "1eabe92fa323a0dc": "2027-01-01T16:58:33.208694+00:00",
+  "1d2917c5156c2c52": "2027-01-01T16:58:33.231081+00:00",
+  "72bd332ee3810baf": "2027-01-01T16:58:33.231081+00:00",
+  "25a64b2b0bc06477": "2027-01-01T16:58:33.253279+00:00",
+  "4b5e9520fa423895": "2027-01-01T16:58:33.253279+00:00",
+  "fe7bab023d82b383": "2027-01-01T16:58:33.263069+00:00",
+  "2527a70fc34afb75": "2027-01-01T16:58:33.263069+00:00",
+  "9b5f14398ef1bdb7": "2027-01-01T16:58:33.285461+00:00",
+  "34971dce17092a3a": "2027-01-01T16:58:33.285461+00:00",
+  "597bea88024c1304": "2027-01-01T16:58:33.299432+00:00",
+  "2ea135c0327b8c97": "2027-01-01T16:58:33.299432+00:00",
+  "f57f78f85dd24f17": "2027-01-01T16:58:33.322104+00:00",
+  "0b08fd5f9bea36d2": "2027-01-01T16:58:33.322104+00:00",
+  "85d2bcf14a9722e2": "2027-01-01T16:58:33.344462+00:00",
+  "11c84f49b7e9394c": "2027-01-01T16:58:33.344462+00:00",
+  "0fba703e38dc3d6a": "2027-01-01T16:58:33.367017+00:00",
+  "85890fc6630a9481": "2027-01-01T16:58:33.367017+00:00",
+  "e919b3a1205e6444": "2027-01-01T16:58:33.383060+00:00",
+  "eb22d2fc738f089f": "2027-01-01T16:58:33.383060+00:00",
+  "566e7625a87dbb37": "2027-01-01T16:58:33.405566+00:00",
+  "840951e3acf3f641": "2027-01-01T16:58:33.405566+00:00",
+  "4752599c7613d17f": "2027-01-01T16:58:33.421881+00:00",
+  "8662ad15e8f4bfce": "2027-01-01T16:58:33.421881+00:00",
+  "c863b8b783560f35": "2027-01-01T16:58:33.440815+00:00",
+  "b8103daa6941445e": "2027-01-01T16:58:33.440815+00:00",
+  "535a156d30b02f72": "2027-01-01T16:58:33.457234+00:00",
+  "a14a72b159cddfc9": "2027-01-01T16:58:33.457234+00:00",
+  "347366eaa39b9993": "2027-01-01T16:58:33.479823+00:00",
+  "60a4e386019bf796": "2027-01-01T16:58:33.479823+00:00",
+  "f0428d5b4524b257": "2027-01-01T16:58:33.502223+00:00",
+  "b83eac37e56ea647": "2027-01-01T16:58:33.502223+00:00",
+  "860a145a8824c2fc": "2027-01-01T16:58:33.524580+00:00",
+  "421ac1b9c7e291de": "2027-01-01T16:58:33.524580+00:00",
+  "ed2995f893ddf443": "2027-01-01T16:58:33.547114+00:00",
+  "a152c73f9ed1ffd3": "2027-01-01T16:58:33.547114+00:00",
+  "f5ea46c79fdb29d8": "2027-01-01T16:58:33.569694+00:00",
+  "2f34c395fb4a2011": "2027-01-01T16:58:33.569694+00:00",
+  "62ad66d3ebd91b35": "2027-01-01T16:58:33.592176+00:00",
+  "a4e881e9c60923ba": "2027-01-01T16:58:33.592176+00:00",
+  "e3bc558df1eacd3e": "2027-01-01T16:58:33.614701+00:00",
+  "cca016638c90ca5a": "2027-01-01T16:58:33.614701+00:00",
+  "525d9e29419c0d7e": "2027-01-01T16:58:33.637170+00:00",
+  "5254542a329234c6": "2027-01-01T16:58:33.637170+00:00",
+  "de3847b6ab745a0a": "2027-01-01T16:58:33.659572+00:00",
+  "01c7fa12dd035054": "2027-01-01T16:58:33.659572+00:00",
+  "a2c7cb6373cd7133": "2027-01-01T16:58:33.682126+00:00",
+  "a6f074a66d2183fc": "2027-01-01T16:58:33.682126+00:00",
+  "e4a9d6fba70db9ae": "2027-01-01T16:58:33.704548+00:00",
+  "030c7795b94fcc89": "2027-01-01T16:58:33.704548+00:00",
+  "f74fd9a2d03921ce": "2027-01-01T16:58:33.727110+00:00",
+  "30f158b8d4ba9f48": "2027-01-01T16:58:33.727110+00:00",
+  "9b3cd0ca1a7331ca": "2027-01-01T16:58:33.749728+00:00",
+  "1c32c25af0a4bd0c": "2027-01-01T16:58:33.749728+00:00",
+  "3737ad65a350add1": "2027-01-01T16:58:33.772203+00:00",
+  "ebc25b6cb451ba0d": "2027-01-01T16:58:33.772203+00:00",
+  "f97a75aa91e22c79": "2027-01-01T16:58:33.794675+00:00",
+  "2c1c970dd616ed49": "2027-01-01T16:58:33.794675+00:00",
+  "8ab3a6e5005b356e": "2027-01-01T16:58:33.817079+00:00",
+  "d50e4cf448b09ecb": "2027-01-01T16:58:33.817079+00:00"
  },
  "issues": [
   {
@@ -7614,12 +7762,18 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41WGxDenc0VWtFZzNaaEFBeko4VE1oS09RRzhDdnhvMWN4MERZWEVpVVVCeG1jUDNoTmVWVUZfV2g3dVotR2RHRnprbnBweWZaYnfSAVNBVV95cUxQY2FiNm84UUNBZmtGVWlXVXFZbEtrOVNiN2pWOEZjUXhvTEJlUkZZdUhKRENMWDhoWnVSQUlqYTFhTWlvSkl2MktxOE9QVDJjZDNCZw?oc=5",
      "source": "서울경제",
      "published": "2026-12-31T23:00:05+00:00"
+    },
+    {
+     "title": "AI 검색 시대, 광고회사는 어떤 AEO 플랫폼을 선택할까?",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9naldGbjhOaFdvV0xSVDlkaG1XcjFnVVp1RkVEdENvR0VKU3JDN3Itb2JnYXpCMmZrR0RmOGN1UU9HRUk1VFlaUEJiZlVMSVBTSTZkRUh5UXg4SjNLdkhWR3VwTlVUODZjTmdpRw?oc=5",
+     "source": "매드타임스",
+     "published": "2027-01-01T15:00:00+00:00"
     }
    ],
-   "source_count": 8,
+   "source_count": 9,
    "summary": "자동차·여행·부동산까지… AI 에이전트 시대 선점 나선 버티컬 플랫폼",
    "created_at": "2026-12-30T22:26:15.695191+00:00",
-   "updated_at": "2027-01-01T01:27:46.485464+00:00",
+   "updated_at": "2027-01-01T16:58:33.029009+00:00",
    "score": 5
   },
   {
@@ -7774,12 +7928,18 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZazVzQzZ2aUFPSHFEbzRFVGRmODV0ODlyM1F0M0toSjZyd2xlLVExYTZUTnhqcVJoVjRfWVVncXVpM1c3T2I3S0g0ZzlaUWI5ekY1TlItVGdJdnhWTVhXYjFaNW51VzB6VmVySA?oc=5",
      "source": "투데이에너지",
      "published": "2026-12-31T07:28:19+00:00"
+    },
+    {
+     "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 순항",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYkRGeWNpTjdLRXNVMHJRUzlBZzd2QXZORjBGeHhUbUNoWi1ZMGVvdkY5YWczWEdWclpBRUltaVNOQnFrckdyd09hVjEyNnA4STluM2poX05LNWNjd19QN0FzUzUwcmtJUGlDalktazRZZGpQ?oc=5",
+     "source": "글로벌뉴스통신GNA",
+     "published": "2027-01-01T10:17:19+00:00"
     }
    ],
-   "source_count": 9,
+   "source_count": 10,
    "summary": "유한양행, AI 신약 플랫폼 '유니버스' 내년 상반기 구축 완료",
    "created_at": "2026-12-30T22:26:15.700219+00:00",
-   "updated_at": "2026-12-31T10:47:42.896070+00:00",
+   "updated_at": "2027-01-01T16:58:32.690099+00:00",
    "score": 5
   },
   {
@@ -12239,12 +12399,30 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1V1pvZzVsRWIxbHlpRWZuSEdwRDBHazFfb09yNmRZVEJmVnQzbzJ4RWVfQ0tvNl8zZGRIS1c0cG9OY0wxQlJfblZISHJnRE9vMG90ZXFhb0RrSERETWdBdXdR?oc=5",
      "source": "에너지경제신문",
      "published": "2027-01-01T11:44:55+00:00"
+    },
+    {
+     "title": "개인정보 유출 신고포상금 도입…\"과징금 최대 30% 검토\"(종합2보)",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0T3ExazF0VklQOFdYX0JKcWpKd0MtZk5MQXJBN2tHVHJ4bTJJeEllbVNyOGlhQ3FsWm5UM0VKemlaODlIRWM4N1BRZEwtUzZhSFE?oc=5",
+     "source": "매일경제 마켓",
+     "published": "2027-01-01T07:54:12+00:00"
+    },
+    {
+     "title": "대학가 해킹 쓰나미…서울대·연세대 등 연쇄 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6eXpDdUE3MDJFdU1DX2dZOHRiRVVYOU9ZdmdXMVVQMGU2QzRmNGFPNUJNV2Z5QUp6NmVfdTVkazZSRTlWWmxGRnVYUm5oYVR2N3RaaVU2Q3RaMEdzSVR4TXJ0VUPSAWhBVV95cUxQbkFNM0NERFFhRE4xSTRMUHNzWWhMUzJIelFvbV9sVGpXZ3lSUy1EUXZrY2xYdVo1QzNvRHR3bTNqRGRrSFBZYmZGUE8yUDlPLUlCT2ZseFFuMFJPSjJhXzQyUWdpYkxocA?oc=5",
+     "source": "법치뉴스",
+     "published": "2027-01-01T09:14:51+00:00"
+    },
+    {
+     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GdC1EYlB0QXc1VGpZdVVJU2lQSThTbGgteGtoSEUxOU9VSnJXeXhLNmFYZjFpVkRyQWFFQmRGWkExbjAtY3FiY2JJeDJIWUhoNzAxbDhNMEVCQWZXMlZyNDJjUQ?oc=5",
+     "source": "데일리환경",
+     "published": "2027-01-01T11:58:16+00:00"
     }
    ],
-   "source_count": 35,
+   "source_count": 38,
    "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
    "created_at": "2026-12-30T22:26:16.078790+00:00",
-   "updated_at": "2027-01-01T13:14:01.111889+00:00",
+   "updated_at": "2027-01-01T16:58:32.770520+00:00",
    "score": 5
   },
   {
@@ -23334,12 +23512,18 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPVXRDMjZ0Wl9WSW94QmJ0ZjVWdWdtMWg3ZG96ZzhjSldyZUlxTk9JLU9jbXI1RVdLcXVWQ2VsTE9UZzFZSFFGVGNzY0xFaU1zN2Y3bldjdzU4MjQ?oc=5",
      "source": "KBS 뉴스",
      "published": "2026-12-31T21:56:00+00:00"
+    },
+    {
+     "title": "지방 국립대 신입생 등록금 무료…새해 혼인 부부엔 100만원",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HanpZcUgxZVhNaTlZZkVyZG96Y29XNXVaVmxCN0FVY2FOejJiRGw1SUVUYnY0Q2FDb3FpN0JpRXNfallLWkRIcXBlaw?oc=5",
+     "source": "재경일보",
+     "published": "2027-01-01T00:42:14+00:00"
     }
    ],
-   "source_count": 4,
+   "source_count": 5,
    "summary": "(세종=연합뉴스) 이세원 기자 = 새해 혼인신고를 하는 부부에게 소득과 관계없이 100만원의 혼인지원금이 지급되고 비수도권 국립대 30곳의 신입...",
    "created_at": "2026-12-31T01:19:18.474694+00:00",
-   "updated_at": "2027-01-01T01:27:46.347669+00:00",
+   "updated_at": "2027-01-01T16:58:32.550129+00:00",
    "score": 5
   },
   {
@@ -23911,12 +24095,18 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4UzZhc0RNcU1KZ0IweXQ3RUQ0V2RUOGxlUElPRWNoeDVtRFZIUjdhUEN6a1pXVkpLb25fMXVpZTNzMEdydUFyajB5bGV2QklrUEUxVWNqSUExZklrVDZBWGpxNnNOaExEeWfSAW9BVV95cUxOLVdPUXY4RjQtRjVvY0FGc1BfcmJFdzVWcUtKSkpJeDdqaFdDZWZ0VWxzdllGSndaRkRkejFKUjVuRnJ4cy1CZXU4d0VtYVJzd3dsdThhdHdLTXc1NVJLZ2YtR3ZvSmpteFktdDVWcHM?oc=5",
      "source": "머니투데이",
      "published": "2027-01-01T09:03:19+00:00"
+    },
+    {
+     "title": "[기획보도]부천시, 2027년 달라지는 제도 발표…혼인지원금 100만 원·부천페이 최대 13% 캐시백",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qdldpR24tbUtPeGxfTVJ6X2tpWXdWaDdZWlJfV3NEcDA0UVFnd2RvMk1rWkg4Mmt5OGxPQlFhNEFuS3RiLXRyMm9aeVBtZl9aN1JHVnpXZW1ZdlNicDNXazRQVWlLdlN0STlFcQ?oc=5",
+     "source": "저널25방송",
+     "published": "2027-01-01T03:38:00+00:00"
     }
    ],
-   "source_count": 4,
+   "source_count": 5,
    "summary": "충남 태안군, 2027년 달라지는 시책·제도 한눈에…출산장려금 대폭 인상",
    "created_at": "2026-12-31T01:19:18.802610+00:00",
-   "updated_at": "2027-01-01T15:03:03.844160+00:00",
+   "updated_at": "2027-01-01T16:58:32.605724+00:00",
    "score": 5
   },
   {
@@ -36843,12 +37033,18 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sYWhhTTdhaFNVbEgzR21kTmFLZHlTVXBzUzZPNG9ESWF6ZW92cldfbWZSVmFqM0VhZjlOVlp5MUY5WXZSWHh0MHlQTU1sWUhhNk45N3VrWUk5YjI3clJCLWN5bnFkb2JFVUhCY1Rn?oc=5",
      "source": "OBS경인TV",
      "published": "2027-01-01T06:34:10+00:00"
+    },
+    {
+     "title": "경기도, 장애인기회소득 참여자 개인정보 유출에 합동대응반 가동",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5WUZpUmt0UW9wdW5Wa0x2bkZpVFBBUUFjUEdDUmE3aFRVaWRkckxsTjREUTRQMVpwMnoxN0pzQVJic2RnV3dSeGFkZEhOOVEwa210cXhwSllXdy1GdUVZem9YZUk?oc=5",
+     "source": "매일일보",
+     "published": "2027-01-01T15:42:15+00:00"
     }
    ],
-   "source_count": 13,
+   "source_count": 14,
    "summary": "경기도 장애인 개인정보 유출 ‘비상’…추미애, 긴급 보안점검 지시",
    "created_at": "2026-12-31T10:47:43.732484+00:00",
-   "updated_at": "2027-01-01T07:31:51.606970+00:00",
+   "updated_at": "2027-01-01T16:58:33.253279+00:00",
    "score": 5
   },
   {
@@ -38947,13 +39143,19 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnYmNmWHU0S0dtbEFGNzRFNUd2dFc3YVdlSjdRbW1jQnBtckVyQ1M1aUMyT3M5VUJIQkphWTk2RUxHTHo3VG95ZTNCT045a2JQUWR2ZDNmdEY2ZVpqX3g2SHRBU1BLaEw5?oc=5",
      "source": "한국NGO신문",
      "published": "2026-12-31T23:03:51+00:00"
+    },
+    {
+     "title": "아이맞이지원금 최대 2000만원 출산·양육 지원 개편",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTUThkcnliRlphRFRhRlVxVTZ5VlVtS052MFhaTS1uNGVvLWFVZFRIbEd0YzQ3c0VBQlJUOHNHOW1fTm54Y0xFaTJDS05kM0tCVVZGRXlHY9IBXEFVX3lxTE5pRkpGaDJkdkpVQ0lPRXZWamZFS3JFaUl4Z2ZwNHZ2RmpCaVRBOFVpemxkemZmc0ViZjd3bzFpSWZfZWF1bjJuRmFZUC1ETkpxNnlpOElmMU5VaDJf?oc=5",
+     "source": "기독일보",
+     "published": "2027-01-01T01:35:02+00:00"
     }
    ],
-   "source_count": 3,
+   "source_count": 4,
    "summary": "[2027년 달라지는 것들] 출산지원금 최대 2000만원, 주거·세금·금융·일자리 등 지원 확대",
    "created_at": "2026-12-31T17:02:09.736931+00:00",
-   "updated_at": "2026-12-31T23:30:35.302020+00:00",
-   "score": 3
+   "updated_at": "2027-01-01T16:58:32.571681+00:00",
+   "score": 4
   },
   {
    "id": "a3c264401322b87b",
@@ -39082,6 +39284,7 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZempiVWNWZ1ppdGNYamFFRlpobUZ0MHQ4MGdmcmZEUmUybkRqU1RIVklZcnNfNWowc2g0TUEzM1hLWi1hSkZxTS05dGsyRUxvbkt1X2VpZ0k1aGR1Y0cyZElvS0U?oc=5",
    "category": "사회_생활문화",
    "keywords": [
+    "교통",
     "청년"
    ],
    "articles": [
@@ -39090,13 +39293,19 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZempiVWNWZ1ppdGNYamFFRlpobUZ0MHQ4MGdmcmZEUmUybkRqU1RIVklZcnNfNWowc2g0TUEzM1hLWi1hSkZxTS05dGsyRUxvbkt1X2VpZ0k1aGR1Y0cyZElvS0U?oc=5",
      "source": "용인신문",
      "published": "2026-12-31T15:01:23+00:00"
+    },
+    {
+     "title": "청년 지원 늘리고 교통비 부담 줄이고",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBObU9zdVNLMUVsbXV3VTZNLWR0LUZZZjZub0lGR3J3OFd1LVJpQzNpT2ZMX2xELUJfUkcyYklOMHNjVmtnN0ZSUUVNdFN0ekRoaUl3LVViU3EtdHRWUlpabUVzZHY5QQ?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T12:49:00+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "출산 부담 줄이고… 청년 지원 늘리고",
    "created_at": "2026-12-31T17:02:09.922152+00:00",
-   "updated_at": "2026-12-31T17:02:09.922152+00:00",
-   "score": 1
+   "updated_at": "2027-01-01T16:58:32.793699+00:00",
+   "score": 4
   },
   {
    "id": "f735be287b991034",
@@ -40626,20 +40835,28 @@
    "title": "[2027 신년사] 노연홍 한국제약바이오협회장 “어떤 상황에서도 혁신 멈춰선 안 돼”",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmd3VvZWdwZ1Q5R3JzRGhEM0lXbzhEQ0JPRVpUZjVFZHlrbmdkYVdKNHZ0cVF1WTRudk9nQVBCZUMya2Flck9YUXZYYWNiYzhlTmdEZA?oc=5",
    "category": "사회_정책제도",
-   "keywords": [],
+   "keywords": [
+    "제도"
+   ],
    "articles": [
     {
      "title": "[2027 신년사] 노연홍 한국제약바이오협회장 “어떤 상황에서도 혁신 멈춰선 안 돼”",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmd3VvZWdwZ1Q5R3JzRGhEM0lXbzhEQ0JPRVpUZjVFZHlrbmdkYVdKNHZ0cVF1WTRudk9nQVBCZUMya2Flck9YUXZYYWNiYzhlTmdEZA?oc=5",
      "source": "더글로벌기빙뉴스",
      "published": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "노연홍 제약바이오협회장 “약가제도 개편 우려…혁신 멈춰선 안 돼”",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91M1BMUGxVVk5nMXFsendnd0JVUnpMeHBncWVzUnVvcUg0MldTeWNzazFiZGZfOWtqX3VCUDVYNWpMX3VlVkdEel8zbkU3UQ?oc=5",
+     "source": "매일경제",
+     "published": "2027-01-01T06:37:30+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "[2027 신년사] 노연홍 한국제약바이오협회장 “어떤 상황에서도 혁신 멈춰선 안 돼”",
    "created_at": "2026-12-31T20:55:10.742148+00:00",
-   "updated_at": "2026-12-31T20:55:10.742148+00:00",
-   "score": 1
+   "updated_at": "2027-01-01T16:58:32.630647+00:00",
+   "score": 3
   },
   {
    "id": "fd48350bc2797410",
@@ -42120,13 +42337,19 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1haWI0UGVkWkF4T2FfUlN1WTJEREtCZWtrRENKeUZwNGYzekk5TnNlRFhXc0ZtaTEyT1NTcXRPSHNjN3lIaUtHQ0VVOFRqZ2dVS3czMl9vVDZHelJqTGp2dE5hRTRWUQ?oc=5",
      "source": "제민일보",
      "published": "2026-12-31T21:43:57+00:00"
+    },
+    {
+     "title": "[세상을 바꾼 기업들 ②] 엔비디아, 게임용 반도체 기업은 어떻게 AI 시대의 지배자가 되었나?",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SHZYUTZrRU41a3pNb2RXcHlTVUo5RkFXQk5nSXJYekMxV3FmbHpfSktPbjUwYTBuRzRveHVablE1ZHVqUTREd1hzQy1tVHhHdlBHOFNqdk9sUEU1SVFCUlptSHJGSXRlLTQ4bF91NA?oc=5",
+     "source": "강릉뉴스",
+     "published": "2027-01-01T16:07:39+00:00"
     }
    ],
-   "source_count": 2,
+   "source_count": 3,
    "summary": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
    "created_at": "2026-12-31T22:52:22.552042+00:00",
-   "updated_at": "2026-12-31T22:52:22.826178+00:00",
-   "score": 3
+   "updated_at": "2027-01-01T16:58:33.285461+00:00",
+   "score": 4
   },
   {
    "id": "b173bdc2d8199579",
@@ -44653,6 +44876,7 @@
    "link": "https://www.yna.co.kr/view/AKR20270101023900003",
    "category": "사회_경제산업",
    "keywords": [
+    "산업",
     "수출"
    ],
    "articles": [
@@ -44685,13 +44909,19 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFg4WGRTNVhSU1FwOE1leXJaTkFoMzJxRW1BQi1Fd3k5a0VrVVZVZjRqY3JSMXZHZGtCZ19ZazBScC1OUGRHa3NsVmJFNnN6XzB0U2dBZTczYzF4NERpaEc5eWZYM2NfVUM0dldYdDJiOTVlbVpCaGMyZVhuT2llTTFZbjhmLW92?oc=5",
      "source": "대한민국 정책브리핑",
      "published": "2027-01-01T05:54:09+00:00"
+    },
+    {
+     "title": "韓, 작년 수출 역대 최대 1조1931억달러 ‘세계 4위’",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135304534/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
     }
    ],
-   "source_count": 5,
+   "source_count": 6,
    "summary": "(서울=연합뉴스) 장보인 기자 = 지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.",
    "created_at": "2027-01-01T01:27:47.479337+00:00",
-   "updated_at": "2027-01-01T07:31:51.020516+00:00",
-   "score": 4
+   "updated_at": "2027-01-01T16:58:33.367017+00:00",
+   "score": 5
   },
   {
    "id": "5f2881f269694299",
@@ -45072,6 +45302,7 @@
    "link": "https://www.donga.com/news/Inter/article/all/20270101/135301576/1",
    "category": "사회_기술미디어",
    "keywords": [
+    "산업",
     "통신"
    ],
    "articles": [
@@ -45080,13 +45311,19 @@
      "link": "https://www.donga.com/news/Inter/article/all/20270101/135301576/1",
      "source": "동아일보",
      "published": "2027-01-01T00:16:00+00:00"
+    },
+    {
+     "title": "트럼프, 캐나다 車관세 25%→35% 올리며 “韓 막대한 흑자” 언급",
+     "link": "https://www.donga.com/news/Inter/article/all/20270101/135304528/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "도널드 트럼프 미국 대통령이 캐나다산 승용차에 대한 관세를 35%로 올리고, 기존에 면제됐던 핵심 자동차 부품에도 같은 세율을 부과하겠다고 공식화했다.지난해 12월 31일(현지시간) 블룸버그통신 등에 따르면 트럼프 대통령은 이날 서명한 포고문에서 무역확장법 제232조를 근거로 이 같은…",
    "created_at": "2027-01-01T01:27:48.148583+00:00",
-   "updated_at": "2027-01-01T01:27:48.148583+00:00",
-   "score": 1
+   "updated_at": "2027-01-01T16:58:33.405566+00:00",
+   "score": 3
   },
   {
    "id": "ff9d42c5883751d8",
@@ -45161,8 +45398,8 @@
    "category": "사회_기술미디어",
    "keywords": [
     "AI",
-    "인공지능",
     "보안",
+    "인공지능",
     "통신"
    ],
    "articles": [
@@ -45171,13 +45408,19 @@
      "link": "https://www.etnews.com/20270101000033",
      "source": "전자신문",
      "published": "2027-01-01T00:17:25+00:00"
+    },
+    {
+     "title": "美버지니아도 ‘사이버 비상사태’ 선포… 한달새 5개州로 늘어",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135304302/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "인공지능(AI)을 악용한 사이버공격이 미국 공공기관을 강타하면서 지난해 12월 한 달간 사이버 비상사태를 선포한 주가 5곳으로 늘었다. 실업급여와 복지 등 주민 생활과 직결된 행정시스템까지 공격을 받자 주정부들이 긴급 조달을 허용하고 주방위군 소속 사이버보안 전문인력까지 투입하며 대응…",
    "created_at": "2027-01-01T01:27:48.268633+00:00",
-   "updated_at": "2027-01-01T01:27:48.268633+00:00",
-   "score": 2
+   "updated_at": "2027-01-01T16:58:33.440815+00:00",
+   "score": 4
   },
   {
    "id": "288bbb258dbc299b",
@@ -45347,13 +45590,19 @@
      "link": "https://www.donga.com/news/Economy/article/all/20270101/135301663/1",
      "source": "동아일보",
      "published": "2027-01-01T00:40:47+00:00"
+    },
+    {
+     "title": "테슬라, 새해 첫날 모델3·Y 가격 최대 170만원 인상",
+     "link": "https://www.etnews.com/20270101000105",
+     "source": "전자신문",
+     "published": "2027-01-01T11:14:02+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "막강한 구매력을 쥔 애플마저 반도체 가격 인상 압박을 피하지 못했다. 삼성전자가 모바일 D램 공급가격을 약 30% 올려달라고 요구했고 애플이 이를 수용한 것으로 전해졌다.",
    "created_at": "2027-01-01T01:27:48.678486+00:00",
-   "updated_at": "2027-01-01T01:27:48.678486+00:00",
-   "score": 2
+   "updated_at": "2027-01-01T16:58:32.731462+00:00",
+   "score": 4
   },
   {
    "id": "a5918a7c59048d4c",
@@ -47259,13 +47508,19 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR1dZWENpdkxYVEtJWWVlNFZtMFQwWVFTRGVITjhmTW1Fc1Q5UWVoNVUySUpXR01pekVodEhPcEx4eUV3cVJFcVdpYlVnY0FNV05NNE9GWUpVbHNxR0xFZjhiR21mb01uY1ZfZ2ZIY2LSAXRBVV95cUxNc3NOQ3A4a1IyZUN3SWMwWENaQzVoRWhzVU96X3oxLUdDdHloMzNzNk9PMjNHTTJqdGtjMnFDbl9qQWZhOEZqRWVaalU2UzVsZjJ3dGVTNmE2MVdjU2dFX19JNzJzVTRJd0h5UHhxM0VTbHZCeQ?oc=5",
      "source": "IT조선",
      "published": "2027-01-01T08:32:48+00:00"
+    },
+    {
+     "title": "앤트로픽, 클로드 개인정보 관리 논란에 공식 사과…외부 협력사 전수조사 착수",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FckNWRy1HYUNKbDdaSTFzRkhTR21tQXp1OFV3Wnp6aFF2by1wR3NYeGQwQ0pna1htbXdCbXdUckgxZ3h0SEJ4M2JuYXdGeUlUYzlCdkJTRmZIczlVYzBMVlNYVWs0Ujg?oc=5",
+     "source": "제민일보",
+     "published": "2027-01-01T10:48:58+00:00"
     }
    ],
-   "source_count": 3,
+   "source_count": 4,
    "summary": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
    "created_at": "2027-01-01T03:03:41.100966+00:00",
-   "updated_at": "2027-01-01T09:03:51.092180+00:00",
-   "score": 4
+   "updated_at": "2027-01-01T16:58:32.713063+00:00",
+   "score": 5
   },
   {
    "id": "d95d06a816812a69",
@@ -48208,13 +48463,19 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CVVY2eEVJTjlPR3lodk4wVTg1blhVbS1HSUtFR2dDSEx5YUdHbjhEaUNFUjdjNDR3UlhSalFSOUphS0tUZ0dlZGk2eTJrbXFRRDdlT0lOUjkyM2EyQkljYXlwNzZMVkk?oc=5",
      "source": "한국식품의약신문",
      "published": "2027-01-01T04:47:36+00:00"
+    },
+    {
+     "title": "과기정통부, 국가 안보·국민 안전·혁신 서비스 촉진 등을 위한 '27년도 공공용 주파수 34건 공급",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQzY2SkZwUk44ekp6amluWGo4TzEzTkxUT1RRTHR0WUg1V05uYjMzb1p5ZExNcGNWcmhudUJxSVJBZ2FvSmp0dVJMRVlnMXZOVFh5czJJdHRDcEFvS0pmSm1CeWxhd25ONHBKZ0dITTdIZGxk?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T00:57:00+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "“국민 건강·안전 최우선…식품·의약 산업 혁신 뒷받침”",
    "created_at": "2027-01-01T05:15:52.607636+00:00",
-   "updated_at": "2027-01-01T05:15:52.607636+00:00",
-   "score": 2
+   "updated_at": "2027-01-01T16:58:32.552561+00:00",
+   "score": 4
   },
   {
    "id": "08ff439a6d76a180",
@@ -48287,8 +48548,8 @@
    "category": "사회_기술미디어",
    "keywords": [
     "AI",
-    "인공지능",
-    "로봇"
+    "로봇",
+    "인공지능"
    ],
    "articles": [
     {
@@ -48296,13 +48557,19 @@
      "link": "https://www.donga.com/news/Economy/article/all/20270101/135302032/1",
      "source": "동아일보",
      "published": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "스스로 축구공 빼앗아 드리블… 진화한 테슬라봇",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135304305/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
     }
    ],
-   "source_count": 1,
+   "source_count": 2,
    "summary": "금색과 은색으로 상체를 감싸고 검은색 바지를 입은 듯한 두 대의 휴머노이드가 축구공을 향해 달려든다. 한 로봇이 드리블하며 상대를 제치려 하자 다른 로봇이 어깨를 들이밀며 진로를 막아선다.",
    "created_at": "2027-01-01T05:15:52.753336+00:00",
-   "updated_at": "2027-01-01T05:15:52.753336+00:00",
-   "score": 2
+   "updated_at": "2027-01-01T16:58:33.421881+00:00",
+   "score": 3
   },
   {
    "id": "dc819569eed32d8a",
@@ -52282,6 +52549,1184 @@
    "summary": "압구정노인복지관, ‘자비 나눔 건강 밥상’ 개최",
    "created_at": "2027-01-01T15:03:04.065827+00:00",
    "updated_at": "2027-01-01T15:03:04.065827+00:00",
+   "score": 1
+  },
+  {
+   "id": "9c1a81f68e67a51c",
+   "title": "APEC 지역 아동·청소년 개인정보 관련 법·정책 심층 연구",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZjVzWWxUTzB4akpZRUZqUnJDT0ZNd1I5TnQ0bl9uMGozNXpSWVV2T3F5M0RGcnIwNlowVlN4ellpZ0pqa2Z6REJ2TVZleElGNGJSM1prUHpxRThVYlcxMjFzVWc?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "정책"
+   ],
+   "articles": [
+    {
+     "title": "APEC 지역 아동·청소년 개인정보 관련 법·정책 심층 연구",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZjVzWWxUTzB4akpZRUZqUnJDT0ZNd1I5TnQ0bl9uMGozNXpSWVV2T3F5M0RGcnIwNlowVlN4ellpZ0pqa2Z6REJ2TVZleElGNGJSM1prUHpxRThVYlcxMjFzVWc?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T18:42:23+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "APEC 지역 아동·청소년 개인정보 관련 법·정책 심층 연구",
+   "created_at": "2027-01-01T16:58:32.415293+00:00",
+   "updated_at": "2027-01-01T16:58:32.415293+00:00",
+   "score": 1
+  },
+  {
+   "id": "9f3131e7f4b0dcb2",
+   "title": "거점 늘리기 넘어 역할 전환으로…국내 증권사 '아시아 탑티어' 로드맵",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4RllMdmQwMkJDb1lIaUJlMmlLTjhmMUhQc2Jad0JvTmRWMVFTOEJnWVlOaWdheDZKQ2RmYXZYM0xROTdsUnJYR2txR1gtZm5qN3pyYTNGN0lIdWgyWjN5TkloQlZwWnlTLUZWSVBRV2JZUkZp?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "거점 늘리기 넘어 역할 전환으로…국내 증권사 '아시아 탑티어' 로드맵",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4RllMdmQwMkJDb1lIaUJlMmlLTjhmMUhQc2Jad0JvTmRWMVFTOEJnWVlOaWdheDZKQ2RmYXZYM0xROTdsUnJYR2txR1gtZm5qN3pyYTNGN0lIdWgyWjN5TkloQlZwWnlTLUZWSVBRV2JZUkZp?oc=5",
+     "source": "파이낸셜포스트",
+     "published": "2026-12-31T20:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "거점 늘리기 넘어 역할 전환으로…국내 증권사 '아시아 탑티어' 로드맵",
+   "created_at": "2027-01-01T16:58:32.439071+00:00",
+   "updated_at": "2027-01-01T16:58:32.439071+00:00",
+   "score": 1
+  },
+  {
+   "id": "8706510aea4b3444",
+   "title": "정은경 “2027년 153조원 투입…아동기본수당·간병 급여화 시범사업 본격화”[2027 신년사]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dy1wRUpaRl9LM0l6VGtNY2w0UWpYWF9iWG5neFB0eVBmcEplX1U3NzZ4djdRTXVxTmt2Y1d6cUVwemhxRmRIWllpdzR2VzhsZU5Fd2ln?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "정은경 “2027년 153조원 투입…아동기본수당·간병 급여화 시범사업 본격화”[2027 신년사]",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dy1wRUpaRl9LM0l6VGtNY2w0UWpYWF9iWG5neFB0eVBmcEplX1U3NzZ4djdRTXVxTmt2Y1d6cUVwemhxRmRIWllpdzR2VzhsZU5Fd2ln?oc=5",
+     "source": "헤럴드경제",
+     "published": "2026-12-31T21:09:06+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "정은경 “2027년 153조원 투입…아동기본수당·간병 급여화 시범사업 본격화”[2027 신년사]",
+   "created_at": "2027-01-01T16:58:32.461445+00:00",
+   "updated_at": "2027-01-01T16:58:32.461445+00:00",
+   "score": 1
+  },
+  {
+   "id": "4eae5e7b5852e029",
+   "title": "2027 기후부 예산, 어디에 쓰일까?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2Z2NWVkWkljWmFVRnpmRThHREliYXdja3pvalp1dDZnWHhYT21QSEJVU1dXT2Q1UjgxdmRUSTJqOWJxZFlHZzJEbmJlV2ttbi1OdkVwOF9Hb2NxblljcnBjUGRKaGJOcEFTODVtNWZMTC04X1FFdlZGZWhnWHVHUG5ydkFFbFVs?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "2027 기후부 예산, 어디에 쓰일까?",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2Z2NWVkWkljWmFVRnpmRThHREliYXdja3pvalp1dDZnWHhYT21QSEJVU1dXT2Q1UjgxdmRUSTJqOWJxZFlHZzJEbmJlV2ttbi1OdkVwOF9Hb2NxblljcnBjUGRKaGJOcEFTODVtNWZMTC04X1FFdlZGZWhnWHVHUG5ydkFFbFVs?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2026-12-31T23:24:28+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "2027 기후부 예산, 어디에 쓰일까?",
+   "created_at": "2027-01-01T16:58:32.483800+00:00",
+   "updated_at": "2027-01-01T16:58:32.483800+00:00",
+   "score": 1
+  },
+  {
+   "id": "081813505d8c5c7f",
+   "title": "정근식 서울교육감 신년 메시지 “교육, 흔들림 없이 지켜내겠다\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MYWZPQVVkUkRJRk5vWDZhcjB3S0J5d3psLTUyZG53UkNGQVp0UC0wSHlrb1VfTHlNOVFIc0FtR3hRRWpGd1Jfem56LWtuSHpkam4xWnk0MVV6VU9XQ1E3UzBhbGc2clZs?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "교육"
+   ],
+   "articles": [
+    {
+     "title": "정근식 서울교육감 신년 메시지 “교육, 흔들림 없이 지켜내겠다\"",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MYWZPQVVkUkRJRk5vWDZhcjB3S0J5d3psLTUyZG53UkNGQVp0UC0wSHlrb1VfTHlNOVFIc0FtR3hRRWpGd1Jfem56LWtuSHpkam4xWnk0MVV6VU9XQ1E3UzBhbGc2clZs?oc=5",
+     "source": "에듀프레스",
+     "published": "2026-12-31T23:37:41+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "정근식 서울교육감 신년 메시지 “교육, 흔들림 없이 지켜내겠다\"",
+   "created_at": "2027-01-01T16:58:32.505805+00:00",
+   "updated_at": "2027-01-01T16:58:32.505805+00:00",
+   "score": 1
+  },
+  {
+   "id": "54e0018a22685fa6",
+   "title": "[김용필의 보험일지23] 2027년 보험제도, 무엇이 달라지나?",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXOU1iX01zcEgtZFdZbndJVWdkdUZXVzFNLUNZU1FmcFk3SWZLRDMxTjdDOURiMFR3UFFKSzBFZ0tCb0VKMVBDdF9kN0QxQ25ZNEpvQmM0TmtYU3IxVnB0Vm1fQl9vdw?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "제도"
+   ],
+   "articles": [
+    {
+     "title": "[김용필의 보험일지23] 2027년 보험제도, 무엇이 달라지나?",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXOU1iX01zcEgtZFdZbndJVWdkdUZXVzFNLUNZU1FmcFk3SWZLRDMxTjdDOURiMFR3UFFKSzBFZ0tCb0VKMVBDdF9kN0QxQ25ZNEpvQmM0TmtYU3IxVnB0Vm1fQl9vdw?oc=5",
+     "source": "EKW이코리아월드(동포세계신문)",
+     "published": "2026-12-31T23:44:33+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[김용필의 보험일지23] 2027년 보험제도, 무엇이 달라지나?",
+   "created_at": "2027-01-01T16:58:32.527879+00:00",
+   "updated_at": "2027-01-01T16:58:32.527879+00:00",
+   "score": 1
+  },
+  {
+   "id": "6f87ac5816445304",
+   "title": "[신년사] 정은경 \"보건복지, 대한민국의 지속 가능한 미래를 떠받치는 핵심 기반...변화 체감할 수 있도록\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43b0VvYUxQMDRHNDNzM19rOFRyWGt6ZzA0ZWtrSGg1QlFUR18yclRMdVo1THRvb1dVb1FVTl9OQkVqUUNia2xZeHpiRjhTTGtfSTNBRXdoRG1UQ3dxTS1xcDZlbUZUVzBJNEln?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [
+    "복지"
+   ],
+   "articles": [
+    {
+     "title": "[신년사] 정은경 \"보건복지, 대한민국의 지속 가능한 미래를 떠받치는 핵심 기반...변화 체감할 수 있도록\"",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43b0VvYUxQMDRHNDNzM19rOFRyWGt6ZzA0ZWtrSGg1QlFUR18yclRMdVo1THRvb1dVb1FVTl9OQkVqUUNia2xZeHpiRjhTTGtfSTNBRXdoRG1UQ3dxTS1xcDZlbUZUVzBJNEln?oc=5",
+     "source": "BBS불교방송",
+     "published": "2027-01-01T01:57:47+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[신년사] 정은경 \"보건복지, 대한민국의 지속 가능한 미래를 떠받치는 핵심 기반...변화 체감할 수 있도록\"",
+   "created_at": "2027-01-01T16:58:32.583303+00:00",
+   "updated_at": "2027-01-01T16:58:32.583303+00:00",
+   "score": 1
+  },
+  {
+   "id": "2cfcdd2e017fee31",
+   "title": "2026 년 10 월 수출입 운송비용 현황",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXBjMGUyRjhfUG9pN3dzb3BLUGR4N1JWSWI0SXJzYllJeTFGVDR2MHJFYkltMWpJUGdXbnF1czBlS1dRUEUtLU1LdXI5cXhNS0JqOUJ6Z3B0a0JrNUhGVmhQYVB2NXVLTEhnejVGR2QzUjN4WjJwTW1xektHeW0waUxYVGZsdjVUdk5j?oc=5",
+   "category": "사회_경제산업",
+   "keywords": [
+    "수출"
+   ],
+   "articles": [
+    {
+     "title": "2026 년 10 월 수출입 운송비용 현황",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXBjMGUyRjhfUG9pN3dzb3BLUGR4N1JWSWI0SXJzYllJeTFGVDR2MHJFYkltMWpJUGdXbnF1czBlS1dRUEUtLU1LdXI5cXhNS0JqOUJ6Z3B0a0JrNUhGVmhQYVB2NXVLTEhnejVGR2QzUjN4WjJwTW1xektHeW0waUxYVGZsdjVUdk5j?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T06:14:29+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "2026 년 10 월 수출입 운송비용 현황",
+   "created_at": "2027-01-01T16:58:32.608563+00:00",
+   "updated_at": "2027-01-01T16:58:32.608563+00:00",
+   "score": 1
+  },
+  {
+   "id": "e8d305d9123ee3b8",
+   "title": "[2027년 뭐가 달라지나] 결혼하면 100만원, 아이 키우면 최대 6900만원",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HZnpXR2E4Q0RjWTNKQnZCbVp4bDZBZ3VBcGRuME93Rmx4c0VxQVBTbThyOGJSN3h0VzV6dnhBTXIwWDFldmtsNWJ3aUFhMEljY3Rpa3VOcDd0cWNhaUxXT0hUWkRtRlFLeEE?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[2027년 뭐가 달라지나] 결혼하면 100만원, 아이 키우면 최대 6900만원",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HZnpXR2E4Q0RjWTNKQnZCbVp4bDZBZ3VBcGRuME93Rmx4c0VxQVBTbThyOGJSN3h0VzV6dnhBTXIwWDFldmtsNWJ3aUFhMEljY3Rpa3VOcDd0cWNhaUxXT0hUWkRtRlFLeEE?oc=5",
+     "source": "광남일보",
+     "published": "2027-01-01T09:05:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[2027년 뭐가 달라지나] 결혼하면 100만원, 아이 키우면 최대 6900만원",
+   "created_at": "2027-01-01T16:58:32.644640+00:00",
+   "updated_at": "2027-01-01T16:58:32.644640+00:00",
+   "score": 1
+  },
+  {
+   "id": "5c67ace5761bae18",
+   "title": "AI에 털어놓은 비밀, 국가도 기업도 들여다보나",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQLW4tYlA1LVZpTC1pRXVrSXVXSmxWWW5LcXNBXzZBQ3JaVnEyM3hBd1k5ODhUcmxlZVJReURvRGdWNUZwSmtrdk1jYkJtMGw1LXVBeGJNLW5wazZvZHRQZUkza1bSAWhBVV95cUxPam5sc3JGXzJWaUlXZ1FhVXhhbG5zVGNzR3BtU2NIbXJWYWtTZjdWaVNhUWFBdEFUR1J2UXVreDVpZTRtZ25YNmg1N0QwdXJRekVlbmxTZUtiSTVZRWgweUxsQTM0TmJoRA?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "AI에 털어놓은 비밀, 국가도 기업도 들여다보나",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQLW4tYlA1LVZpTC1pRXVrSXVXSmxWWW5LcXNBXzZBQ3JaVnEyM3hBd1k5ODhUcmxlZVJReURvRGdWNUZwSmtrdk1jYkJtMGw1LXVBeGJNLW5wazZvZHRQZUkza1bSAWhBVV95cUxPam5sc3JGXzJWaUlXZ1FhVXhhbG5zVGNzR3BtU2NIbXJWYWtTZjdWaVNhUWFBdEFUR1J2UXVreDVpZTRtZ25YNmg1N0QwdXJRekVlbmxTZUtiSTVZRWgweUxsQTM0TmJoRA?oc=5",
+     "source": "법치뉴스",
+     "published": "2027-01-01T09:58:40+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "AI에 털어놓은 비밀, 국가도 기업도 들여다보나",
+   "created_at": "2027-01-01T16:58:32.667779+00:00",
+   "updated_at": "2027-01-01T16:58:32.667779+00:00",
+   "score": 1
+  },
+  {
+   "id": "648c1588185a634e",
+   "title": "文, 김민석에 당내 화합 주문…“대학생 선동·오도됐다 규정하면 안돼”",
+   "link": "https://www.etnews.com/20270101000102",
+   "category": "사회_경제산업",
+   "keywords": [
+    "경제",
+    "수출"
+   ],
+   "articles": [
+    {
+     "title": "文, 김민석에 당내 화합 주문…“대학생 선동·오도됐다 규정하면 안돼”",
+     "link": "https://www.etnews.com/20270101000102",
+     "source": "전자신문",
+     "published": "2027-01-01T10:48:16+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "문재인 전 대통령이 김민석 더불어민주당 대표에게 당내 단결과 청년층과의 소통을 주문했다. 수출과 성장률 등 거시경제 성과를 긍정적으로 평가하면서도 양극화 문제에 관심을 기울여야 한다고 강조했다.",
+   "created_at": "2027-01-01T16:58:32.690474+00:00",
+   "updated_at": "2027-01-01T16:58:32.690474+00:00",
+   "score": 2
+  },
+  {
+   "id": "98315afa0373e0ff",
+   "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+   "link": "https://www.etnews.com/20270101000106",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능",
+    "미디어",
+    "로봇"
+   ],
+   "articles": [
+    {
+     "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+     "link": "https://www.etnews.com/20270101000106",
+     "source": "전자신문",
+     "published": "2027-01-01T11:18:29+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "테슬라가 31일(현지시간) 소셜미디어 엑스(X)를 통해 휴머노이드 로봇 '옵티머스 3세대'를 공개했다. 2023년 12월 2세대 공개 이후 3년 만에 선보인 모델이다.",
+   "created_at": "2027-01-01T16:58:32.748187+00:00",
+   "updated_at": "2027-01-01T16:58:32.748187+00:00",
+   "score": 2
+  },
+  {
+   "id": "c9886a94ee1cf062",
+   "title": "보고도 믿을 수 없는 시대…AI가 초래한 신뢰의 위기",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RSUNsQ0lTVEMzZF92cGphT1hjaFJpNkhpMzkwQV9jeHB1Vzcxb3JzSlRJdXBNM1Rub3prald0eGU4UktWMDVya2hVTlpKODFwQ1hEa0tCVm50Unp2bVYwd1RoSFZvZw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "보고도 믿을 수 없는 시대…AI가 초래한 신뢰의 위기",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RSUNsQ0lTVEMzZF92cGphT1hjaFJpNkhpMzkwQV9jeHB1Vzcxb3JzSlRJdXBNM1Rub3prald0eGU4UktWMDVya2hVTlpKODFwQ1hEa0tCVm50Unp2bVYwd1RoSFZvZw?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T12:28:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "보고도 믿을 수 없는 시대…AI가 초래한 신뢰의 위기",
+   "created_at": "2027-01-01T16:58:32.771418+00:00",
+   "updated_at": "2027-01-01T16:58:32.771418+00:00",
+   "score": 1
+  },
+  {
+   "id": "a022209fb92b03c9",
+   "title": "도약장려금은 수도권 청년에게도 지급, AI 첫 일자리 지원금은 회사 몫",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdVNCME5HTzlyaTYxczFxX3ZjdGJKQ3lHOXpFbWlHeUdOMHF3WFlsS3ZYZ0xXbTQ0YlJ6b0EyR2xndWZSZHh6UkVzUjl6X29pOVRGaTlNZTRmVG91V09CdEpSVEkyOUswZ3ViUdIBb0FVX3lxTE5NdGVMWnZ3WEdKZjR1M3lKZnc5ZE9GLXQ2N3BhZmNHV3BZdUdsQTgxc1E5MkxrOTVTb2pWWmp3d3k4djJINm5GdnE0TklYenJOYndOZmc3Q0t3ZnhxM2prRFNpdVRhRDJvdmp0SnNkZw?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "도약장려금은 수도권 청년에게도 지급, AI 첫 일자리 지원금은 회사 몫",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdVNCME5HTzlyaTYxczFxX3ZjdGJKQ3lHOXpFbWlHeUdOMHF3WFlsS3ZYZ0xXbTQ0YlJ6b0EyR2xndWZSZHh6UkVzUjl6X29pOVRGaTlNZTRmVG91V09CdEpSVEkyOUswZ3ViUdIBb0FVX3lxTE5NdGVMWnZ3WEdKZjR1M3lKZnc5ZE9GLXQ2N3BhZmNHV3BZdUdsQTgxc1E5MkxrOTVTb2pWWmp3d3k4djJINm5GdnE0TklYenJOYndOZmc3Q0t3ZnhxM2prRFNpdVRhRDJvdmp0SnNkZw?oc=5",
+     "source": "사례뉴스",
+     "published": "2027-01-01T12:54:53+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "도약장려금은 수도권 청년에게도 지급, AI 첫 일자리 지원금은 회사 몫",
+   "created_at": "2027-01-01T16:58:32.805358+00:00",
+   "updated_at": "2027-01-01T16:58:32.805358+00:00",
+   "score": 1
+  },
+  {
+   "id": "8ad4d9b0727bad98",
+   "title": "이엘, 배우 아닌 직장인 모드…“사원증 목에 걸었다”",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135304491/1",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "방송"
+   ],
+   "articles": [
+    {
+     "title": "이엘, 배우 아닌 직장인 모드…“사원증 목에 걸었다”",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135304491/1",
+     "source": "동아일보",
+     "published": "2027-01-01T13:14:47+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "배우 이엘이 라디오 DJ를 시작한 뒤 매일 출근하는 일상을 공개한다.이엘은 1일 오후 11시10분 방송하는 MBC TV 예능물 ‘나 혼자 산다’ 새해 첫 방송에서 달라진 근황을 전한다. 이날 그는 반려묘들에게 “엄마 일하고 올게~”라고 인사한 뒤 직접 운전해 방송국으로 향한다.",
+   "created_at": "2027-01-01T16:58:32.827727+00:00",
+   "updated_at": "2027-01-01T16:58:32.827727+00:00",
+   "score": 1
+  },
+  {
+   "id": "6b3b1768314bbcc8",
+   "title": "이서진, 한지민 앞서 무릎 꿇었다…무슨 일?",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135304494/1",
+   "category": "사회_생활문화",
+   "keywords": [
+    "여행"
+   ],
+   "articles": [
+    {
+     "title": "이서진, 한지민 앞서 무릎 꿇었다…무슨 일?",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135304494/1",
+     "source": "동아일보",
+     "published": "2027-01-01T13:14:56+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "배우 이서진이 한지민 앞에서 무릎을 꿇는 상황이 벌어진다.1일 오후 방송하는 tvN 예능물 ‘그냥사람친구’(연출 나영석·신건준) 5회에서는 벨기에 겐트로 따로 여행을 떠난 ‘이산즈’ 이서진과 한지민의 여정이 그려진다.렌터카를 타고 겐트로 이동하던 두 사람은 차 안에서도 티격태격하며 특…",
+   "created_at": "2027-01-01T16:58:32.850126+00:00",
+   "updated_at": "2027-01-01T16:58:32.850126+00:00",
+   "score": 1
+  },
+  {
+   "id": "b1fa2a1a223c9fc6",
+   "title": "서인영 “인생은 내리막길이 참 무서운데…”",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135304505/1",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "방송"
+   ],
+   "articles": [
+    {
+     "title": "서인영 “인생은 내리막길이 참 무서운데…”",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135304505/1",
+     "source": "동아일보",
+     "published": "2027-01-01T13:15:09+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "그룹 ‘쥬얼리’ 출신 서인영이 KBS 2TV 예능물 ‘산독기 프로젝트’에서 산행에 빠진 모습과 멤버들을 향한 속마음을 전한다.1일 오후 8시30분 방송하는 ‘산독기 프로젝트’(연출 윤기봉·프로듀서 전아영·제작 TEO) 5회에서는 홍진경·서인영·이선빈·이연이 다섯 번째 정기 모임으로 울…",
+   "created_at": "2027-01-01T16:58:32.872277+00:00",
+   "updated_at": "2027-01-01T16:58:32.872277+00:00",
+   "score": 1
+  },
+  {
+   "id": "7718c7312571c7b2",
+   "title": "“아이들 줄 세워 뺨 때리더라”…분노한 히딩크, 유소년 코치 멱살 잡은 사연",
+   "link": "https://www.etnews.com/20270101000104",
+   "category": "사회_생활문화",
+   "keywords": [
+    "문화"
+   ],
+   "articles": [
+    {
+     "title": "“아이들 줄 세워 뺨 때리더라”…분노한 히딩크, 유소년 코치 멱살 잡은 사연",
+     "link": "https://www.etnews.com/20270101000104",
+     "source": "전자신문",
+     "published": "2027-01-01T13:30:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "2002년 한일 월드컵에서 한국 축구의 역사를 바꾼 거스 히딩크 감독이 지도자 생활 중 경험한 충격적인 일화를 공개했다. 유소년 선수들을 일렬로 세워놓고 차례로 뺨을 때리는 지도자를 목격한 뒤, 직접 훈련장에 들어가 이를 제지했다는 것이다.",
+   "created_at": "2027-01-01T16:58:32.894373+00:00",
+   "updated_at": "2027-01-01T16:58:32.894373+00:00",
+   "score": 1
+  },
+  {
+   "id": "2272ed24ea91c8c3",
+   "title": "[해명] 정부와 여당이 새벽배송 제한을 비공개 논의했다는 것은 사실이 아닙니다.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnMyNzVzREZqdHI0NERwelBXVUUxb01xeV9MbDlCU1FEOEd0TGVFRGFfbGRpYVBOZHlnQzhxVFRXMkVaN1Q3OE4tbGxNTlJOOU1xX1pIRFdndG8yRGVkOEdvQXI1OUZVaEV0OVN6SDlfZS1ZeVh3OWNoa0xUcWI5NUwyeF90RlBoaXVZ?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[해명] 정부와 여당이 새벽배송 제한을 비공개 논의했다는 것은 사실이 아닙니다.",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnMyNzVzREZqdHI0NERwelBXVUUxb01xeV9MbDlCU1FEOEd0TGVFRGFfbGRpYVBOZHlnQzhxVFRXMkVaN1Q3OE4tbGxNTlJOOU1xX1pIRFdndG8yRGVkOEdvQXI1OUZVaEV0OVN6SDlfZS1ZeVh3OWNoa0xUcWI5NUwyeF90RlBoaXVZ?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T13:34:10+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[해명] 정부와 여당이 새벽배송 제한을 비공개 논의했다는 것은 사실이 아닙니다.",
+   "created_at": "2027-01-01T16:58:32.916779+00:00",
+   "updated_at": "2027-01-01T16:58:32.916779+00:00",
+   "score": 1
+  },
+  {
+   "id": "99244f1ba1ca8f86",
+   "title": "출산·청년·안전…새해 달라지는 경남",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wUmVYeEg0VS1HMml1YjVHT210QjFXdmZ4YVFnTERVVXF2bUJJV2ZSVlctdnVXaW0wUjQtSndEY3JKTmNBMk55anJVU2M4TFhMcTlqdjl3dmI0QzFraUUyZklYcklwZw?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년",
+    "안전"
+   ],
+   "articles": [
+    {
+     "title": "출산·청년·안전…새해 달라지는 경남",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wUmVYeEg0VS1HMml1YjVHT210QjFXdmZ4YVFnTERVVXF2bUJJV2ZSVlctdnVXaW0wUjQtSndEY3JKTmNBMk55anJVU2M4TFhMcTlqdjl3dmI0QzFraUUyZklYcklwZw?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T13:36:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "출산·청년·안전…새해 달라지는 경남",
+   "created_at": "2027-01-01T16:58:32.939188+00:00",
+   "updated_at": "2027-01-01T16:58:32.939188+00:00",
+   "score": 2
+  },
+  {
+   "id": "a6d0a4090f7ce89b",
+   "title": "청년이 떠나는 창원…노인이 청년보다 많은 도시",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84bnBSbEhSdUlfakNRcjJMZWEtQXpldldQTjk5MmpxektYdXlKWmkyOGZyOEFXeVhaUUJBcWxhd2lidmtNMUwxVnJEZnkxaFdBZEJJaXNtMklxdmwyT2l3OUhPal9NUQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "청년이 떠나는 창원…노인이 청년보다 많은 도시",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84bnBSbEhSdUlfakNRcjJMZWEtQXpldldQTjk5MmpxektYdXlKWmkyOGZyOEFXeVhaUUJBcWxhd2lidmtNMUwxVnJEZnkxaFdBZEJJaXNtMklxdmwyT2l3OUhPal9NUQ?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2027-01-01T13:39:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "청년이 떠나는 창원…노인이 청년보다 많은 도시",
+   "created_at": "2027-01-01T16:58:32.961774+00:00",
+   "updated_at": "2027-01-01T16:58:32.961774+00:00",
+   "score": 1
+  },
+  {
+   "id": "f5ce7cb5efdeb368",
+   "title": "김혜경 여사, 한지문화 유네스코 인류무형유산 등재 기념 관계자 초청 간담회",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmdIek1YT05KRFpqN0Zfd2xRWW5aUXFMTE1mWmJEMFp5eUZXVktsaG9NQUNNU0p5OW5oRGxOWXI3b0ZyWkNvRUQzTERMR0hCMk9EV1kzbWgzVGZMNUU0SDhvX1QtcWVzcVBSbjVnaDcxNG5RR3VTR29ybE53Vmh6STBvcTdKZw?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "문화"
+   ],
+   "articles": [
+    {
+     "title": "김혜경 여사, 한지문화 유네스코 인류무형유산 등재 기념 관계자 초청 간담회",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmdIek1YT05KRFpqN0Zfd2xRWW5aUXFMTE1mWmJEMFp5eUZXVktsaG9NQUNNU0p5OW5oRGxOWXI3b0ZyWkNvRUQzTERMR0hCMk9EV1kzbWgzVGZMNUU0SDhvX1QtcWVzcVBSbjVnaDcxNG5RR3VTR29ybE53Vmh6STBvcTdKZw?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T14:36:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "김혜경 여사, 한지문화 유네스코 인류무형유산 등재 기념 관계자 초청 간담회",
+   "created_at": "2027-01-01T16:58:32.984230+00:00",
+   "updated_at": "2027-01-01T16:58:32.984230+00:00",
+   "score": 1
+  },
+  {
+   "id": "fd2891030cde1b56",
+   "title": "[김대호 진단] 미리 가 본 CES 2027... 인공지능 AI 운명의 갈림길",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFlGS0xjN2pHR3JMVy1RNHFEWXZHeEhkVVJabGZXb3dETENaUEZyNTExWHRhVzhvU2VxU2haQXpFRXdkNnpqd3NDeE5IQ1B2ZmlFTHNEdXpqdFBCWl9sSW10dDVFR2lBcTJVQktDWVIySVN0YUFhd1dTeHhPNEVybmdkdXY?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능"
+   ],
+   "articles": [
+    {
+     "title": "[김대호 진단] 미리 가 본 CES 2027... 인공지능 AI 운명의 갈림길",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFlGS0xjN2pHR3JMVy1RNHFEWXZHeEhkVVJabGZXb3dETENaUEZyNTExWHRhVzhvU2VxU2haQXpFRXdkNnpqd3NDeE5IQ1B2ZmlFTHNEdXpqdFBCWl9sSW10dDVFR2lBcTJVQktDWVIySVN0YUFhd1dTeHhPNEVybmdkdXY?oc=5",
+     "source": "글로벌이코노믹",
+     "published": "2027-01-01T15:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "[김대호 진단] 미리 가 본 CES 2027... 인공지능 AI 운명의 갈림길",
+   "created_at": "2027-01-01T16:58:33.006683+00:00",
+   "updated_at": "2027-01-01T16:58:33.006683+00:00",
+   "score": 2
+  },
+  {
+   "id": "0f135bddb6026d0e",
+   "title": "구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80YTlTV08yVmFJQ1RpN1FFQ1k2Wm1CYmdjb2VnVjdDR2RCX25LMHF6S2lKd25LcmRscEtpLW1UbUprZ0RRODVTei1fY2xRcVB4b19LZVhQMXpOODBUbEhZ?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80YTlTV08yVmFJQ1RpN1FFQ1k2Wm1CYmdjb2VnVjdDR2RCX25LMHF6S2lKd25LcmRscEtpLW1UbUprZ0RRODVTei1fY2xRcVB4b19LZVhQMXpOODBUbEhZ?oc=5",
+     "source": "헬로티",
+     "published": "2027-01-01T15:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나",
+   "created_at": "2027-01-01T16:58:33.029261+00:00",
+   "updated_at": "2027-01-01T16:58:33.029261+00:00",
+   "score": 1
+  },
+  {
+   "id": "2b5e44cd4249562d",
+   "title": "\"수치 높다고 고기·곡류 끊지 마세요\"…서울대 교수의 새해 건강관리 조언",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vc2J3TjV6UlkyLWM0LXJZUWllT2Y1SXlzeG9vRGdiRnJvbzhScXYxSUFJMjVpWFdIOGVLRHZCdTFiel9sMlVKbFp4VWNxY2RaN05WMTdaQkJPRE5Lbzd5cNIBeEFVX3lxTFBfaFdCN3FYQThoa3R2UVBzSmVELWpVakJQS1doRlFqMlpjZlhIUFQzQUpzc2RtWFU0MDV2UzRBNFB1VUJnSmJxcjc3TnJVUk11WjdiRUNPaHJZTlVXV1R1Smp3NFUxdVVSUC1LQ2VvOFhQY2hyZ1R5aQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "건강"
+   ],
+   "articles": [
+    {
+     "title": "\"수치 높다고 고기·곡류 끊지 마세요\"…서울대 교수의 새해 건강관리 조언",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vc2J3TjV6UlkyLWM0LXJZUWllT2Y1SXlzeG9vRGdiRnJvbzhScXYxSUFJMjVpWFdIOGVLRHZCdTFiel9sMlVKbFp4VWNxY2RaN05WMTdaQkJPRE5Lbzd5cNIBeEFVX3lxTFBfaFdCN3FYQThoa3R2UVBzSmVELWpVakJQS1doRlFqMlpjZlhIUFQzQUpzc2RtWFU0MDV2UzRBNFB1VUJnSmJxcjc3TnJVUk11WjdiRUNPaHJZTlVXV1R1Smp3NFUxdVVSUC1LQ2VvOFhQY2hyZ1R5aQ?oc=5",
+     "source": "뉴시스",
+     "published": "2027-01-01T15:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "\"수치 높다고 고기·곡류 끊지 마세요\"…서울대 교수의 새해 건강관리 조언",
+   "created_at": "2027-01-01T16:58:33.051802+00:00",
+   "updated_at": "2027-01-01T16:58:33.051802+00:00",
+   "score": 1
+  },
+  {
+   "id": "08b02f790c1a3207",
+   "title": "\"서울 청년 여성 10명 중 1명, 조기정신증 전문의 진단 필요\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSenRYZmNzODFEYnJia3NLVXZqTVhfb013R2pVWXd5Qnc4eFpoZU5RTXV3bG5GamJadUxFV0U5N1hqaVo0M3pLUjQ0ZUpYZXBOT0RDTWtvcGhWeXZRdkdzQ9IBeEFVX3lxTE1pUUItczh6STNyb2dFWlBsdF9UVUFPdDdHRDFNZkpWdGNWTW1CNmNrdnBKZ0ZrOTRiZVVyT09pVnRxV2dvTXdfcVJGeWk0WndNUmU0d3JGZlEwQjNmQy1EQkZjd0J4alU4MlZkR1E4Z3EtTFNPMUZpaQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "\"서울 청년 여성 10명 중 1명, 조기정신증 전문의 진단 필요\"",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSenRYZmNzODFEYnJia3NLVXZqTVhfb013R2pVWXd5Qnc4eFpoZU5RTXV3bG5GamJadUxFV0U5N1hqaVo0M3pLUjQ0ZUpYZXBOT0RDTWtvcGhWeXZRdkdzQ9IBeEFVX3lxTE1pUUItczh6STNyb2dFWlBsdF9UVUFPdDdHRDFNZkpWdGNWTW1CNmNrdnBKZ0ZrOTRiZVVyT09pVnRxV2dvTXdfcVJGeWk0WndNUmU0d3JGZlEwQjNmQy1EQkZjd0J4alU4MlZkR1E4Z3EtTFNPMUZpaQ?oc=5",
+     "source": "뉴시스",
+     "published": "2027-01-01T15:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "\"서울 청년 여성 10명 중 1명, 조기정신증 전문의 진단 필요\"",
+   "created_at": "2027-01-01T16:58:33.074207+00:00",
+   "updated_at": "2027-01-01T16:58:33.074207+00:00",
+   "score": 1
+  },
+  {
+   "id": "5b85aee7d270f38c",
+   "title": "논산·공주·계룡에 대설주의보",
+   "link": "https://www.yna.co.kr/view/AKR20270102000200527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "논산·공주·계룡에 대설주의보",
+     "link": "https://www.yna.co.kr/view/AKR20270102000200527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T15:03:19+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(대전=연합뉴스) 기상청은 2일 0시를 기해 논산·공주·계룡에 대설주의보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T16:58:33.096577+00:00",
+   "updated_at": "2027-01-01T16:58:33.096577+00:00",
+   "score": 1
+  },
+  {
+   "id": "e4e39bd7ed84007f",
+   "title": "중국, 고용 안정 최우선 과제로…플랫폼 노동자 사회보험 가입 확대 추진",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KcUhqRTdJWGRCVW1ZdUtONlB0N0pGQ2N0am5iMEN4SW9oUmI4WlFlaDVoSk9vekV3cmljX1gxejFKX1c5U3ZObGxqMjZXRk9kbU4tOFljTC1ldnNyRDFyc1hkYnBueGdMekdYY0p5QWNUN1k?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "중국, 고용 안정 최우선 과제로…플랫폼 노동자 사회보험 가입 확대 추진",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KcUhqRTdJWGRCVW1ZdUtONlB0N0pGQ2N0am5iMEN4SW9oUmI4WlFlaDVoSk9vekV3cmljX1gxejFKX1c5U3ZObGxqMjZXRk9kbU4tOFljTC1ldnNyRDFyc1hkYnBueGdMekdYY0p5QWNUN1k?oc=5",
+     "source": "ESG비즈니스리뷰",
+     "published": "2027-01-01T15:10:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "중국, 고용 안정 최우선 과제로…플랫폼 노동자 사회보험 가입 확대 추진",
+   "created_at": "2027-01-01T16:58:33.118801+00:00",
+   "updated_at": "2027-01-01T16:58:33.118801+00:00",
+   "score": 1
+  },
+  {
+   "id": "ce65b7caaa79fee3",
+   "title": "“압구정현대 100채 살 돈 벌었지만”…심형래의 강남 부동산 잔혹사",
+   "link": "https://www.donga.com/news/Culture/article/all/20270102/135304714/1",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능",
+    "방송"
+   ],
+   "articles": [
+    {
+     "title": "“압구정현대 100채 살 돈 벌었지만”…심형래의 강남 부동산 잔혹사",
+     "link": "https://www.donga.com/news/Culture/article/all/20270102/135304714/1",
+     "source": "동아일보",
+     "published": "2027-01-01T15:10:50+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "개그맨 겸 영화감독 심형래가 인공지능(AI) 기술을 접목해 대표작 ‘디워’(2007)의 확장판을 선보일 것으로 알려진 가운데 과거 천문학적인 수입을 올렸던 전성기와 강남 초고가 부동산 경매·개인파산으로 이어진 파란만장한 인생사가 다시 주목받고 있다.심형래는 1980년대 KBS 2TV …",
+   "created_at": "2027-01-01T16:58:33.141195+00:00",
+   "updated_at": "2027-01-01T16:58:33.141195+00:00",
+   "score": 2
+  },
+  {
+   "id": "767b99ea1adccdb8",
+   "title": "“20년 벌어 50년 써야”…49세 퇴직 후 ‘소득 공백기’ 대비법은",
+   "link": "https://www.donga.com/news/Economy/article/all/20270102/135304717/1",
+   "category": "사회_경제산업",
+   "keywords": [
+    "부동산"
+   ],
+   "articles": [
+    {
+     "title": "“20년 벌어 50년 써야”…49세 퇴직 후 ‘소득 공백기’ 대비법은",
+     "link": "https://www.donga.com/news/Economy/article/all/20270102/135304717/1",
+     "source": "동아일보",
+     "published": "2027-01-01T15:11:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "은퇴 후 소득은 줄어드는 반면 기대수명은 길어지면서 노후 자산 관리의 중요성이 커진 가운데, 연금과 절세 수단을 활용해 미리 노후를 준비하라는 전문가의 조언이 나왔다.한국은퇴생활연구소 박영재 대표는 구독자 121만명을 보유한 유튜브 채널 ‘부티플 - 부의 배수를 높여라’에 최근 출연해…",
+   "created_at": "2027-01-01T16:58:33.163578+00:00",
+   "updated_at": "2027-01-01T16:58:33.163578+00:00",
+   "score": 1
+  },
+  {
+   "id": "90ce86e6ba806d0b",
+   "title": "“서울 집 사는데 28년”…김광규, 송도 떠나 연희동 구축 택한 속내",
+   "link": "https://www.donga.com/news/Culture/article/all/20270102/135304722/1",
+   "category": "사회_생활문화",
+   "keywords": [
+    "주거"
+   ],
+   "articles": [
+    {
+     "title": "“서울 집 사는데 28년”…김광규, 송도 떠나 연희동 구축 택한 속내",
+     "link": "https://www.donga.com/news/Culture/article/all/20270102/135304722/1",
+     "source": "동아일보",
+     "published": "2027-01-01T15:11:18+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "배우 김광규가 인천 송도 생활을 접고 서울 서대문구 연희동의 구축 아파트로 옮기며 28년 만에 서울 내 집 마련에 성공했다. 지난 10월 말 MBC ‘놀면 뭐하니?’에서 대출을 끼고 매수한 사실을 알린 데 이어, 11월 중순 SBS ‘미운 우리 새끼’를 통해 새 보금자리와 옆 동 이웃…",
+   "created_at": "2027-01-01T16:58:33.186115+00:00",
+   "updated_at": "2027-01-01T16:58:33.186115+00:00",
+   "score": 1
+  },
+  {
+   "id": "5c35ec1a0337b685",
+   "title": "메인비즈협회, 상생플랫폼 침해···회원정보·첨부서류 주민번호 유출",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ3JzUmtJUkFkU1hqT2s4eHIxdG84dGxWeFlldVN4NHg5MTdFaHNnejkwOVc2VWU0elltaXkxY0djNVZtTTVTMTdzX1NwOUN5S0VrdmVtbndsTzdwbEJBUmlnUFpmRVFnNlZB?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "메인비즈협회, 상생플랫폼 침해···회원정보·첨부서류 주민번호 유출",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ3JzUmtJUkFkU1hqT2s4eHIxdG84dGxWeFlldVN4NHg5MTdFaHNnejkwOVc2VWU0elltaXkxY0djNVZtTTVTMTdzX1NwOUN5S0VrdmVtbndsTzdwbEJBUmlnUFpmRVFnNlZB?oc=5",
+     "source": "내외경제TV",
+     "published": "2027-01-01T15:19:32+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "메인비즈협회, 상생플랫폼 침해···회원정보·첨부서류 주민번호 유출",
+   "created_at": "2027-01-01T16:58:33.208694+00:00",
+   "updated_at": "2027-01-01T16:58:33.208694+00:00",
+   "score": 1
+  },
+  {
+   "id": "1d2917c5156c2c52",
+   "title": "인천 옹진 대설주의보 해제",
+   "link": "https://www.yna.co.kr/view/AKR20270102000700527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "인천 옹진 대설주의보 해제",
+     "link": "https://www.yna.co.kr/view/AKR20270102000700527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T15:33:40+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(인천=연합뉴스) 기상청은 옹진에 내렸던 대설주의보를 2일 0시 30분을 기해 해제한다고 밝혔다.",
+   "created_at": "2027-01-01T16:58:33.231081+00:00",
+   "updated_at": "2027-01-01T16:58:33.231081+00:00",
+   "score": 1
+  },
+  {
+   "id": "fe7bab023d82b383",
+   "title": "대한민국 벤처의 성장 동력, 모태펀드의 새로운 도약!",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS1ZiRFdnQ1lDbHYxZXNwOEw1Q2xyanA0RVQtN1BMU013S3FKWEEtcmFCV0l0VUZYZEJjM0VUYUZTWlpIM2U2Y3ZPSkVpalI5SFU2aTNmWE9ua0tLeS1ER3hjR29QQUJ0NWs5WkFNQllKS0xPY3FweEttOGltbHQzN0kwNWFlNkhHNVc4?oc=5",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "대한민국 벤처의 성장 동력, 모태펀드의 새로운 도약!",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS1ZiRFdnQ1lDbHYxZXNwOEw1Q2xyanA0RVQtN1BMU013S3FKWEEtcmFCV0l0VUZYZEJjM0VUYUZTWlpIM2U2Y3ZPSkVpalI5SFU2aTNmWE9ua0tLeS1ER3hjR29QQUJ0NWs5WkFNQllKS0xPY3FweEttOGltbHQzN0kwNWFlNkhHNVc4?oc=5",
+     "source": "대한민국 정책브리핑",
+     "published": "2027-01-01T15:54:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "대한민국 벤처의 성장 동력, 모태펀드의 새로운 도약!",
+   "created_at": "2027-01-01T16:58:33.263069+00:00",
+   "updated_at": "2027-01-01T16:58:33.263069+00:00",
+   "score": 1
+  },
+  {
+   "id": "597bea88024c1304",
+   "title": "AI발 금융위기와 유가 30달러 붕괴?…월가의 새해 비상 시나리오",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjbEo2dFAyWWFXR1pXcm1kUnIwTjhFbjBpRUZrVVVUemVDOUZwYWlrR1hSenR1eDlJTWwtaVgzNDF6a1ZNdUoyaFJ3NDdfVnRlMXNxQzVPRncyb2vSAWBBVV95cUxNY0dwVkJ1REdNbFQtTzVxVEIybU5PMm1ObGtNU0dKN09QczhUeGFfU2Y0ZWc1Z2VaZzhjbVc0cU9XQXFtQnNMT1F5Z2Fyb3RXMEZvck9DZGt6VHR0TmVkVTI?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI"
+   ],
+   "articles": [
+    {
+     "title": "AI발 금융위기와 유가 30달러 붕괴?…월가의 새해 비상 시나리오",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjbEo2dFAyWWFXR1pXcm1kUnIwTjhFbjBpRUZrVVVUemVDOUZwYWlrR1hSenR1eDlJTWwtaVgzNDF6a1ZNdUoyaFJ3NDdfVnRlMXNxQzVPRncyb2vSAWBBVV95cUxNY0dwVkJ1REdNbFQtTzVxVEIybU5PMm1ObGtNU0dKN09QczhUeGFfU2Y0ZWc1Z2VaZzhjbVc0cU9XQXFtQnNMT1F5Z2Fyb3RXMEZvck9DZGt6VHR0TmVkVTI?oc=5",
+     "source": "연합뉴스",
+     "published": "2027-01-01T16:17:39+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "AI발 금융위기와 유가 30달러 붕괴?…월가의 새해 비상 시나리오",
+   "created_at": "2027-01-01T16:58:33.299432+00:00",
+   "updated_at": "2027-01-01T16:58:33.299432+00:00",
+   "score": 1
+  },
+  {
+   "id": "f57f78f85dd24f17",
+   "title": "충남 태안·홍성서부에 대설경보",
+   "link": "https://www.yna.co.kr/view/AKR20270102001300527",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "충남 태안·홍성서부에 대설경보",
+     "link": "https://www.yna.co.kr/view/AKR20270102001300527",
+     "source": "연합뉴스",
+     "published": "2027-01-01T16:23:08+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(대전=연합뉴스) 기상청은 2일 오전 1시 20분을 기해 태안·홍성서부에 대설경보를 발효한다고 밝혔다.",
+   "created_at": "2027-01-01T16:58:33.322104+00:00",
+   "updated_at": "2027-01-01T16:58:33.322104+00:00",
+   "score": 1
+  },
+  {
+   "id": "85d2bcf14a9722e2",
+   "title": "쉰살에 창업한 물리학자가 3년 만에 우주로 보낸 ‘거울’[허진석의 톡톡 스타트업]",
+   "link": "https://www.donga.com/news/Economy/article/all/20270101/135303710/2",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "통신"
+   ],
+   "articles": [
+    {
+     "title": "쉰살에 창업한 물리학자가 3년 만에 우주로 보낸 ‘거울’[허진석의 톡톡 스타트업]",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135303710/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "위성은 고요히 떠 있지 않다. 초속 7∼8km로 날면서 미세하게 떤다.",
+   "created_at": "2027-01-01T16:58:33.344462+00:00",
+   "updated_at": "2027-01-01T16:58:33.344462+00:00",
+   "score": 1
+  },
+  {
+   "id": "e919b3a1205e6444",
+   "title": "휘발유 최고가격 해제 첫날, 서울 주유소 31곳 1700원대로 내려",
+   "link": "https://www.donga.com/news/Society/article/all/20270101/135304486/2",
+   "category": "사회_경제산업",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "휘발유 최고가격 해제 첫날, 서울 주유소 31곳 1700원대로 내려",
+     "link": "https://www.donga.com/news/Society/article/all/20270101/135304486/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "정부가 휘발유 최고가격제를 해제한 새해 첫날, 서울 주유소 5곳 중 1곳이 휘발유 가격을 내리면서 일부 주유소에는 운전자들이 몰렸다. 1일 오후 3시경 서울 노원구의 한 주유소는 주유기 8개를 차들이 모두 차지하고도 대기 줄까지 생겼다.",
+   "created_at": "2027-01-01T16:58:33.383060+00:00",
+   "updated_at": "2027-01-01T16:58:33.383060+00:00",
+   "score": 1
+  },
+  {
+   "id": "535a156d30b02f72",
+   "title": "中 “AI로 인민에 혜택”… 英-佛 “위험 제어해야”",
+   "link": "https://www.donga.com/news/Inter/article/all/20270101/135304300/2",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "AI",
+    "인공지능",
+    "로봇"
+   ],
+   "articles": [
+    {
+     "title": "中 “AI로 인민에 혜택”… 英-佛 “위험 제어해야”",
+     "link": "https://www.donga.com/news/Inter/article/all/20270101/135304300/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "각국 정상들은 2027년 신년사에서 인공지능(AI)을 새해 화두로 내세웠다. 다만 중국은 AI를 통한 산업 발전을 강조한 반면 영국, 이탈리아 등 유럽 주요국 정상은 AI 통제의 필요성에 무게를 두는 등 온도 차를 보였다.",
+   "created_at": "2027-01-01T16:58:33.457234+00:00",
+   "updated_at": "2027-01-01T16:58:33.457234+00:00",
+   "score": 2
+  },
+  {
+   "id": "347366eaa39b9993",
+   "title": "정부, 10년넘게 동결된 수도요금 인상 검토",
+   "link": "https://www.donga.com/news/Society/article/all/20270101/135304394/2",
+   "category": "사회_경제산업",
+   "keywords": [
+    "산업"
+   ],
+   "articles": [
+    {
+     "title": "정부, 10년넘게 동결된 수도요금 인상 검토",
+     "link": "https://www.donga.com/news/Society/article/all/20270101/135304394/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "정부가 10년 넘게 동결된 광역상수도 요금 인상을 본격적으로 검토할 방침이다. 광역상수도 요금은 한국수자원공사(수공)가 지방자치단체와 산업단지 등에 공급하는 물 도매가격이다.",
+   "created_at": "2027-01-01T16:58:33.479823+00:00",
+   "updated_at": "2027-01-01T16:58:33.479823+00:00",
+   "score": 1
+  },
+  {
+   "id": "f0428d5b4524b257",
+   "title": "‘서울맵’으로 관광지 쓰레기통 위치 확인",
+   "link": "https://www.donga.com/news/Society/article/all/20270101/135304396/2",
+   "category": "사회_경제산업",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "‘서울맵’으로 관광지 쓰레기통 위치 확인",
+     "link": "https://www.donga.com/news/Society/article/all/20270101/135304396/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "1일 서울 중구 명동의 한 쓰레기통 위치가 ‘스마트 서울맵’에 표시돼 있다. 서울시는 쾌적한 거리 환경을 위해 명동과 종로 등 주요 관광지의 쓰레기통 위치를 이날부터 서울맵에 공개한다.",
+   "created_at": "2027-01-01T16:58:33.502223+00:00",
+   "updated_at": "2027-01-01T16:58:33.502223+00:00",
+   "score": 1
+  },
+  {
+   "id": "860a145a8824c2fc",
+   "title": "금값 널뛰자 황동 팔찌 사고… 결혼 반지는 인조 ‘랩다이아’로",
+   "link": "https://www.donga.com/news/Economy/article/all/20270101/135303534/2",
+   "category": "사회_경제산업",
+   "keywords": [
+    "물가"
+   ],
+   "articles": [
+    {
+     "title": "금값 널뛰자 황동 팔찌 사고… 결혼 반지는 인조 ‘랩다이아’로",
+     "link": "https://www.donga.com/news/Economy/article/all/20270101/135303534/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "⟪황동 팔찌-랩다이아 반지… 귀금속 ‘가성비’ 시대장신구를 고를 때 소재보다 가격과 디자인을 중시하는 소비자들이 점점 늘어나고 있다. 계속되는 고물가에 금은값의 널뛰기 현상이 계속되고 있기 때문이다.",
+   "created_at": "2027-01-01T16:58:33.524580+00:00",
+   "updated_at": "2027-01-01T16:58:33.524580+00:00",
+   "score": 1
+  },
+  {
+   "id": "ed2995f893ddf443",
+   "title": "명품과 닮았는데 가격은 100배 싼 ‘듀프 소비’ 확산",
+   "link": "https://www.donga.com/news/Society/article/all/20270101/135303538/2",
+   "category": "사회_생활문화",
+   "keywords": [
+    "소비"
+   ],
+   "articles": [
+    {
+     "title": "명품과 닮았는데 가격은 100배 싼 ‘듀프 소비’ 확산",
+     "link": "https://www.donga.com/news/Society/article/all/20270101/135303538/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "명품 제품과 디자인, 사용감이 비슷한 대체품을 찾는 ‘듀프(Dupe) 소비’가 인기를 끌고 있다. 듀프는 복제품을 뜻하는 영어 단어 ‘듀플리케이트(Duplicate)’에서 비롯된 표현이다.",
+   "created_at": "2027-01-01T16:58:33.547114+00:00",
+   "updated_at": "2027-01-01T16:58:33.547114+00:00",
+   "score": 1
+  },
+  {
+   "id": "f5ea46c79fdb29d8",
+   "title": "깊고 멀리 흐르는 메콩강… 잔잔한 에메랄드빛 코롱 앞바다[여행스케치]",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303731/2",
+   "category": "사회_생활문화",
+   "keywords": [
+    "여행"
+   ],
+   "articles": [
+    {
+     "title": "깊고 멀리 흐르는 메콩강… 잔잔한 에메랄드빛 코롱 앞바다[여행스케치]",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303731/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "캄보디아 테조 국제공항. 여객기와 터미널을 연결하는 3m 높이 탑승교를 걷는다.",
+   "created_at": "2027-01-01T16:58:33.569694+00:00",
+   "updated_at": "2027-01-01T16:58:33.569694+00:00",
+   "score": 1
+  },
+  {
+   "id": "62ad66d3ebd91b35",
+   "title": "[책의 향기]도로-교량-도서관… 세계 최초 제국이 남긴 유산",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303621/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[책의 향기]도로-교량-도서관… 세계 최초 제국이 남긴 유산",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303621/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "“내 앞에는 도시들이, 내 뒤에는 폐허가.” 잔인한 제국의 전형을 보여주는 듯한 이 문장은 아시리아 제국의 왕 ‘에사르하돈’의 비문에 적힌 격언이다. 서구 문명은 아시리아를 오랫동안 폭력적인 정복국가로 여겨 왔다.",
+   "created_at": "2027-01-01T16:58:33.592176+00:00",
+   "updated_at": "2027-01-01T16:58:33.592176+00:00",
+   "score": 1
+  },
+  {
+   "id": "e3bc558df1eacd3e",
+   "title": "[책의 향기]실제일까 실재일까… 상황에 따라 쓰임 달라요",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303627/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[책의 향기]실제일까 실재일까… 상황에 따라 쓰임 달라요",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303627/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "‘간단(簡單)’과 ‘간략(簡略)’. 두 단어엔 어떤 차이가 있을까.",
+   "created_at": "2027-01-01T16:58:33.614701+00:00",
+   "updated_at": "2027-01-01T16:58:33.614701+00:00",
+   "score": 1
+  },
+  {
+   "id": "525d9e29419c0d7e",
+   "title": "[책의 향기]록 음악 한 곡에 인생이 바뀌었습니다",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303631/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[책의 향기]록 음악 한 곡에 인생이 바뀌었습니다",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303631/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "“믿을 수 없는 상황이 펼쳐진 건 데이비드 길모어의 매끈한 슬라이드 기타 연주가 시작되면서부터였다. 불현듯 다른 차원의 비현실적 느낌이 온몸을 감싸 오는 바람에 정신을 가다듬으려 하다가 깜짝 놀랐다.",
+   "created_at": "2027-01-01T16:58:33.637170+00:00",
+   "updated_at": "2027-01-01T16:58:33.637170+00:00",
+   "score": 1
+  },
+  {
+   "id": "de3847b6ab745a0a",
+   "title": "[새로 나왔어요]병동으로 外",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303617/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[새로 나왔어요]병동으로 外",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303617/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "● 병동으로 2023년 미국 예일 젊은 시인상을 수상한 한국계 미국인 시인의 첫 시집이다. 10대 시절 자신이 머물렀던 정신병동과 두 할아버지가 생을 마감한 호스피스 병동을 소재로 고통에 대해 탐구했다.",
+   "created_at": "2027-01-01T16:58:33.659572+00:00",
+   "updated_at": "2027-01-01T16:58:33.659572+00:00",
+   "score": 1
+  },
+  {
+   "id": "a2c7cb6373cd7133",
+   "title": "[어린이 책]창 너머로 바라본 방… 주인의 취향 보이네",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303619/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[어린이 책]창 너머로 바라본 방… 주인의 취향 보이네",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303619/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "건물의 수많은 창문들. 사실 그 창은 모두 누군가의 이야기를 담고 있다.",
+   "created_at": "2027-01-01T16:58:33.682126+00:00",
+   "updated_at": "2027-01-01T16:58:33.682126+00:00",
+   "score": 1
+  },
+  {
+   "id": "e4a9d6fba70db9ae",
+   "title": "[책의 향기/밑줄 긋기]해피 뉴 이어",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303639/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[책의 향기/밑줄 긋기]해피 뉴 이어",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303639/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "아직 오지 않은 사람은 언제까지나오고 있는 사람, 가장 가깝고 먼",
+   "created_at": "2027-01-01T16:58:33.704548+00:00",
+   "updated_at": "2027-01-01T16:58:33.704548+00:00",
+   "score": 1
+  },
+  {
+   "id": "f74fd9a2d03921ce",
+   "title": "[책의 향기]질 싸움엔 안 나서는 ‘무적의 신입’이 들어왔다",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303597/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[책의 향기]질 싸움엔 안 나서는 ‘무적의 신입’이 들어왔다",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303597/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "“그 일은 잘되고 있어?” 상사가 20대 직원에게 묻는다. 그런데 부하 직원은 성실하게 중간 보고를 하는 대신 반문부터 한다.",
+   "created_at": "2027-01-01T16:58:33.727110+00:00",
+   "updated_at": "2027-01-01T16:58:33.727110+00:00",
+   "score": 1
+  },
+  {
+   "id": "9b3cd0ca1a7331ca",
+   "title": "[책의 향기]17세 소년은 어떻게 극단주의자가 됐나",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303603/2",
+   "category": "사회_생활문화",
+   "keywords": [
+    "가족"
+   ],
+   "articles": [
+    {
+     "title": "[책의 향기]17세 소년은 어떻게 극단주의자가 됐나",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303603/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "체육 시간, 800m 달리기를 하던 소년이 뒤를 돌아본다. 까맣고 긴 길이 나 있다.",
+   "created_at": "2027-01-01T16:58:33.749728+00:00",
+   "updated_at": "2027-01-01T16:58:33.749728+00:00",
+   "score": 1
+  },
+  {
+   "id": "3737ad65a350add1",
+   "title": "[책의 향기]‘진짜 나’ 찾고 싶다면 자아부터 버려라",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303599/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[책의 향기]‘진짜 나’ 찾고 싶다면 자아부터 버려라",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303599/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "지금 내 신장이 어떻게 움직이고 있는지 답할 수 있는 사람은 드물다. 몸속 장기의 움직임을 느끼지 못하는 건 당연한 일이니까.",
+   "created_at": "2027-01-01T16:58:33.772203+00:00",
+   "updated_at": "2027-01-01T16:58:33.772203+00:00",
+   "score": 1
+  },
+  {
+   "id": "f97a75aa91e22c79",
+   "title": "기후위기 두려움 속 新장르문학의 탄생[정보라의 이 책 환상적이야]",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303608/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "기후위기 두려움 속 新장르문학의 탄생[정보라의 이 책 환상적이야]",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303608/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "소설가인 주인공 정찬유는 역시 소설가인 여자친구 임서영의 언니가 사망했다는 갑작스러운 부고를 듣고 허구의 도시인 경북 ‘섭주’로 향한다. 서영의 언니 규영은 ‘남한산’에서 사고를 당한 뒤에 정신착란을 일으키고 6년간 소식이 끊어졌다.",
+   "created_at": "2027-01-01T16:58:33.794675+00:00",
+   "updated_at": "2027-01-01T16:58:33.794675+00:00",
+   "score": 1
+  },
+  {
+   "id": "8ab3a6e5005b356e",
+   "title": "[그림책 한조각]보들포들 뜨개방",
+   "link": "https://www.donga.com/news/Culture/article/all/20270101/135303605/2",
+   "category": "사회_생활문화",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "[그림책 한조각]보들포들 뜨개방",
+     "link": "https://www.donga.com/news/Culture/article/all/20270101/135303605/2",
+     "source": "동아일보",
+     "published": "2027-01-01T16:40:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "별이는 무작정 털실을 따라갔어요. 그곳에서는 누군가 별이를 기다리고 있었지요.",
+   "created_at": "2027-01-01T16:58:33.817079+00:00",
+   "updated_at": "2027-01-01T16:58:33.817079+00:00",
    "score": 1
   }
  ],
