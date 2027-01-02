@@ -6709,7 +6709,17 @@
   "89dbf87a392adb35": "2027-01-02T10:31:11.919567+00:00",
   "2bf682da373719ac": "2027-01-02T10:31:11.919567+00:00",
   "d0e32ef0c14237f2": "2027-01-02T10:31:11.935592+00:00",
-  "e781ea91c88baf86": "2027-01-02T10:31:11.935592+00:00"
+  "e781ea91c88baf86": "2027-01-02T10:31:11.935592+00:00",
+  "28090fefae5d0e25": "2027-01-02T10:50:29.402309+00:00",
+  "bea2abcab5efa502": "2027-01-02T10:50:29.402309+00:00",
+  "f0d4f091b2efc767": "2027-01-02T10:50:29.403941+00:00",
+  "8eac2d7453b7383b": "2027-01-02T10:50:29.403941+00:00",
+  "98dc8c248e4b910b": "2027-01-02T10:50:29.423319+00:00",
+  "e2a795a7b51fde03": "2027-01-02T10:50:29.423319+00:00",
+  "3884bd20fc3c3604": "2027-01-02T10:50:29.425901+00:00",
+  "2c62a4e1da885ab5": "2027-01-02T10:50:29.425901+00:00",
+  "d75653501431372a": "2027-01-02T10:50:29.445085+00:00",
+  "3348f49425d00016": "2027-01-02T10:50:29.445085+00:00"
  },
  "issues": [
   {
@@ -13673,12 +13683,18 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wakdid0tnRVFIQ1FuX0IyNWsyZ3VtUEVWMm8zTW5HaFEyTHpHNjIxd2E2OHpmY2dQQUVDR005Ry10cU40YXZIdmlrLUtrQkhWcjU3WE1kVE1UVkQwR21OLUhBRjhfOVF4ZHc?oc=5",
      "source": "콕스뉴스",
      "published": "2027-01-02T08:21:34+00:00"
+    },
+    {
+     "title": "시흥산업진흥원 개인정보 유출…그룹웨어 이메일 계정 해킹",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByYk1YbDl3X29SOHM5OG05aGs0ampBbzZXMDR3X3V3b2NrcWIwQ2tsempLLXoweE5FandZVnBfY2JFRFBVS2ZkS0Z4R0FYQTRFdG9N0gFYQVVfeXFMUG9aY2l3UmNyMGowb3lUWHRiQUExOVh4cGotdXduejNGRGk2LWZBN0hubVk2c0ZDSEdPTHk5WnBvRkR5c21XNk1NcVRqSVd2WC1WR2ZGUUxRbQ?oc=5",
+     "source": "SBS Biz",
+     "published": "2027-01-02T06:43:00+00:00"
     }
    ],
-   "source_count": 55,
+   "source_count": 56,
    "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
    "created_at": "2026-12-30T22:26:16.078790+00:00",
-   "updated_at": "2027-01-02T08:57:29.121507+00:00",
+   "updated_at": "2027-01-02T10:50:29.402309+00:00",
    "score": 5
   },
   {
@@ -37486,6 +37502,7 @@
    "link": "https://www.yna.co.kr/view/AKR20261231146500030",
    "category": "사회_기술미디어",
    "keywords": [
+    "AI",
     "개인정보"
    ],
    "articles": [
@@ -37506,13 +37523,19 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1taUl2N1ZiUGtwTDBlRXZGZnVxdkRkM2FocDNNSXN6Vk40U2NyUWNRU2NPMWQ5MUVqck5tUXAyNWhjcmtoaU5ZRVFtX1lqMFMyTGxuU09MVG9TUVloRGV2TDd0TnMwbVRjRXh6X0d5RjdfUQ?oc=5",
      "source": "https://www.newscenterkorea.com/",
      "published": "2027-01-02T04:01:43+00:00"
+    },
+    {
+     "title": "LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1keVZVbjRXU3dRQmlJaG9vc29ZOG9QczN0UngtbFRDN2ZjTlc1S3dOZWxBVDRmYk9XWnAxS0VPazVpenRVLWNVZW9QdkFkNloxLV9MT3FXR2hFWTdDM1I1QngxNndpYkg5MEE?oc=5",
+     "source": "AI타임스",
+     "published": "2027-01-02T10:23:38+00:00"
     }
    ],
-   "source_count": 3,
+   "source_count": 4,
    "summary": "(서울=연합뉴스) 한주홍 기자 = 치킨·버거 브랜드 KFC를 운영하는 KFC코리아에서 전·현직 임직원과 협력사 관계자 등의 개인정보가 유출됐다....",
    "created_at": "2026-12-31T09:02:59.216574+00:00",
-   "updated_at": "2027-01-02T07:15:35.182195+00:00",
-   "score": 3
+   "updated_at": "2027-01-02T10:50:29.423319+00:00",
+   "score": 5
   },
   {
    "id": "d66ff6075d6e998e",
@@ -64193,6 +64216,70 @@
    "summary": "앱러빈, AI 광고시장 성장에 주목…2027년 실적 확대 여부 관심",
    "created_at": "2027-01-02T10:31:11.935592+00:00",
    "updated_at": "2027-01-02T10:31:11.935592+00:00",
+   "score": 1
+  },
+  {
+   "id": "f0d4f091b2efc767",
+   "title": "고대구로 '새암병원' 기공식, 미래형 플랫폼 구축 목표",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnaVNhMDdNS3k0b2hNYXhuaHRGUkRxdTBWdVRLdW5YeF96UzhRQmFCNFdmUGRSdmliT1RJTXE0MVpTR1FRcmZ2ZG1nRDJlVGw2VGJUdF9Pc2hReVVkSy1aX1JVMXBCbkZySjFLNw?oc=5",
+   "category": "사회_기술미디어",
+   "keywords": [
+    "플랫폼"
+   ],
+   "articles": [
+    {
+     "title": "고대구로 '새암병원' 기공식, 미래형 플랫폼 구축 목표",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnaVNhMDdNS3k0b2hNYXhuaHRGUkRxdTBWdVRLdW5YeF96UzhRQmFCNFdmUGRSdmliT1RJTXE0MVpTR1FRcmZ2ZG1nRDJlVGw2VGJUdF9Pc2hReVVkSy1aX1JVMXBCbkZySjFLNw?oc=5",
+     "source": "메디칼타임즈",
+     "published": "2027-01-02T09:11:10+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "고대구로 '새암병원' 기공식, 미래형 플랫폼 구축 목표",
+   "created_at": "2027-01-02T10:50:29.403941+00:00",
+   "updated_at": "2027-01-02T10:50:29.403941+00:00",
+   "score": 1
+  },
+  {
+   "id": "3884bd20fc3c3604",
+   "title": "새해 첫날 담양서 산행 중 넘어진 40대, 소방헬기로 구조",
+   "link": "https://www.yna.co.kr/view/AKR20270102068000054",
+   "category": "사회_정책제도",
+   "keywords": [],
+   "articles": [
+    {
+     "title": "새해 첫날 담양서 산행 중 넘어진 40대, 소방헬기로 구조",
+     "link": "https://www.yna.co.kr/view/AKR20270102068000054",
+     "source": "연합뉴스",
+     "published": "2027-01-02T10:39:10+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "(담양=연합뉴스) 민현기 기자 = 새해 첫날 눈이 쌓인 산에서 산행 중 넘어져 하산하지 못하던 40대 남성이 소방헬기에 의해 구조됐다.",
+   "created_at": "2027-01-02T10:50:29.425901+00:00",
+   "updated_at": "2027-01-02T10:50:29.425901+00:00",
+   "score": 1
+  },
+  {
+   "id": "d75653501431372a",
+   "title": "안산에서 꿈 키운 청년 창업가들, 이번엔 아이들 꿈 응원한다 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qT2xfc2Frc0tkT0pyeDVFVlRUUzA5eW1KVEUxaWQyOFd6ZXQ0cENGLThvbmo4TlVqUEc1TlpDMURMbWxYQnc5RUJYUQ?oc=5",
+   "category": "사회_생활문화",
+   "keywords": [
+    "청년"
+   ],
+   "articles": [
+    {
+     "title": "안산에서 꿈 키운 청년 창업가들, 이번엔 아이들 꿈 응원한다 > 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qT2xfc2Frc0tkT0pyeDVFVlRUUzA5eW1KVEUxaWQyOFd6ZXQ0cENGLThvbmo4TlVqUEc1TlpDMURMbWxYQnc5RUJYUQ?oc=5",
+     "source": "더코리아",
+     "published": "2027-01-02T10:41:19+00:00"
+    }
+   ],
+   "source_count": 1,
+   "summary": "안산에서 꿈 키운 청년 창업가들, 이번엔 아이들 꿈 응원한다 > 뉴스",
+   "created_at": "2027-01-02T10:50:29.445085+00:00",
+   "updated_at": "2027-01-02T10:50:29.445085+00:00",
    "score": 1
   }
  ],
